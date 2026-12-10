@@ -1,528 +1,801 @@
-# app.py
-# Sistem Rekomendasi Penginapan Paris
-# Jalankan dengan: streamlit run app.py
-# Pastikan file Listings.csv berada di folder yang sama dengan app.py
+"""
+app.py
+System Integrator (Role 5) — FastAPI Backend yang mengintegrasikan seluruh modul tim:
+- Role 1 (auth_data_favorites.py): Load data Paris, HashTable Auth + Linked-List Stack Favorit
+- Role 2 (search.py): Linear Search manual + Binary Search O(log n) + Benchmark Search
+- Role 3 (sorting.py & benchmark.py): Quick/Merge/Insertion Sort manual + Benchmark Engine
+- Role 4 & 5 (analytics.py): Jarak landmark, Hash Table agregasi, & payload dashboard interaktif
 
-import html
+Jalankan:
+    python app.py
+"""
+
 import json
 import math
-import time
+from pathlib import Path
+from random import Random
+from time import perf_counter_ns
+from typing import Any, Optional
 
-import folium
 import pandas as pd
-import streamlit as st
-from streamlit_folium import st_folium
+import uvicorn
+from fastapi import FastAPI, HTTPException, Query
+from fastapi.middleware.cors import CORSMiddleware
+from pydantic import BaseModel, Field
 
-CSV_FILE = "Listings.csv"
-MAX_ROWS = 2000
+from analytics import (
+    LANDMARK,
+    build_query_analytics,
+    enrich_listing_metrics,
+    estimate_travel_eta,
+    format_short_eta,
+    hitung_jarak,
+    rata_harga_per_area,
+    rata_sub_skor,
+)
+from auth_data_favorites import (
+    HashTable,
+    buat_favorites,
+    buat_users,
+    lihat_favorit,
+    login as auth_login,
+    load_data as load_paris_csv,
+    register as auth_register,
+    tambah_favorit,
+    undo_favorit,
+)
+from benchmark import BIG_O, benchmark_engine
+from fuzzy_search import build_search_index, fuzzy_filter
+from search import benchmark_search, binary_search, linear_search
+from sorting import merge_sort, sort_listings
 
-# Peta: CARTO kini mewajibkan API key gratis untuk tile raster (tanpa key muncul watermark
-# "API KEY REQUIRED"). Isi key di bawah jika punya (daftar di carto.com/basemaps/apikey).
-# Jika dikosongkan, peta memakai tile Esri Light Gray yang gratis tanpa key.
-CARTO_API_KEY = "cb1_5k93_1_6d6fda912e6c7cee8c9d0880"
-
-# Warna utama tampilan
-CORAL = "#E05A47"
-NAVY = "#1E293B"
-
-# Daftar fasilitas yang bisa dipilih di sidebar
-FASILITAS_PILIHAN = ["Wifi", "Kitchen", "Washer", "TV", "Elevator", "Dedicated workspace", "Heating"]
-
-# Urutan prioritas fasilitas yang ditampilkan sebagai pill di kartu (maks. 3)
-FASILITAS_UNGGULAN = ["Wifi", "Kitchen", "Washer", "Elevator", "TV", "Dedicated workspace", "Heating"]
+BASE_DIR = Path(__file__).resolve().parent
+SAMPLE_SIZE = 2500
 
 
-# ======================================================================
-# BAGIAN 1: LOAD & CLEANING DATA
-# ======================================================================
-
-def perbaiki_teks(teks):
-    """Memperbaiki teks yang rusak encoding-nya (contoh: 'mÂ²' -> 'm²')."""
+def _perbaiki_teks(teks: str) -> str:
     try:
         return teks.encode("cp1252").decode("utf-8")
     except (UnicodeEncodeError, UnicodeDecodeError):
         return teks
 
 
-def parse_amenities(teks):
-    """Mengubah string JSON '["Wifi", "Kitchen"]' menjadi list Python."""
+def _to_float(val: Any, default: float = 0.0) -> float:
     try:
-        return json.loads(teks)
+        if pd.isna(val):
+            return default
+        num = float(val)
+        return num if math.isfinite(num) else default
     except (TypeError, ValueError):
-        return []
+        return default
 
 
-@st.cache_data
-def load_data():
-    # Baca CSV, ambil baris kota Paris, maksimal 2.000 baris (diacak agar semua tipe kamar terwakili)
-    df = pd.read_csv(CSV_FILE, encoding="utf-8", encoding_errors="replace", low_memory=False)
-    df = df[df["city"] == "Paris"]
-    # Sampel acak (bukan head) karena 2.000 baris pertama semuanya "Entire place"
-    df = df.sample(n=min(MAX_ROWS, len(df)), random_state=42)
+def _to_int(val: Any, default: int = 0) -> int:
+    try:
+        if pd.isna(val):
+            return default
+        return int(float(val))
+    except (TypeError, ValueError):
+        return default
 
-    # Bersihkan NaN
-    df = df.dropna(subset=["latitude", "longitude", "price", "accommodates", "neighbourhood", "room_type"])
-    df = df[df["price"] > 0]
-    df["name"] = df["name"].fillna("Tanpa nama")
-    df["amenities"] = df["amenities"].fillna("[]")
-    df["review_scores_rating"] = df["review_scores_rating"].fillna(0)  # 0 = belum ada rating
 
-    # Ubah menjadi list of dictionaries
-    data = []
-    for baris in df.to_dict("records"):
-        data.append({
-            "id": int(baris["listing_id"]),
-            "name": perbaiki_teks(str(baris["name"])),
-            "neighbourhood": baris["neighbourhood"],
-            "room_type": baris["room_type"],
-            "price": float(baris["price"]),
-            "accommodates": int(baris["accommodates"]),
-            "amenities": parse_amenities(baris["amenities"]),
-            "review_scores_rating": float(baris["review_scores_rating"]),
-            "latitude": float(baris["latitude"]),
-            "longitude": float(baris["longitude"]),
-        })
-    return data
+def _load_integrated_data() -> list[dict[str, Any]]:
+    """Memuat data bersih Role 1 (Listings_paris.csv) dan memperkaya field UI dari Listings.csv."""
+    paris_csv = BASE_DIR / "Listings_paris.csv"
+    raw_items = load_paris_csv(str(paris_csv))
 
-# BAGIAN 2: LINEAR SEARCH MANUAL
+    rng = Random(42)
+    if len(raw_items) > SAMPLE_SIZE:
+        sampled = rng.sample(raw_items, SAMPLE_SIZE)
+    else:
+        sampled = list(raw_items)
 
-def linear_search(data, area, tipe_kamar, max_budget, jumlah_tamu, fasilitas_wajib):
-    """Memeriksa satu per satu setiap penginapan dengan perulangan for."""
-    hasil = []
+    # Normalisasi amenities (Listings_paris.csv memakai JSON array string)
+    sampled_ids = set()
+    for item in sampled:
+        sampled_ids.add(item["id"])
+        item["name"] = _perbaiki_teks(str(item["name"]))
+        raw_am = item.get("amenities", [])
+        if len(raw_am) == 1 and isinstance(raw_am[0], str) and raw_am[0].startswith("["):
+            try:
+                parsed = json.loads(raw_am[0])
+                item["amenities"] = [str(x) for x in parsed] if isinstance(parsed, list) else []
+            except (TypeError, ValueError):
+                item["amenities"] = []
+        elif isinstance(raw_am, list) and len(raw_am) > 1 and raw_am[0].startswith("["):
+            joined = "|".join(raw_am)
+            try:
+                parsed = json.loads(joined)
+                item["amenities"] = [str(x) for x in parsed] if isinstance(parsed, list) else []
+            except (TypeError, ValueError):
+                pass
+
+    # Perkaya field tambahan (bedrooms, property_type, superhost, instant_bookable, 6 sub-skor) jika Listings.csv tersedia
+    extra_map: dict[int, dict[str, Any]] = {}
+    full_csv = BASE_DIR / "Listings.csv"
+    if full_csv.exists():
+        extra_cols = [
+            "listing_id",
+            "property_type",
+            "bedrooms",
+            "minimum_nights",
+            "host_is_superhost",
+            "instant_bookable",
+            "review_scores_accuracy",
+            "review_scores_cleanliness",
+            "review_scores_checkin",
+            "review_scores_communication",
+            "review_scores_location",
+            "review_scores_value",
+        ]
+        df_extra = pd.read_csv(
+            full_csv,
+            usecols=extra_cols,
+            encoding="utf-8",
+            encoding_errors="replace",
+            low_memory=False,
+        )
+        df_extra = df_extra[df_extra["listing_id"].isin(sampled_ids)]
+        for row in df_extra.to_dict("records"):
+            extra_map[int(row["listing_id"])] = row
+
+    for item in sampled:
+        ex = extra_map.get(item["id"], {})
+        item["property_type"] = _perbaiki_teks(str(ex.get("property_type") or item.get("room_type") or "Apartment"))
+        item["bedrooms"] = _to_int(ex.get("bedrooms"), 1 if item["accommodates"] >= 2 else 0)
+        item["minimum_nights"] = max(1, _to_int(ex.get("minimum_nights"), 1))
+        item["host_is_superhost"] = str(ex.get("host_is_superhost", "f")).lower() == "t"
+        item["instant_bookable"] = str(ex.get("instant_bookable", "f")).lower() == "t"
+        item["review_scores_accuracy"] = _to_float(ex.get("review_scores_accuracy"), 0.0)
+        item["review_scores_cleanliness"] = _to_float(ex.get("review_scores_cleanliness"), 0.0)
+        item["review_scores_checkin"] = _to_float(ex.get("review_scores_checkin"), 0.0)
+        item["review_scores_communication"] = _to_float(ex.get("review_scores_communication"), 0.0)
+        item["review_scores_location"] = _to_float(ex.get("review_scores_location"), 0.0)
+        item["review_scores_value"] = _to_float(ex.get("review_scores_value"), 0.0)
+
+    return sampled
+
+
+def _normalize_landmark(name: str) -> str:
+    mapping = {
+        "Menara Eiffel": "Eiffel Tower",
+        "Museum Louvre": "Louvre Museum",
+        "Eiffel Tower": "Eiffel Tower",
+        "Louvre Museum": "Louvre Museum",
+        "Notre-Dame": "Notre-Dame",
+    }
+    return mapping.get(name, "Eiffel Tower")
+
+
+def _filter_cross_manual(
+    data: list[dict[str, Any]],
+    district: Optional[str] = None,
+    price_bucket: Optional[int] = None,
+    room_type: Optional[str] = None,
+    superhost_only: bool = False,
+    instant_only: bool = False,
+    max_distance_km: Optional[float] = None,
+    landmark: str = "Eiffel Tower",
+) -> list[dict[str, Any]]:
+    """Menghitung jarak landmark + menerapkan filter silang & preferensi tambahan secara manual."""
+    canonical_lm = _normalize_landmark(landmark)
+    lm = LANDMARK.get(canonical_lm, LANDMARK["Eiffel Tower"])
+    lat_l, lon_l = lm["lat"], lm["lon"]
+
+    hasil: list[dict[str, Any]] = []
     for item in data:
-        # Cek area
-        if area != "Semua Area" and item["neighbourhood"] != area:
+        if district is not None and item["neighbourhood"] != district:
             continue
-        # Cek tipe kamar
-        if tipe_kamar != "Semua Tipe" and item["room_type"] != tipe_kamar:
+        if room_type is not None and item["room_type"] != room_type:
             continue
-        # Cek harga
-        if item["price"] > max_budget:
+        if price_bucket is not None:
+            bucket = min(int(item["price"] // 50) * 50, 500)
+            if bucket != price_bucket:
+                continue
+        if superhost_only and not item.get("host_is_superhost", False):
             continue
-        # Cek kapasitas tamu
-        if item["accommodates"] < jumlah_tamu:
-            continue
-        # Cek fasilitas wajib 
-        lengkap = True
-        for f in fasilitas_wajib:
-            ada = False
-            for a in item["amenities"]:
-                if a == f:
-                    ada = True
-                    break
-            if not ada:
-                lengkap = False
-                break
-        if not lengkap:
+        if instant_only and not item.get("instant_bookable", False):
             continue
 
-        hasil.append(item)
+        jarak = hitung_jarak(item["latitude"], item["longitude"], lat_l, lon_l)
+        if max_distance_km is not None and jarak > max_distance_km:
+            continue
+
+        salinan = dict(item)
+        salinan["jarak"] = round(jarak, 4)
+        hasil.append(salinan)
     return hasil
 
 
-# BAGIAN 3: MERGE SORT MANUAL
-
-def merge(left, right, key, descending):
-    """Menggabungkan dua list yang sudah terurut."""
-    hasil = []
-    i = 0
-    j = 0
-    while i < len(left) and j < len(right):
-        if descending:
-            ambil_kiri = left[i][key] >= right[j][key]
-        else:
-            ambil_kiri = left[i][key] <= right[j][key]
-
-        if ambil_kiri:
-            hasil.append(left[i])
-            i += 1
-        else:
-            hasil.append(right[j])
-            j += 1
-
-    # Sisa elemen
-    while i < len(left):
-        hasil.append(left[i])
-        i += 1
-    while j < len(right):
-        hasil.append(right[j])
-        j += 1
-    return hasil
+def _criterion_to_sort(criterion: str) -> tuple[str, bool]:
+    mapping = {
+        "price_asc": ("price", True),
+        "price_desc": ("price", False),
+        "distance_asc": ("jarak", True),
+        "guests_desc": ("accommodates", False),
+        "rating_desc": ("review_scores_rating", False),
+    }
+    return mapping.get(criterion, ("review_scores_rating", False))
 
 
-def merge_sort(data, key, descending):
-    """Pengurutan rekursif: bagi dua, urutkan, lalu gabungkan."""
-    if len(data) <= 1:
-        return data
-    tengah = len(data) // 2
-    left = merge_sort(data[:tengah], key, descending)
-    right = merge_sort(data[tengah:], key, descending)
-    return merge(left, right, key, descending)
+def _trace_item(name: str, big_o: str, elapsed_ms: float, detail: str) -> dict[str, Any]:
+    return {
+        "name": name,
+        "bigO": big_o,
+        "elapsedMs": round(elapsed_ms, 3),
+        "detail": detail,
+    }
 
 
-# BAGIAN TAMBAHAN: JARAK KE LANDMARK & HASH TABLE
+# ======================================================================
+# INISIALISASI DATA, AUTH HASH TABLE, FAVORITES STACK & BOOKINGS
+# ======================================================================
 
-LANDMARK = {
-    "Menara Eiffel": (48.8584, 2.2945),
-    "Museum Louvre": (48.8606, 2.3376),
-    "Notre-Dame": (48.8530, 2.3499),
+DATA_PARIS: list[dict[str, Any]] = _load_integrated_data()
+DATA_SORTED_BY_ID: list[dict[str, Any]] = merge_sort(DATA_PARIS, key="id", ascending=True)
+SEARCH_INDEX = build_search_index(DATA_PARIS)
+
+_PARIS_AREA_RAW = rata_harga_per_area(DATA_PARIS)
+ALL_DISTRICTS = [
+    d["n"]
+    for d in merge_sort([{"n": a} for a in _PARIS_AREA_RAW], key="n", ascending=True)
+]
+PARIS_AVG_PRICE = (
+    sum(item["price"] for item in DATA_PARIS) / len(DATA_PARIS) if DATA_PARIS else 0.0
+)
+PARIS_DISTRICT_AVERAGES = {
+    area: {"avg": round(info["avg"], 2), "count": info["count"]}
+    for area, info in _PARIS_AREA_RAW.items()
 }
+PARIS_SUB_SCORES = rata_sub_skor(DATA_PARIS)
 
+# Role 1 Hash Table Auth + pemisahan role (user / admin)
+USERS = buat_users()  # akun default Raynald: raynald / nugas
+USERS.put("admin", "admin123")
+USERS.put("user", "user123")
 
-def hitung_jarak(lat1, lon1, lat2, lon2):
-    """Jarak garis lurus (km) dengan Pythagoras. Di Paris: 1° lat ≈ 111 km, 1° lon ≈ 73 km."""
-    dy = (lat1 - lat2) * 111
-    dx = (lon1 - lon2) * 73
-    return (dx ** 2 + dy ** 2) ** 0.5
+USER_ROLES = HashTable()
+USER_ROLES.put("raynald", "user")
+USER_ROLES.put("user", "user")
+USER_ROLES.put("admin", "admin")
 
+# Role 1 Linked-List Stack Favorit per user
+FAVORITES = buat_favorites()
 
-def rata_harga_per_area(data):
-    """Hash table (dictionary): key = nama area, value = [total harga, jumlah]."""
-    tabel = {}
-    for item in data:
-        area = item["neighbourhood"]
-        if area not in tabel:
-            tabel[area] = [0, 0]
-        tabel[area][0] += item["price"]
-        tabel[area][1] += 1
-
-    rata = {}
-    for area in tabel:
-        rata[area] = tabel[area][0] / tabel[area][1]
-    return rata
-
-
-def sebaran_harga(data):
-    """Hash table: hitung jumlah penginapan tiap rentang harga €50."""
-    tabel = {}
-    for item in data:
-        batas = min(int(item["price"] // 50) * 50, 500)  # 500 ke atas digabung
-        tabel[batas] = tabel.get(batas, 0) + 1
-    return tabel
-
-
-def ukur_waktu(data):
-    """Rata-rata waktu (ms) dari 5 kali percobaan untuk tiap ukuran data."""
-    hasil = []
-    for n in [500, 1000, 2000]:
-        bagian = data[:n]
-        total_search = 0
-        total_sort = 0
-        for _ in range(5):
-            mulai = time.perf_counter()
-            linear_search(bagian, "Semua Area", "Semua Tipe", float("inf"), 1, [])
-            total_search += time.perf_counter() - mulai
-
-            mulai = time.perf_counter()
-            merge_sort(bagian, "price", False)
-            total_sort += time.perf_counter() - mulai
-        hasil.append({"Jumlah data": len(bagian),
-                      "Linear Search": total_search / 5 * 1000,
-                      "Merge Sort": total_sort / 5 * 1000})
-    return hasil
-
-
-# BAGIAN 4: TAMPILAN UI STREAMLIT & PETA FOLIUM
-
-st.set_page_config(page_title="Temukan Tempat Menginap di Paris", layout="wide")
-
-# ---------- CSS kustom (tema hangat ala travel editorial) ----------
-CSS = f"""
-<style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap');
-
-html, body, [class*="css"], .stApp {{ font-family: 'DM Sans', 'Segoe UI', sans-serif; }}
-.stApp {{ background-color: #FAF9F6; }}
-[data-testid="stHeader"] {{ background: transparent; }}
-footer {{ visibility: hidden; }}
-
-/* Sidebar */
-[data-testid="stSidebar"] {{ background-color: #F3EFE8; border-right: 1px solid #EAE6DF; }}
-[data-testid="stSidebar"] label, [data-testid="stSidebar"] p, [data-testid="stSidebar"] span {{ color: {NAVY}; }}
-.sidebar-title {{
-    font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
-    color: {CORAL}; margin: 1.2rem 0 0.4rem 0;
-}}
-
-/* Judul */
-.hero-title {{
-    font-family: 'Fraunces', Georgia, serif; font-weight: 700; font-size: 2.5rem;
-    line-height: 1.15; color: {NAVY}; margin: 0.5rem 0 0.4rem 0;
-}}
-.hero-sub {{ color: #64748B; font-size: 1.05rem; margin-bottom: 1.6rem; max-width: 640px; }}
-.result-summary {{ color: {NAVY}; font-size: 1rem; font-weight: 500; margin-bottom: 1rem; }}
-.result-summary b {{ color: {CORAL}; }}
-.section-label {{
-    font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
-    color: #94A3B8; margin-bottom: 0.6rem;
-}}
-
-/* Kartu penginapan */
-.card {{
-    background: #FFFFFF; border: 1px solid #EAE6DF; border-radius: 14px;
-    padding: 18px 20px; margin-bottom: 14px; transition: box-shadow 0.2s ease, transform 0.2s ease;
-}}
-.card:hover {{ box-shadow: 0 8px 24px rgba(30, 41, 59, 0.10); transform: translateY(-2px); }}
-.card-best {{ border-color: {CORAL}; }}
-.card-top {{ display: flex; justify-content: space-between; align-items: center; gap: 10px; }}
-.card-left {{ display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }}
-.badge {{
-    background: #F1EEE8; color: {NAVY}; font-size: 0.75rem; font-weight: 700;
-    padding: 4px 10px; border-radius: 999px;
-}}
-.badge-best {{ background: {CORAL}; color: #FFFFFF; }}
-.meta {{ color: #64748B; font-size: 0.85rem; }}
-.score {{ color: {NAVY}; font-size: 0.9rem; font-weight: 600; white-space: nowrap; }}
-.score-star {{ color: {CORAL}; }}
-.card-name {{ color: {NAVY}; font-size: 1.12rem; font-weight: 700; line-height: 1.35; margin: 12px 0 14px 0; }}
-.card-bottom {{ display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; }}
-.guests {{ color: #64748B; font-size: 0.85rem; margin-bottom: 8px; }}
-.pill {{
-    display: inline-block; background: #F1F5F9; color: #475569; font-size: 0.75rem;
-    padding: 3px 10px; border-radius: 999px; margin: 0 6px 4px 0;
-}}
-.price {{ color: {CORAL}; font-size: 1.6rem; font-weight: 700; white-space: nowrap; }}
-.price span {{ color: #64748B; font-size: 0.85rem; font-weight: 400; }}
-
-.empty-box {{
-    background: #FFFFFF; border: 1px dashed #D9D3C7; border-radius: 14px;
-    padding: 28px; text-align: center; color: #64748B;
-}}
-.empty-box b {{ color: {NAVY}; }}
-</style>
-"""
-st.markdown(CSS, unsafe_allow_html=True)
-
-
-def buat_kartu_html(nomor, item):
-    """Membuat HTML satu kartu rekomendasi."""
-    # Badge peringkat
-    if nomor == 1:
-        badge = '<span class="badge badge-best">Pilihan Terbaik #1</span>'
-        kelas_kartu = "card card-best"
-    else:
-        badge = f'<span class="badge">#{nomor}</span>'
-        kelas_kartu = "card"
-
-    # Skor ulasan
-    if item["review_scores_rating"] > 0:
-        skor = f'<span class="score-star">★</span> {item["review_scores_rating"]:.0f}/100'
-    else:
-        skor = "Belum ada ulasan"
-
-    # Maksimal 3 fasilitas unggulan
-    pills = ""
-    jumlah_pill = 0
-    for f in FASILITAS_UNGGULAN:
-        if jumlah_pill == 3:
-            break
-        if f in item["amenities"]:
-            pills += f'<span class="pill">{html.escape(f)}</span>'
-            jumlah_pill += 1
-
-    nama = html.escape(item["name"])
-    area = html.escape(item["neighbourhood"])
-    tipe = html.escape(item["room_type"])
-
-    # HTML ditulis tanpa indentasi agar tidak dianggap code block oleh Markdown
-    return (
-        f'<div class="{kelas_kartu}">'
-        f'<div class="card-top">'
-        f'<div class="card-left">{badge}<span class="meta">{area} • {tipe}</span></div>'
-        f'<div class="score">{skor}</div>'
-        f'</div>'
-        f'<div class="card-name">{nama}</div>'
-        f'<div class="card-bottom">'
-        f'<div><div class="guests">Untuk {item["accommodates"]} tamu • {item["jarak"]:.1f} km ke {landmark} (garis lurus)</div>{pills}</div>'
-        f'<div class="price">€{item["price"]:.0f}<span> / malam</span></div>'
-        f'</div>'
-        f'</div>'
-    )
-
-
-def buat_marker_html(nomor):
-    """Membuat pin bulat bernomor: coral untuk #1, navy untuk lainnya."""
-    if nomor == 1:
-        warna, ukuran = CORAL, 38
-    else:
-        warna, ukuran = NAVY, 30
-    return (
-        f'<div style="background:{warna};color:#fff;width:{ukuran}px;height:{ukuran}px;'
-        f'border-radius:50%;border:3px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,0.35);'
-        f'display:flex;align-items:center;justify-content:center;'
-        f'font:700 {12 if nomor > 1 else 14}px sans-serif;">{nomor}</div>'
-    )
-
-
-data_paris = load_data()
-
-# ---------- Sidebar: filter ----------
-st.sidebar.markdown('<div class="sidebar-title">Preferensi Menginap</div>', unsafe_allow_html=True)
-
-daftar_area = []
-for item in data_paris:
-    if item["neighbourhood"] not in daftar_area:
-        daftar_area.append(item["neighbourhood"])
-daftar_area = merge_sort([{"n": a} for a in daftar_area], "n", False)
-pilihan_area = ["Semua Area"] + [d["n"] for d in daftar_area]
-
-area = st.sidebar.selectbox("Area (Arrondissement)", pilihan_area)
-tipe_kamar = st.sidebar.selectbox("Tipe Kamar", ["Semua Tipe", "Entire place", "Private room", "Shared room"])
-
-harga_tertinggi = int(max(item["price"] for item in data_paris))
-max_budget = st.sidebar.slider("Anggaran maksimal per malam (EUR)", 10, min(harga_tertinggi, 1000), 150, step=5)
-jumlah_tamu = st.sidebar.number_input("Jumlah tamu", min_value=1, max_value=16, value=2)
-
-st.sidebar.markdown('<div class="sidebar-title">Fasilitas Wajib</div>', unsafe_allow_html=True)
-fasilitas_wajib = []
-for f in FASILITAS_PILIHAN:
-    if st.sidebar.checkbox(f):
-        fasilitas_wajib.append(f)
-
-st.sidebar.markdown('<div class="sidebar-title">Urutan & Jumlah Tampilan</div>', unsafe_allow_html=True)
-urutan = st.sidebar.radio("Urutkan berdasarkan",
-                          ["Rating tertinggi", "Harga termurah", "Harga termahal", "Jarak terdekat"])
-landmark = st.sidebar.selectbox("Landmark acuan jarak", list(LANDMARK))
-top_n = st.sidebar.slider("Jumlah rekomendasi (Top-N)", 1, 20, 10)
-
-# ---------- Proses: search lalu sort ----------
-mulai = time.perf_counter()
-hasil_cari = linear_search(data_paris, area, tipe_kamar, max_budget, jumlah_tamu, fasilitas_wajib)
-waktu_search = (time.perf_counter() - mulai) * 1000
-
-# Tambahkan jarak (garis lurus) ke landmark pada setiap hasil
-lat_l, lon_l = LANDMARK[landmark]
-for item in hasil_cari:
-    item["jarak"] = hitung_jarak(item["latitude"], item["longitude"], lat_l, lon_l)
-
-mulai = time.perf_counter()
-if urutan == "Rating tertinggi":
-    hasil_urut = merge_sort(hasil_cari, "review_scores_rating", True)
-elif urutan == "Harga termurah":
-    hasil_urut = merge_sort(hasil_cari, "price", False)
-elif urutan == "Harga termahal":
-    hasil_urut = merge_sort(hasil_cari, "price", True)
-else:
-    hasil_urut = merge_sort(hasil_cari, "jarak", False)
-waktu_sort = (time.perf_counter() - mulai) * 1000
-
-rekomendasi = hasil_urut[:top_n]
-
-# ---------- Halaman utama ----------
-st.markdown('<div class="hero-title">Temukan Tempat Menginap Terbaik di Paris</div>', unsafe_allow_html=True)
-st.markdown(
-    '<div class="hero-sub">Jelajahi pilihan penginapan pilihan di berbagai sudut kota Paris '
-    'sesuai gaya perjalanan dan anggaranmu.</div>',
-    unsafe_allow_html=True,
+app = FastAPI(title="ParisStay API", version="2.0.0")
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["http://localhost:3000", "http://127.0.0.1:3000"],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
 )
 
-kolom_kiri, kolom_kanan = st.columns([1, 1.2], gap="large")
 
-with kolom_kiri:
-    if len(rekomendasi) > 0:
-        st.markdown(
-            f'<div class="result-summary">Menampilkan Top <b>{len(rekomendasi)}</b> dari '
-            f'<b>{len(hasil_cari)}</b> penginapan yang cocok untukmu</div>',
-            unsafe_allow_html=True,
+class AuthPayload(BaseModel):
+    username: str
+    password: str
+    role: str = "user"
+
+
+class FavoritePushPayload(BaseModel):
+    username: str = "raynald"
+    listingId: int
+
+
+class FavoritePopPayload(BaseModel):
+    username: str = "raynald"
+
+
+class FiltersPayload(BaseModel):
+    query: str = ""
+    area: str = "All Districts"
+    roomType: str = "All Types"
+    minPrice: float = 0.0
+    maxPrice: float = 1000.0
+    minGuests: int = 1
+    minRating: float = 0.0
+    superhostOnly: bool = False
+    instantOnly: bool = False
+    requiredAmenities: list[str] = Field(default_factory=list)
+    maxDistanceKm: Optional[float] = None
+    landmark: str = "Eiffel Tower"
+
+
+class QueryPayload(BaseModel):
+    filters: FiltersPayload = Field(default_factory=FiltersPayload)
+    sortCriterion: str = "rating_desc"
+    sortAlgorithm: str = "merge"
+    topN: int = 12
+    page: int = 1
+    pageSize: int = 12
+    clickedDistrict: Optional[str] = None
+    clickedPriceBucket: Optional[int] = None
+    clickedRoomType: Optional[str] = None
+    wishlistIds: list[int] = Field(default_factory=list)
+    showWishlistOnly: bool = False
+
+
+# ======================================================================
+# ENDPOINT AUTH (HASH TABLE ROLE 1)
+# ======================================================================
+
+@app.post("/api/auth/login")
+def api_login(payload: AuthPayload) -> dict[str, Any]:
+    t0 = perf_counter_ns()
+    ok, _ = auth_login(USERS, payload.username, payload.password)
+    uname = payload.username.strip().lower()
+    role = USER_ROLES.get(uname) or "user"
+    elapsed_ms = (perf_counter_ns() - t0) / 1_000_000.0
+
+    if not ok:
+        raise HTTPException(status_code=401, detail="Invalid username or password.")
+
+    return {
+        "ok": True,
+        "message": "Signed in successfully.",
+        "user": {"username": uname, "role": role},
+        "loadedMs": round(elapsed_ms, 3),
+        "algorithmTrace": [
+            _trace_item(
+                "Sign In",
+                "O(1)",
+                elapsed_ms,
+                f"Signed in as {uname}",
+            )
+        ],
+    }
+
+
+@app.post("/api/auth/register")
+def api_register(payload: AuthPayload) -> dict[str, Any]:
+    t0 = perf_counter_ns()
+    ok, raw_message = auth_register(USERS, payload.username, payload.password)
+    uname = payload.username.strip().lower()
+    role = "user"
+    if ok:
+        USER_ROLES.put(uname, role)
+    elapsed_ms = (perf_counter_ns() - t0) / 1_000_000.0
+
+    if not ok:
+        lower_msg = raw_message.lower()
+        if "kosong" in lower_msg:
+            err_msg = "Username and password are required."
+        elif "terdaftar" in lower_msg or "sudah" in lower_msg:
+            err_msg = "Username is already taken."
+        else:
+            err_msg = "Registration failed."
+        raise HTTPException(status_code=400, detail=err_msg)
+
+    return {
+        "ok": True,
+        "message": "Account created successfully.",
+        "user": {"username": uname, "role": role},
+        "loadedMs": round(elapsed_ms, 3),
+        "algorithmTrace": [
+            _trace_item(
+                "Create Account",
+                "O(1)",
+                elapsed_ms,
+                f"Registered {uname}",
+            )
+        ],
+    }
+
+
+# ======================================================================
+# ENDPOINT FAVORIT STACK (LINKED LIST LIFO ROLE 1)
+# ======================================================================
+
+def _attach_distance(items: list[dict[str, Any]], landmark: str = "Eiffel Tower") -> list[dict[str, Any]]:
+    canonical_lm = _normalize_landmark(landmark)
+    lm = LANDMARK.get(canonical_lm, LANDMARK["Eiffel Tower"])
+    enriched = []
+    for item in items:
+        copy_item = dict(item)
+        copy_item["jarak"] = round(
+            hitung_jarak(item["latitude"], item["longitude"], lm["lat"], lm["lon"]), 4
+        )
+        enriched.append(
+            enrich_listing_metrics(
+                copy_item,
+                PARIS_AVG_PRICE,
+                PARIS_DISTRICT_AVERAGES,
+                canonical_lm,
+            )
+        )
+    return enriched
+
+
+@app.get("/api/favorites")
+def api_get_favorites(
+    username: str = Query("raynald"),
+    landmark: str = Query("Eiffel Tower"),
+) -> dict[str, Any]:
+    t0 = perf_counter_ns()
+    items = lihat_favorit(FAVORITES, username, DATA_PARIS)
+    elapsed_ms = (perf_counter_ns() - t0) / 1_000_000.0
+    enriched = _attach_distance(items, landmark)
+    return {
+        "items": enriched,
+        "ids": [it["id"] for it in enriched],
+        "count": len(enriched),
+        "topId": enriched[0]["id"] if enriched else None,
+        "loadedMs": round(elapsed_ms, 3),
+        "algorithmTrace": [
+            _trace_item(
+                "Load Favorites",
+                "O(k)",
+                elapsed_ms,
+                f"Loaded {len(enriched)} saved stays",
+            )
+        ],
+    }
+
+
+@app.post("/api/favorites/push")
+def api_push_favorite(payload: FavoritePushPayload) -> dict[str, Any]:
+    target = binary_search(DATA_SORTED_BY_ID, payload.listingId, key="id")
+    if target is None:
+        raise HTTPException(status_code=404, detail="Listing not found.")
+
+    t0 = perf_counter_ns()
+    ok, _ = tambah_favorit(FAVORITES, payload.username, payload.listingId)
+    elapsed_ms = (perf_counter_ns() - t0) / 1_000_000.0
+    items = _attach_distance(lihat_favorit(FAVORITES, payload.username, DATA_PARIS))
+
+    return {
+        "ok": ok,
+        "message": "Added to favorites." if ok else "Already saved in favorites.",
+        "items": items,
+        "ids": [it["id"] for it in items],
+        "count": len(items),
+        "loadedMs": round(elapsed_ms, 3),
+        "algorithmTrace": [
+            _trace_item(
+                "Added to Favorites",
+                "O(1)",
+                elapsed_ms,
+                f"Saved #{payload.listingId}",
+            )
+        ],
+    }
+
+
+@app.post("/api/favorites/pop")
+def api_pop_favorite(payload: FavoritePopPayload) -> dict[str, Any]:
+    t0 = perf_counter_ns()
+    popped_id = undo_favorit(FAVORITES, payload.username)
+    elapsed_ms = (perf_counter_ns() - t0) / 1_000_000.0
+
+    popped_listing = (
+        binary_search(DATA_SORTED_BY_ID, popped_id, key="id")
+        if popped_id is not None
+        else None
+    )
+    items = _attach_distance(lihat_favorit(FAVORITES, payload.username, DATA_PARIS))
+
+    return {
+        "ok": popped_id is not None,
+        "message": (
+            f"Removed {popped_listing['name']} from favorites."
+            if popped_listing
+            else "Your favorites list is empty."
+        ),
+        "poppedId": popped_id,
+        "poppedListing": popped_listing,
+        "items": items,
+        "ids": [it["id"] for it in items],
+        "count": len(items),
+        "loadedMs": round(elapsed_ms, 3),
+        "algorithmTrace": [
+            _trace_item(
+                "Removed Last Favorite",
+                "O(1)",
+                elapsed_ms,
+                f"Removed #{popped_id}" if popped_id is not None else "Empty list",
+            )
+        ],
+    }
+
+
+# ======================================================================
+# ENDPOINT CORE EXPLORE, ANALYTICS & BENCHMARK (ROLE 2, 3, 4)
+# ======================================================================
+
+@app.get("/api/health")
+def api_health() -> dict[str, Any]:
+    return {"status": "ok", "listings": len(DATA_PARIS)}
+
+
+@app.get("/api/meta")
+def api_meta() -> dict[str, Any]:
+    return {
+        "totalListings": len(DATA_PARIS),
+        "parisAvgPrice": round(PARIS_AVG_PRICE, 2),
+        "allDistricts": ALL_DISTRICTS,
+        "districtAverages": PARIS_DISTRICT_AVERAGES,
+        "parisSubScores": PARIS_SUB_SCORES,
+        "landmarks": LANDMARK,
+    }
+
+
+@app.post("/api/query")
+def api_query(payload: QueryPayload) -> dict[str, Any]:
+    f = payload.filters
+    min_stars = round(f.minRating / 20.0, 2) if f.minRating > 0 else None
+    search_area = "Semua Area" if f.area in ("All Districts", "Semua Area", "") else f.area
+    search_room_type = "Semua Tipe" if f.roomType in ("All Types", "Semua Tipe", "") else f.roomType
+    canonical_landmark = _normalize_landmark(f.landmark)
+
+    # 1. Role 2: Linear Search Manual (multi-filter) + Accent-folded Fuzzy Search (fuzzy_search.py)
+    has_query = bool(f.query.strip())
+    t_search_start = perf_counter_ns()
+    raw_matches = linear_search(
+        DATA_PARIS,
+        area=search_area,
+        tipe_kamar=search_room_type,
+        max_budget=f.maxPrice,
+        jumlah_tamu=f.minGuests,
+        fasilitas_wajib=f.requiredAmenities,
+        query="",
+        min_budget=f.minPrice,
+        min_rating=min_stars,
+        skala_rating=100,
+    )
+    if has_query:
+        raw_matches = fuzzy_filter(raw_matches, f.query, index=SEARCH_INDEX)
+    search_ms = (perf_counter_ns() - t_search_start) / 1_000_000.0
+
+    # Hitung jarak landmark & terapkan preferensi tambahan (Superhost/Instant/MaxDistance)
+    base_results = _filter_cross_manual(
+        raw_matches,
+        superhost_only=f.superhostOnly,
+        instant_only=f.instantOnly,
+        max_distance_km=f.maxDistanceKm,
+        landmark=canonical_landmark,
+    )
+
+    # Sumber agar pill tipe kamar tetap tampil semua saat salah satu tipe dipilih
+    if search_room_type != "Semua Tipe":
+        raw_all_rt = linear_search(
+            DATA_PARIS,
+            area=search_area,
+            tipe_kamar="Semua Tipe",
+            max_budget=f.maxPrice,
+            jumlah_tamu=f.minGuests,
+            fasilitas_wajib=f.requiredAmenities,
+            query="",
+            min_budget=f.minPrice,
+            min_rating=min_stars,
+            skala_rating=100,
+        )
+        if has_query:
+            raw_all_rt = fuzzy_filter(raw_all_rt, f.query, index=SEARCH_INDEX)
+        room_type_source = _filter_cross_manual(
+            raw_all_rt,
+            superhost_only=f.superhostOnly,
+            instant_only=f.instantOnly,
+            max_distance_km=f.maxDistanceKm,
+            landmark=canonical_landmark,
         )
     else:
-        st.markdown(
-            '<div class="empty-box"><b>Belum ada penginapan yang cocok</b><br>'
-            'Coba naikkan anggaran, kurangi jumlah fasilitas wajib, atau pilih area lain.</div>',
-            unsafe_allow_html=True,
+        room_type_source = base_results
+
+    # 2. Cross-filter klik grafik & favorit
+    filtered_results = _filter_cross_manual(
+        base_results,
+        district=payload.clickedDistrict if search_area == "Semua Area" else None,
+        price_bucket=payload.clickedPriceBucket,
+        room_type=payload.clickedRoomType if search_room_type == "Semua Tipe" else None,
+        landmark=canonical_landmark,
+    )
+    if payload.showWishlistOnly:
+        wishlist_set = set(payload.wishlistIds)
+        filtered_results = [it for it in filtered_results if it["id"] in wishlist_set]
+
+    # 3. Role 3: Sorting Manual (quick / merge / insertion)
+    sort_key, sort_asc = _criterion_to_sort(payload.sortCriterion)
+    algo = payload.sortAlgorithm if payload.sortAlgorithm in ("quick", "merge", "insertion") else "merge"
+    t_sort_start = perf_counter_ns()
+    sorted_results = sort_listings(
+        filtered_results,
+        algorithm=algo,
+        key=sort_key,
+        ascending=sort_asc,
+    )
+    sort_ms = (perf_counter_ns() - t_sort_start) / 1_000_000.0
+
+    # 4. Pagination halaman
+    page_size = max(1, min(48, payload.pageSize or payload.topN))
+    total_items = len(sorted_results)
+    total_pages = max(1, math.ceil(total_items / page_size))
+    current_page = max(1, min(payload.page, total_pages))
+    start_idx = (current_page - 1) * page_size
+    page_items = sorted_results[start_idx : start_idx + page_size]
+
+    # 5. Role 4 & 5: Hash Table agregasi, ETA, & payload grafik
+    t_agg_start = perf_counter_ns()
+    charts_and_kpi = build_query_analytics(
+        base_results=base_results,
+        filtered_results=filtered_results,
+        recommendations=page_items,
+        total_listings=len(DATA_PARIS),
+        paris_avg_price=PARIS_AVG_PRICE,
+        room_type_source=room_type_source,
+        landmark_name=canonical_landmark,
+        district_averages=PARIS_DISTRICT_AVERAGES,
+    )
+    recommendations = [
+        enrich_listing_metrics(
+            item,
+            PARIS_AVG_PRICE,
+            PARIS_DISTRICT_AVERAGES,
+            canonical_landmark,
         )
+        for item in page_items
+    ]
+    agg_ms = (perf_counter_ns() - t_agg_start) / 1_000_000.0
+    total_loaded_ms = round(search_ms + sort_ms + agg_ms, 3)
 
-    for nomor, item in enumerate(rekomendasi, start=1):
-        st.markdown(buat_kartu_html(nomor, item), unsafe_allow_html=True)
+    sort_label = {"quick": "Quick Sort", "merge": "Merge Sort", "insertion": "Insertion Sort"}[algo]
+    sort_big_o = "O(n²)" if algo == "insertion" else "O(n log n)"
 
-    # Detail teknis disembunyikan di expander
-    with st.expander("Lihat Performa Algoritma (Linear Search & Merge Sort)"):
-        m1, m2 = st.columns(2)
-        m1.metric("Linear Search", f"{waktu_search:.3f} ms")
-        m2.metric("Merge Sort", f"{waktu_sort:.3f} ms")
-        st.caption(f"Linear Search memeriksa {len(data_paris)} penginapan, "
-                   f"Merge Sort mengurutkan {len(hasil_cari)} hasil.")
-
-with kolom_kanan:
-    st.markdown('<div class="section-label">Lokasi Rekomendasi</div>', unsafe_allow_html=True)
-
-    # Hitung pusat dan zoom peta sendiri dari sebaran pin (lebih stabil daripada fit_bounds)
-    pusat, zoom = [48.8566, 2.3522], 12  # pusat kota Paris
-    if len(rekomendasi) > 0:
-        lat_min = min(item["latitude"] for item in rekomendasi)
-        lat_max = max(item["latitude"] for item in rekomendasi)
-        lon_min = min(item["longitude"] for item in rekomendasi)
-        lon_max = max(item["longitude"] for item in rekomendasi)
-        pusat = [(lat_min + lat_max) / 2, (lon_min + lon_max) / 2]
-
-        # Sebaran dalam derajat + margin, lalu cari zoom terbesar yang masih memuat semua pin
-        sebar_lon = max((lon_max - lon_min) * 1.4, 0.004)
-        sebar_lat = max((lat_max - lat_min) * 1.4, 0.004) / math.cos(math.radians(pusat[0]))
-        zoom_lon = math.log2(360 * 650 / (256 * sebar_lon))
-        zoom_lat = math.log2(360 * 560 / (256 * sebar_lat))
-        zoom = int(max(10, min(15, zoom_lon, zoom_lat)))
-
-    if CARTO_API_KEY:
-        peta = folium.Map(location=pusat, zoom_start=zoom, tiles=None)
-        folium.TileLayer(
-            tiles="https://basemaps.cartocdn.com/rastertiles/light_all/{z}/{x}/{y}.png?key=" + CARTO_API_KEY,
-            attr="© OpenStreetMap contributors © CARTO",
-        ).add_to(peta)
-    else:
-        peta = folium.Map(location=pusat, zoom_start=zoom, tiles=None)
-        folium.TileLayer(
-            tiles="https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
-            attr="Tiles © Esri — Esri, DeLorme, NAVTEQ",
-            max_zoom=16,
-        ).add_to(peta)
-        # Lapisan nama jalan & tempat di atas peta dasar
-        folium.TileLayer(
-            tiles="https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}",
-            attr="Tiles © Esri",
-            max_zoom=16,
-        ).add_to(peta)
-
-    for nomor, item in enumerate(rekomendasi, start=1):
-        popup_html = (
-            f'<div style="font-family:sans-serif;min-width:170px;">'
-            f'<div style="font-weight:700;color:{NAVY};margin-bottom:4px;">#{nomor} {html.escape(item["name"])}</div>'
-            f'<div style="color:#64748B;font-size:12px;">{html.escape(item["neighbourhood"])}</div>'
-            f'<div style="color:{CORAL};font-weight:700;margin-top:6px;">€{item["price"]:.0f} / malam</div>'
-            f'</div>'
-        )
-        ukuran = 38 if nomor == 1 else 30
-        folium.Marker(
-            location=[item["latitude"], item["longitude"]],
-            popup=folium.Popup(popup_html, max_width=260),
-            tooltip=f"#{nomor} · €{item['price']:.0f}",
-            icon=folium.DivIcon(
-                html=buat_marker_html(nomor),
-                icon_size=(ukuran, ukuran),
-                icon_anchor=(ukuran // 2, ukuran // 2),
+    return {
+        **charts_and_kpi,
+        "pagination": {
+            "page": current_page,
+            "pageSize": page_size,
+            "totalItems": total_items,
+            "totalPages": total_pages,
+        },
+        "searchMetrics": {
+            "inspectedCount": len(DATA_PARIS),
+            "elapsedMs": round(search_ms, 3),
+        },
+        "sortMetrics": {
+            "elapsedMs": round(sort_ms, 3),
+        },
+        "loadedMs": total_loaded_ms,
+        "algorithmTrace": [
+            _trace_item(
+                "Search & Filter",
+                "O(n)",
+                search_ms,
+                f"Checked {len(DATA_PARIS):,} stays, {len(filtered_results)} matched",
             ),
-            z_index_offset=1000 if nomor == 1 else 0,
-        ).add_to(peta)
+            _trace_item(
+                sort_label,
+                sort_big_o,
+                sort_ms,
+                f"Sorted {len(filtered_results)} stays ({sort_key})",
+            ),
+            _trace_item(
+                "Analytics",
+                "O(n)",
+                agg_ms,
+                "Computed district & price breakdown",
+            ),
+        ],
+        "recommendations": recommendations,
+    }
 
-    st_folium(peta, width=None, height=680, returned_objects=[])
 
-# ---------- Visualisasi ----------
-st.markdown('<div class="section-label">Analisis Data</div>', unsafe_allow_html=True)
-tab1, tab2, tab3 = st.tabs(["Harga per Area", "Sebaran Harga", "Performa Algoritma"])
+@app.get("/api/listing/{listing_id}")
+def api_listing_detail(listing_id: int) -> dict[str, Any]:
+    t0 = perf_counter_ns()
+    item = binary_search(DATA_SORTED_BY_ID, listing_id, key="id")
+    elapsed_ms = (perf_counter_ns() - t0) / 1_000_000.0
 
-with tab1:
-    rata = rata_harga_per_area(data_paris)
-    df_area = pd.DataFrame({"Area": list(rata.keys()), "Rata-rata harga (EUR)": list(rata.values())})
-    st.bar_chart(df_area, x="Area", y="Rata-rata harga (EUR)", color=CORAL, horizontal=True, height=550)
+    if item is None:
+        raise HTTPException(status_code=404, detail="Listing not found.")
 
-with tab2:
-    tabel = sebaran_harga(data_paris)
-    # Urutkan rentang harga dengan merge sort
-    baris = merge_sort([{"batas": b, "jumlah": tabel[b]} for b in tabel], "batas", False)
-    label = [f"{d['batas']:03d}+" if d["batas"] == 500 else f"{d['batas']:03d}-{d['batas'] + 49:03d}" for d in baris]
-    df_harga = pd.DataFrame({"Rentang harga (EUR)": label, "Jumlah penginapan": [d["jumlah"] for d in baris]})
-    st.bar_chart(df_harga, x="Rentang harga (EUR)", y="Jumlah penginapan", color=NAVY)
+    distances: dict[str, float] = {}
+    landmark_etas: dict[str, dict[str, Any]] = {}
+    for lm_name, lm in LANDMARK.items():
+        km = round(hitung_jarak(item["latitude"], item["longitude"], lm["lat"], lm["lon"]), 2)
+        mins, mode = estimate_travel_eta(km)
+        distances[lm_name] = km
+        landmark_etas[lm_name] = {
+            "km": km,
+            "etaMinutes": mins,
+            "etaMode": mode,
+            "etaShort": format_short_eta(km),
+        }
 
-with tab3:
-    df_waktu = pd.DataFrame(ukur_waktu(data_paris))
-    st.line_chart(df_waktu, x="Jumlah data", y=["Linear Search", "Merge Sort"], y_label="Waktu (ms)")
-    st.caption("Linear Search tumbuh O(n), Merge Sort O(n log n). Waktu dapat sedikit berbeda tiap dijalankan.")
+    area_info = PARIS_DISTRICT_AVERAGES.get(item["neighbourhood"], {"avg": PARIS_AVG_PRICE})
+    enriched_listing = enrich_listing_metrics(
+        item,
+        PARIS_AVG_PRICE,
+        PARIS_DISTRICT_AVERAGES,
+    )
+
+    return {
+        "listing": enriched_listing,
+        "distances": distances,
+        "landmarkEtas": landmark_etas,
+        "areaAvgPrice": round(area_info["avg"], 2),
+        "diffVsAreaPct": enriched_listing["diffVsAreaPct"],
+        "parisAvgPrice": round(PARIS_AVG_PRICE, 2),
+        "loadedMs": round(elapsed_ms, 3),
+        "algorithmTrace": [
+            _trace_item(
+                "Listing Details",
+                "O(log n)",
+                elapsed_ms,
+                f"Loaded listing #{listing_id}",
+            )
+        ],
+    }
+
+
+@app.get("/api/benchmark")
+def api_benchmark(
+    sortKey: str = Query("price"),
+    maxN: int = Query(2000),
+) -> dict[str, Any]:
+    t0 = perf_counter_ns()
+    valid_key = sortKey if sortKey in ("price", "review_scores_rating", "accommodates") else "price"
+    ascending = valid_key == "price"
+
+    sizes = tuple(n for n in (100, 500, 1000, 2000) if n <= min(maxN, len(DATA_PARIS)))
+    if not sizes:
+        sizes = (min(500, len(DATA_PARIS)),)
+
+    raw_rows = benchmark_engine(
+        DATA_PARIS,
+        ukuran_data=sizes,
+        key=valid_key,
+        ascending=ascending,
+        filter_kwargs={"max_budget": 200},
+        repeats=3,
+        seed=42,
+    )
+
+    # Susun per N agar mudah diplot ke ECharts & tabel
+    grouped: dict[int, dict[str, Any]] = {}
+    for row in raw_rows:
+        n_val = row["N"]
+        if n_val not in grouped:
+            grouped[n_val] = {
+                "size": n_val,
+                "filteredCount": row["Data Setelah Filter"],
+            }
+        algo = row["Algoritma"]
+        grouped[n_val][f"{algo}SortMs"] = round(row["Sorting (ms)"], 3)
+        grouped[n_val][f"{algo}FilterSortMs"] = round(row["Filter + Sort (ms)"], 3)
+
+    sorting_rows = [grouped[k] for k in sorted(grouped.keys())]
+
+    # Benchmark Search: Linear Search vs Binary Search (Role 2)
+    sample_target_id = DATA_SORTED_BY_ID[len(DATA_SORTED_BY_ID) * 3 // 4]["id"]
+    search_stats = benchmark_search(DATA_SORTED_BY_ID, sample_target_id, key="id")
+    search_comparison = {
+        "targetId": sample_target_id,
+        "datasetSize": len(DATA_SORTED_BY_ID),
+        "linearMs": round(search_stats["linear_search"]["waktu_ns"] / 1_000_000.0, 4),
+        "linearSteps": search_stats["linear_search"]["langkah"],
+        "binaryMs": round(search_stats["binary_search"]["waktu_ns"] / 1_000_000.0, 4),
+        "binarySteps": search_stats["binary_search"]["langkah"],
+    }
+
+    total_ms = (perf_counter_ns() - t0) / 1_000_000.0
+    return {
+        "rows": sorting_rows,
+        "searchComparison": search_comparison,
+        "bigO": BIG_O,
+        "sortKey": valid_key,
+        "loadedMs": round(total_ms, 3),
+        "algorithmTrace": [
+            _trace_item(
+                "Benchmark",
+                "Quick / Merge / Insertion",
+                total_ms,
+                f"Tested {len(sorting_rows)} dataset sizes",
+            )
+        ],
+    }
+
+
+if __name__ == "__main__":
+    uvicorn.run("app:app", host="127.0.0.1", port=8000, reload=True)
