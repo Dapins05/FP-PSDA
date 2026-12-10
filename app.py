@@ -10,6 +10,7 @@ Jalankan:
     python app.py
 """
 
+import csv
 import json
 import math
 from pathlib import Path
@@ -17,7 +18,6 @@ from random import Random
 from time import perf_counter_ns
 from typing import Any, Optional
 
-import pandas as pd
 import uvicorn
 from fastapi import FastAPI, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
@@ -62,7 +62,7 @@ def _perbaiki_teks(teks: str) -> str:
 
 def _to_float(val: Any, default: float = 0.0) -> float:
     try:
-        if pd.isna(val):
+        if val is None or str(val).strip().lower() in ("", "nan", "none"):
             return default
         num = float(val)
         return num if math.isfinite(num) else default
@@ -72,7 +72,7 @@ def _to_float(val: Any, default: float = 0.0) -> float:
 
 def _to_int(val: Any, default: int = 0) -> int:
     try:
-        if pd.isna(val):
+        if val is None or str(val).strip().lower() in ("", "nan", "none"):
             return default
         return int(float(val))
     except (TypeError, ValueError):
@@ -80,7 +80,7 @@ def _to_int(val: Any, default: int = 0) -> int:
 
 
 def _load_integrated_data() -> list[dict[str, Any]]:
-    """Memuat data bersih Role 1 (Listings_paris.csv) dan memperkaya field UI dari Listings.csv."""
+    """Memuat data bersih Role 1 (Listings_paris.csv) dan memperkaya field UI secara hemat RAM."""
     paris_csv = BASE_DIR / "Listings_paris.csv"
     raw_items = load_paris_csv(str(paris_csv))
 
@@ -89,11 +89,12 @@ def _load_integrated_data() -> list[dict[str, Any]]:
         sampled = rng.sample(raw_items, SAMPLE_SIZE)
     else:
         sampled = list(raw_items)
+    del raw_items
 
     # Normalisasi amenities (Listings_paris.csv memakai JSON array string)
-    sampled_ids = set()
+    sampled_id_strs: set[str] = set()
     for item in sampled:
-        sampled_ids.add(item["id"])
+        sampled_id_strs.add(str(item["id"]))
         item["name"] = _perbaiki_teks(str(item["name"]))
         raw_am = item.get("amenities", [])
         if len(raw_am) == 1 and isinstance(raw_am[0], str) and raw_am[0].startswith("["):
@@ -110,34 +111,21 @@ def _load_integrated_data() -> list[dict[str, Any]]:
             except (TypeError, ValueError):
                 pass
 
-    # Perkaya field tambahan (bedrooms, property_type, superhost, instant_bookable, 6 sub-skor) jika Listings.csv tersedia
+    # Perkaya field tambahan dari Listings_paris_extra.csv (cepat, ~120 KB) atau streaming Listings.csv
     extra_map: dict[int, dict[str, Any]] = {}
+    extra_csv = BASE_DIR / "Listings_paris_extra.csv"
     full_csv = BASE_DIR / "Listings.csv"
-    if full_csv.exists():
-        extra_cols = [
-            "listing_id",
-            "property_type",
-            "bedrooms",
-            "minimum_nights",
-            "host_is_superhost",
-            "instant_bookable",
-            "review_scores_accuracy",
-            "review_scores_cleanliness",
-            "review_scores_checkin",
-            "review_scores_communication",
-            "review_scores_location",
-            "review_scores_value",
-        ]
-        df_extra = pd.read_csv(
-            full_csv,
-            usecols=extra_cols,
-            encoding="utf-8",
-            encoding_errors="replace",
-            low_memory=False,
-        )
-        df_extra = df_extra[df_extra["listing_id"].isin(sampled_ids)]
-        for row in df_extra.to_dict("records"):
-            extra_map[int(row["listing_id"])] = row
+    source_extra = extra_csv if extra_csv.exists() else (full_csv if full_csv.exists() else None)
+    if source_extra is not None:
+        with open(source_extra, "r", encoding="utf-8", errors="replace", newline="") as f_extra:
+            reader = csv.DictReader(f_extra)
+            for row in reader:
+                lid_str = row.get("listing_id", "")
+                if lid_str in sampled_id_strs:
+                    try:
+                        extra_map[int(lid_str)] = row
+                    except ValueError:
+                        continue
 
     for item in sampled:
         ex = extra_map.get(item["id"], {})
@@ -265,8 +253,8 @@ FAVORITES = buat_favorites()
 app = FastAPI(title="ParisStay API", version="2.0.0")
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000", "http://127.0.0.1:3000"],
-    allow_credentials=True,
+    allow_origins=["*"],
+    allow_credentials=False,
     allow_methods=["*"],
     allow_headers=["*"],
 )
