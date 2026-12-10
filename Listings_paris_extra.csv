@@ -1,0 +1,2501 @@
+listing_id,property_type,bedrooms,minimum_nights,host_is_superhost,instant_bookable,review_scores_accuracy,review_scores_cleanliness,review_scores_checkin,review_scores_communication,review_scores_location,review_scores_value
+13698157,Entire apartment,1,2,f,f,10,10,10,10,10,10
+15805091,Entire apartment,1,2,f,f,10,10,10,10,10,10
+32571299,Entire apartment,1,2,f,f,10,10,10,10,10,10
+20011589,Entire apartment,1,2,f,t,10,10,10,10,10,10
+9577145,Entire apartment,1,1,f,t,10,10,10,10,10,10
+26296000,Entire apartment,1,1,f,t,10,10,10,10,10,10
+33554352,Entire apartment,1,1,f,t,10,10,10,10,10,10
+38630218,Entire apartment,1,1,f,f,10,10,10,10,10,10
+14839111,Entire apartment,1,5,f,f,10,10,10,10,10,10
+16515892,Entire apartment,1,3,f,t,10,10,10,10,10,10
+36441565,Entire apartment,1,4,f,f,10,10,10,10,10,10
+4221091,Entire apartment,1,1,f,f,10,10,10,10,10,10
+6985770,Entire apartment,1,5,f,f,10,10,10,10,10,10
+10974882,Entire apartment,1,1,f,f,10,10,10,10,10,10
+28781816,Entire apartment,1,1,f,f,10,10,10,10,10,10
+1328531,Entire apartment,1,1,f,f,10,10,10,10,10,10
+4964586,Entire apartment,1,1,f,f,10,10,10,10,10,10
+8671843,Entire apartment,1,3,f,f,10,10,10,10,10,10
+1342623,Entire apartment,1,3,t,f,10,10,10,10,10,10
+17154148,Entire apartment,1,2,f,f,10,10,10,10,10,10
+19195750,Entire apartment,1,2,f,f,10,10,10,10,10,10
+38231180,Entire apartment,1,2,f,f,10,10,10,10,10,10
+33130164,Entire apartment,1,1,f,t,10,9,10,10,10,10
+27797501,Entire apartment,1,2,f,f,10,9,10,10,10,10
+40657034,Entire apartment,1,3,f,t,10,8,10,10,10,10
+5575063,Entire apartment,1,2,f,f,10,10,10,10,10,9
+1829287,Entire apartment,1,30,f,f,10,9,10,10,10,9
+5474711,Entire apartment,1,3,f,f,10,10,10,10,10,9
+7824430,Entire apartment,1,2,f,f,10,8,10,10,10,9
+18554453,Entire apartment,1,2,f,f,10,9,10,10,10,9
+19710966,Entire apartment,1,3,f,f,10,9,10,10,10,9
+28491888,Entire apartment,1,2,f,f,10,10,10,10,10,9
+7688414,Entire apartment,1,2,f,t,10,8,10,10,10,8
+21034563,Entire apartment,1,1,f,f,10,9,10,10,9,9
+2039764,Entire apartment,1,3,f,f,10,10,10,10,9,10
+18493773,Entire apartment,1,5,f,f,10,10,10,10,9,10
+21073004,Entire apartment,1,2,f,f,10,10,10,10,9,10
+25544808,Entire apartment,1,4,f,f,10,10,10,10,9,10
+24986417,Entire apartment,1,1,f,f,10,8,10,10,8,9
+13790767,Entire apartment,1,6,f,f,9,8,10,10,10,9
+35190141,Entire apartment,1,2,f,t,9,9,10,10,10,10
+22543448,Entire apartment,1,3,f,t,9,8,10,10,10,10
+4636302,Entire apartment,1,1,f,f,9,9,10,10,10,10
+11384167,Entire apartment,1,2,f,f,9,9,10,10,10,10
+19339362,Entire apartment,1,2,f,f,10,7,9,10,9,9
+3110110,Entire apartment,1,10,f,f,10,10,9,10,8,9
+7742177,Entire apartment,1,2,f,f,9,10,9,10,10,9
+12249296,Entire apartment,1,2,f,f,9,9,9,10,8,9
+12383740,Entire apartment,1,2,f,f,10,10,9,10,10,10
+34441867,Entire apartment,1,2,f,f,10,10,9,10,9,10
+38532527,Entire apartment,1,1,f,f,10,9,9,10,10,9
+6014998,Entire apartment,1,1,f,f,6,10,8,10,8,8
+1420677,Entire apartment,1,180,f,f,9,9,10,9,9,10
+7179955,Entire apartment,1,2,f,f,9,8,9,9,8,8
+18789049,Entire apartment,1,1,f,f,10,9,9,9,10,10
+21690568,Entire apartment,1,1,f,f,9,8,9,9,9,8
+4614177,Entire apartment,1,15,f,f,9,10,10,9,9,9
+7354433,Entire apartment,1,3,f,f,9,8,9,9,10,9
+12463408,Entire apartment,1,4,f,f,10,8,9,9,10,9
+14130253,Entire apartment,1,4,f,t,9,9,9,9,9,9
+16350749,Entire apartment,1,3,f,f,9,8,9,9,9,9
+8905447,Entire apartment,1,1,f,f,8,8,8,8,8,10
+23397755,Entire apartment,1,4,f,t,,,,,,
+1795899,Entire apartment,1,8,f,f,,,,,,
+3636805,Entire apartment,1,7,f,f,,,,,,
+6832134,Entire apartment,1,7,f,f,,,,,,
+12289386,Entire apartment,1,200,f,f,,,,,,
+19807804,Entire apartment,1,10,f,f,,,,,,
+46808882,Entire apartment,1,4,f,f,,,,,,
+4568954,Entire apartment,1,5,f,f,,,,,,
+26450407,Entire apartment,1,5,f,t,,,,,,
+7938184,Entire apartment,1,2,f,f,,,,,,
+11258614,Entire apartment,1,2,f,f,,,,,,
+34410431,Entire apartment,1,2,f,t,,,,,,
+5683110,Entire apartment,1,2,f,f,,,,,,
+9048212,Entire apartment,1,2,f,f,,,,,,
+13740495,Entire apartment,1,2,f,f,,,,,,
+39787328,Entire apartment,1,2,f,f,,,,,,
+4674903,Entire apartment,1,1,f,f,,,,,,
+6987691,Entire apartment,1,1,f,f,,,,,,
+7704729,Entire apartment,1,1,f,f,,,,,,
+11424240,Entire apartment,1,1,f,f,,,,,,
+12166108,Entire apartment,1,1,f,f,,,,,,
+12342926,Entire apartment,1,1,f,f,,,,,,
+8078235,Entire apartment,1,1,f,t,,,,,,
+10332524,Entire apartment,1,1,f,t,,,,,,
+6794701,Entire apartment,1,1,f,f,,,,,,
+6879671,Entire apartment,1,1,f,f,,,,,,
+9046746,Entire apartment,1,1,f,f,,,,,,
+11172236,Entire apartment,1,1,f,f,,,,,,
+3906709,Entire apartment,1,1,f,f,,,,,,
+4993069,Entire apartment,1,1,f,f,,,,,,
+6618999,Entire apartment,1,1,f,f,,,,,,
+9935277,Entire apartment,1,1,f,f,,,,,,
+13609267,Entire apartment,1,1,f,f,,,,,,
+4611862,Entire apartment,1,1,f,f,,,,,,
+6753608,Entire apartment,1,1,f,f,,,,,,
+7067824,Entire apartment,1,1,f,f,,,,,,
+11171795,Entire apartment,1,1,f,f,,,,,,
+13124275,Entire apartment,1,1,f,f,,,,,,
+13502184,Entire apartment,1,1,f,t,,,,,,
+12439277,Entire apartment,1,2,f,f,,,,,,
+40983721,Entire apartment,1,3,f,t,,,,,,
+7479194,Entire apartment,1,3,f,f,,,,,,
+12960002,Entire apartment,1,7,f,f,,,,,,
+13159896,Entire apartment,1,3,f,f,,,,,,
+13581094,Entire apartment,1,3,f,f,,,,,,
+26464164,Entire apartment,1,10,f,f,,,,,,
+27491635,Entire apartment,1,3,f,f,,,,,,
+36387527,Entire apartment,1,3,f,f,,,,,,
+18382010,Entire apartment,1,3,f,t,9,10,9,9,10,9
+19792349,Entire apartment,1,1,f,t,9,8,9,9,10,8
+35595513,Entire apartment,1,4,f,t,10,8,9,9,10,9
+7344565,Entire apartment,1,7,f,f,9,4,9,9,9,8
+11823300,Entire apartment,1,2,f,f,9,9,9,9,9,9
+12319042,Entire apartment,1,2,f,f,9,8,9,9,10,9
+14876731,Entire apartment,1,4,f,f,9,9,9,9,10,9
+7374390,Entire apartment,1,1,f,f,10,10,9,8,10,9
+40360984,Entire apartment,1,1,f,f,8,8,7,8,10,9
+3008464,Entire apartment,1,5,f,f,8,8,8,10,10,8
+40485687,Entire apartment,1,1,f,t,9,5,8,10,9,9
+30248379,Entire apartment,1,2,f,t,10,9,9,10,10,9
+36731241,Entire apartment,1,2,f,f,10,9,9,10,10,9
+3166157,Entire apartment,1,2,f,f,,10,10,10,10,10
+7015924,Entire apartment,1,3,f,f,8,8,10,10,10,8
+661365,Entire apartment,1,2,f,f,9,9,10,10,8,9
+808987,Entire apartment,1,7,f,f,9,9,10,10,9,9
+6506164,Entire apartment,1,4,f,f,9,8,10,10,9,9
+24084097,Entire apartment,1,1,f,f,9,9,10,10,10,9
+12204827,Entire apartment,1,1,f,f,10,10,10,10,8,9
+23038246,Entire apartment,1,2,f,t,10,10,10,10,8,8
+11654348,Entire apartment,1,2,f,t,10,9,10,10,9,9
+8253932,Entire apartment,1,2,f,f,10,9,10,10,9,9
+13636205,Entire apartment,1,2,f,f,10,10,10,10,9,10
+21076492,Entire apartment,1,3,f,f,10,10,10,10,9,10
+38842196,Entire apartment,1,1,f,f,10,10,10,10,9,9
+6255320,Entire apartment,1,5,f,f,10,9,10,10,10,8
+19107784,Entire apartment,1,3,f,t,10,9,10,10,10,8
+6297348,Entire apartment,1,7,f,t,10,8,10,10,10,9
+19729500,Entire apartment,1,3,f,f,10,10,10,10,10,9
+31214379,Entire apartment,1,3,f,f,10,9,10,10,10,9
+9656799,Entire apartment,1,1,f,f,10,10,10,10,10,10
+12928478,Entire apartment,1,1,f,f,10,10,10,10,10,10
+13108705,Entire apartment,1,1,f,f,10,9,10,10,10,10
+31551374,Entire apartment,1,4,f,f,10,9,10,10,10,10
+5649283,Entire apartment,1,2,f,f,10,8,10,10,10,10
+23143035,Entire apartment,1,2,f,f,10,8,10,10,10,10
+7086080,Entire apartment,1,2,f,f,10,10,10,10,10,10
+19774550,Entire apartment,1,4,f,t,10,10,10,10,10,10
+41027566,Entire apartment,1,2,f,f,10,10,10,10,10,10
+9277746,Entire apartment,1,4,f,f,10,10,10,10,10,10
+12551237,Entire apartment,1,7,f,f,10,10,10,10,10,10
+21160516,Entire apartment,1,3,f,f,10,10,10,10,10,10
+29223556,Entire apartment,1,1,f,f,10,10,10,10,10,10
+35334140,Entire apartment,1,4,f,f,10,10,10,10,10,10
+38996203,Entire apartment,1,15,f,f,10,10,10,10,10,10
+790773,Entire apartment,1,7,f,f,10,9,10,9,9,10
+3418979,Entire apartment,1,7,f,f,10,10,10,10,9,10
+5264981,Entire apartment,1,6,f,f,10,10,10,10,10,10
+6890252,Entire apartment,1,6,f,f,,,,,,
+8176262,Entire apartment,1,4,f,f,9,9,10,9,10,9
+9985560,Entire apartment,1,10,f,f,,,,,,
+10644267,Entire apartment,1,4,f,f,10,10,10,10,10,10
+13972105,Entire apartment,1,4,f,f,10,10,10,10,10,10
+16405019,Entire apartment,1,5,t,f,10,9,10,10,10,9
+34277317,Entire apartment,1,4,f,f,10,9,10,10,9,9
+36158107,Entire apartment,1,8,t,f,10,9,10,10,10,9
+41488844,Entire apartment,1,5,f,f,,,,,,
+10028499,Entire apartment,1,3,f,t,8,8,9,9,10,9
+5775457,Entire apartment,1,3,f,f,10,10,10,10,10,10
+19639162,Entire apartment,1,3,f,f,10,10,10,10,10,10
+25385925,Entire apartment,1,3,t,f,10,10,9,10,10,10
+35575224,Entire apartment,1,1,f,t,10,9,10,10,10,9
+6954964,Entire apartment,1,1,f,f,10,9,10,10,10,10
+13545264,Entire apartment,1,1,f,f,9,9,10,10,10,9
+22687665,Entire apartment,1,1,f,f,10,10,9,10,10,10
+29253666,Entire apartment,1,1,f,f,9,8,8,9,9,8
+6553078,Entire apartment,1,1,f,f,,,,,,
+7237999,Entire apartment,1,1,f,f,,,,,,
+9083439,Entire apartment,1,1,f,f,,,,,,
+9833336,Entire apartment,1,1,f,f,,,,,,
+11132672,Entire apartment,1,1,f,f,,,,,,
+11523466,Entire apartment,1,1,f,f,,,,,,
+6619779,Entire apartment,1,2,f,f,,,,,,
+18720542,Entire apartment,1,2,f,f,,,,,,
+40123134,Entire apartment,1,2,f,t,,,,,,
+29298439,Entire apartment,1,2,f,t,10,10,10,10,10,10
+6151674,Entire apartment,1,2,f,f,10,9,10,10,9,10
+26921861,Entire apartment,1,2,f,f,10,9,10,10,10,9
+33208458,Entire apartment,1,2,f,f,10,10,10,10,10,10
+37208518,Entire apartment,1,2,f,f,10,8,10,10,10,10
+3470973,Entire apartment,1,1,f,f,10,9,10,10,10,9
+18282704,Entire apartment,1,2,f,f,10,10,10,10,10,10
+27102666,Entire apartment,1,1,f,t,10,9,9,10,10,9
+35087034,Entire apartment,1,3,f,f,10,10,10,10,10,10
+2133903,Entire apartment,,5,f,f,,,,,,
+7087347,Entire apartment,,6,f,f,10,6,10,8,10,10
+11632978,Entire apartment,,7,f,f,,,,,,
+27505206,Entire apartment,,4,f,t,10,10,10,9,10,10
+24012612,Entire apartment,,7,f,t,10,9,10,10,9,9
+5302572,Entire apartment,,7,f,f,9,9,9,10,10,9
+6894122,Entire apartment,,3,f,f,10,10,10,10,10,9
+36213208,Entire apartment,,2,f,t,10,9,10,10,10,10
+25677688,Entire apartment,,2,f,f,10,8,9,9,9,9
+27873031,Entire apartment,,1,f,t,10,10,10,10,10,9
+3760650,Entire apartment,,1,f,f,9,9,10,10,10,9
+6633206,Entire apartment,,1,f,f,8,2,8,10,8,2
+8710197,Entire apartment,,1,f,f,10,6,10,10,10,10
+11165545,Entire apartment,,1,f,f,10,10,10,10,10,10
+11897997,Entire apartment,,1,f,f,,,,,,
+19558851,Entire apartment,,5,f,t,,,,,,
+5020309,Entire apartment,,5,f,t,9,9,10,10,9,9
+19045205,Entire apartment,,30,f,t,,,,,,
+20137516,Entire apartment,,15,f,t,,,,,,
+19111030,Entire apartment,,6,f,f,9,8,10,10,10,9
+24551344,Entire apartment,,7,f,f,10,10,10,10,8,10
+26565371,Entire apartment,,20,f,f,10,10,10,10,10,9
+32626659,Entire apartment,,13,f,f,8,10,8,10,10,8
+28627358,Entire apartment,,4,f,t,10,9,10,10,10,9
+6728138,Entire apartment,,4,f,f,10,9,10,10,10,9
+6998335,Entire apartment,,4,f,f,10,10,10,10,10,10
+8623018,Entire apartment,,4,f,f,10,10,10,10,10,9
+13938842,Entire apartment,,4,f,f,10,10,10,10,10,9
+15045945,Entire apartment,,4,f,f,10,10,10,10,9,9
+6574038,Entire apartment,,4,f,f,10,9,10,9,10,9
+40962493,Entire apartment,,4,f,f,,,,,,
+10937274,Entire apartment,,3,f,f,9,8,10,9,9,9
+19240488,Entire apartment,,3,f,f,9,10,10,9,10,9
+20085056,Entire apartment,,3,f,f,9,10,7,8,10,8
+22261132,Entire apartment,,3,f,f,9,9,9,9,9,9
+28070177,Entire apartment,,3,f,t,9,8,9,9,9,9
+6964731,Entire apartment,,3,f,f,,,,,,
+27597096,Entire apartment,,3,f,f,,,,,,
+42688359,Entire apartment,,3,f,f,,,,,,
+10770825,Entire apartment,,3,f,f,9,9,10,10,10,9
+7427125,Entire apartment,,3,f,f,10,10,10,10,10,10
+11252965,Entire apartment,,3,f,f,10,9,10,10,10,9
+15414938,Entire apartment,,3,f,f,10,10,10,10,10,10
+23260304,Entire apartment,,3,f,f,10,10,10,10,10,10
+23708366,Entire apartment,,3,f,f,10,9,10,10,10,10
+22556695,Entire apartment,,1,f,f,9,9,9,10,9,9
+8386568,Entire apartment,,1,f,f,8,8,10,10,8,8
+9816512,Entire apartment,,1,f,f,9,8,10,10,9,9
+21171870,Entire apartment,,1,f,f,10,10,10,10,8,9
+14433491,Entire apartment,,1,f,t,10,10,10,10,10,10
+19728487,Entire apartment,,1,f,t,10,9,10,10,10,10
+27297869,Entire apartment,,1,f,t,10,8,10,10,10,9
+6510944,Entire apartment,,1,f,f,10,10,10,10,10,10
+9323143,Entire apartment,,1,f,f,10,10,10,10,10,10
+17253326,Entire apartment,,1,f,f,10,10,10,10,10,10
+21758497,Entire apartment,,1,f,f,10,10,10,10,10,10
+23858128,Entire apartment,,1,f,f,10,10,10,10,10,10
+7553182,Entire apartment,,1,f,f,10,10,10,9,7,9
+39906333,Entire apartment,,1,f,t,,,,,,
+6984286,Entire apartment,,1,f,f,,,,,,
+7758525,Entire apartment,,1,f,f,,,,,,
+9355963,Entire apartment,,1,f,f,,,,,,
+11666982,Entire apartment,,1,f,f,,,,,,
+12300134,Entire apartment,,1,f,f,,,,,,
+4625978,Entire apartment,,1,f,f,,,,,,
+5743830,Entire apartment,,1,f,f,,,,,,
+6124124,Entire apartment,,1,f,f,,,,,,
+12301227,Entire apartment,,1,f,f,,,,,,
+11072874,Entire apartment,,2,f,f,,,,,,
+19815455,Entire apartment,,2,f,f,,,,,,
+36389640,Entire apartment,,2,f,t,,,,,,
+5293569,Entire apartment,,2,f,f,9,8,10,9,8,8
+5931273,Entire apartment,,2,f,f,10,8,9,9,9,9
+13185985,Entire apartment,,2,f,f,10,9,9,9,9,9
+21846879,Entire apartment,,2,f,f,10,10,9,10,9,10
+28948939,Entire apartment,,2,f,f,10,3,9,10,10,6
+36140422,Entire apartment,,2,f,f,9,9,9,10,9,9
+5112153,Entire apartment,,2,f,f,9,8,10,10,10,9
+7018059,Entire apartment,,2,f,f,8,8,10,10,8,6
+31398882,Entire apartment,,2,f,f,9,9,10,10,9,10
+7142287,Entire apartment,,2,t,f,10,9,10,10,9,9
+18903426,Entire apartment,,2,f,f,10,10,10,10,9,10
+4608611,Entire apartment,,2,f,f,10,10,10,10,10,9
+19763210,Entire apartment,,2,f,t,10,10,10,10,10,10
+6608555,Entire apartment,,2,f,f,10,9,10,10,10,10
+11103426,Entire apartment,,2,f,f,10,10,10,10,10,10
+18018183,Entire apartment,,2,f,f,10,10,10,10,10,10
+8717064,Entire apartment,2,1,f,f,9,8,10,10,9,9
+18543640,Entire apartment,2,3,f,t,9,9,10,10,10,9
+26390772,Entire apartment,2,3,f,t,8,6,10,10,10,10
+7433657,Entire apartment,2,6,f,f,10,8,10,10,8,9
+23663538,Entire apartment,2,3,f,f,10,6,10,10,8,8
+7288319,Entire apartment,2,5,f,f,10,10,10,10,9,10
+7732027,Entire apartment,2,3,f,f,10,10,10,10,9,10
+10324419,Entire apartment,2,3,f,f,10,9,10,10,9,10
+10965423,Entire apartment,2,6,f,f,10,9,10,10,9,9
+17822262,Entire apartment,2,2,f,f,10,10,10,10,9,10
+19650488,Entire apartment,2,2,f,f,10,10,10,10,9,10
+35310978,Entire apartment,2,4,f,f,10,10,10,10,9,9
+36617833,Entire apartment,2,5,f,f,10,10,10,10,9,10
+4897820,Entire apartment,2,2,f,f,10,10,10,10,10,9
+10003762,Entire apartment,2,4,f,f,10,9,10,10,10,9
+21887513,Entire apartment,2,3,f,f,10,8,10,10,10,9
+3189793,Entire apartment,2,3,f,t,10,9,10,10,10,10
+6434353,Entire apartment,2,1,f,f,10,10,10,10,10,10
+19281648,Entire apartment,2,4,f,f,10,8,10,10,10,10
+18530558,Entire apartment,2,4,f,t,10,10,10,10,10,10
+21077973,Entire apartment,2,1,f,f,10,10,10,10,10,10
+15710078,Entire apartment,2,2,f,f,10,8,10,9,10,10
+29173281,Entire apartment,2,2,f,f,9,9,10,9,10,9
+34098838,Entire apartment,2,3,f,t,9,10,10,9,10,9
+6509218,Entire apartment,2,1,f,f,,,,,,
+8334370,Entire apartment,2,1,f,f,,,,,,
+9017834,Entire apartment,2,7,f,f,,,,,,
+12224740,Entire apartment,2,3,f,f,,,,,,
+13515898,Entire apartment,2,5,f,f,,,,,,
+33983168,Entire apartment,2,4,f,t,,,,,,
+44094712,Entire apartment,2,3,f,t,,,,,,
+12322156,Entire apartment,2,1,f,f,,,,,,
+35789019,Entire apartment,2,4,f,f,,,,,,
+3160503,Entire apartment,2,7,f,f,,,,,,
+6252149,Entire apartment,2,7,f,f,,,,,,
+13876632,Entire apartment,2,5,f,f,,,,,,
+21092111,Entire apartment,2,2,f,f,,,,,,
+44129751,Entire apartment,2,1,f,f,,,,,,
+4307373,Entire apartment,2,1,f,t,,,,,,
+13554111,Entire apartment,2,1,f,t,,,,,,
+13613194,Entire apartment,2,4,f,t,,,,,,
+42236433,Entire apartment,2,4,f,t,,,,,,
+5234315,Entire apartment,2,5,f,f,,,,,,
+13024322,Entire apartment,2,1,f,f,,,,,,
+13990926,Entire apartment,2,1,f,t,,,,,,
+2466628,Entire apartment,2,3,f,f,10,8,10,9,9,9
+22099367,Entire apartment,2,1,f,t,8,9,8,9,9,9
+33308624,Entire apartment,2,2,f,f,10,9,9,10,9,9
+28478669,Entire apartment,2,3,f,t,9,8,10,10,10,9
+37292549,Entire apartment,2,2,f,t,9,5,10,10,10,7
+17549634,Entire apartment,2,5,f,f,10,9,10,10,9,10
+18259857,Entire apartment,2,1,f,t,10,10,10,10,9,10
+25473511,Entire apartment,2,2,t,f,10,10,10,10,9,9
+11662933,Entire apartment,2,10,f,f,10,10,10,10,10,8
+32758893,Entire apartment,2,2,f,f,10,9,10,10,10,9
+13693784,Entire apartment,2,10,f,f,10,7,10,10,10,10
+33956748,Entire apartment,2,3,f,f,10,6,10,10,10,10
+24467114,Entire apartment,2,3,t,f,10,10,10,10,10,10
+7070487,Entire apartment,2,10,f,f,10,10,10,10,10,10
+30921675,Entire apartment,2,2,f,f,10,10,10,10,10,10
+24852569,Entire apartment,3,3,f,f,10,10,10,10,10,10
+25673449,Entire apartment,3,3,f,f,10,9,10,10,10,10
+8547599,Entire apartment,3,2,f,f,9,7,10,10,9,8
+6027261,Entire apartment,3,4,f,f,,,,10,10,8
+7283814,Entire apartment,3,4,f,f,7,8,8,9,9,8
+6567725,Entire apartment,3,4,f,f,,,,,,
+6625358,Entire apartment,3,1,f,f,,,,,,
+34973192,Entire apartment,3,2,f,f,,,,,,
+39292490,Entire apartment,3,4,f,f,,,,,,
+2942218,Entire apartment,4,3,f,f,10,10,10,10,9,9
+11915617,Entire apartment,5,4,f,f,,,,,,
+3806442,Entire apartment,4,5,f,f,9,9,9,9,10,9
+39352573,Entire apartment,2,2,f,f,9,9,9,9,10,9
+3217044,Entire apartment,2,3,f,f,9,8,10,10,9,9
+33130239,Entire apartment,2,3,f,t,10,10,10,10,10,10
+7196696,Entire apartment,2,2,t,f,10,10,10,10,10,10
+16349315,Entire apartment,2,1,f,f,10,9,10,10,10,10
+44114418,Entire apartment,2,1,f,f,9,6,9,10,10,6
+30814147,Entire apartment,,2,f,f,9,8,9,9,10,9
+33538872,Entire apartment,,2,f,t,6,6,6,8,10,6
+3235710,Entire apartment,,2,t,t,10,10,9,10,10,9
+4521461,Entire apartment,,3,f,f,9,9,10,10,9,9
+35993112,Entire apartment,,3,t,f,10,10,10,10,10,10
+34167789,Entire apartment,,1,f,t,10,10,9,10,10,10
+36228784,Entire apartment,,1,f,t,10,10,9,9,10,10
+6781128,Entire apartment,,1,f,f,10,10,10,10,10,10
+33447285,Entire apartment,,1,f,f,9,9,8,9,10,9
+36377496,Entire apartment,,1,f,f,10,10,10,9,9,10
+38170896,Entire apartment,,1,f,f,9,10,9,10,10,9
+42509294,Entire apartment,,1,f,f,9,9,10,10,10,9
+42676108,Entire apartment,,1,f,f,,,,,,
+43798049,Entire apartment,,1,f,f,10,9,9,9,9,9
+23619263,Entire apartment,1,3,f,f,9,10,9,10,10,9
+25109215,Entire apartment,1,3,f,f,10,10,9,10,10,9
+32583465,Entire apartment,1,2,f,f,10,10,9,10,10,10
+39042884,Entire apartment,1,2,f,t,9,9,10,10,10,9
+24629477,Entire apartment,1,2,t,f,10,10,10,10,9,10
+36863687,Entire apartment,1,2,f,f,10,10,10,10,8,10
+4667005,Entire apartment,1,5,f,f,10,9,10,10,10,9
+8158171,Entire apartment,1,2,t,f,10,10,10,10,10,10
+8482808,Entire apartment,1,4,t,f,10,9,10,10,10,10
+9373877,Entire apartment,1,2,t,f,10,10,10,10,10,9
+14895256,Entire apartment,1,4,t,f,10,10,10,10,10,10
+34649626,Entire apartment,1,2,f,f,10,9,10,10,10,10
+42343846,Entire apartment,1,4,f,t,10,10,10,10,10,10
+1426873,Entire apartment,1,3,f,f,10,9,10,10,10,9
+8538337,Entire apartment,1,150,t,t,10,9,10,10,10,9
+17728220,Entire apartment,1,5,f,t,10,9,10,10,10,9
+20966805,Entire apartment,1,3,t,f,10,10,10,10,10,9
+19382742,Entire apartment,1,7,f,f,10,9,10,10,10,10
+19803404,Entire apartment,1,5,t,f,10,9,10,10,10,10
+29299822,Entire apartment,1,3,f,t,10,8,10,10,10,10
+12862935,Entire apartment,1,3,t,f,10,10,10,10,10,10
+29404788,Entire apartment,1,3,t,f,10,10,10,10,10,10
+40861514,Entire apartment,1,3,f,f,10,10,10,10,10,10
+42597004,Entire apartment,1,2,f,f,10,10,10,10,10,10
+42599752,Entire apartment,1,10,f,f,10,10,10,10,10,10
+25721051,Entire apartment,1,1,f,f,9,9,9,10,10,10
+30727629,Entire apartment,1,1,t,f,10,9,10,10,10,9
+33897136,Entire apartment,1,1,t,f,10,9,9,10,10,10
+35926182,Entire apartment,1,1,f,f,9,8,10,10,10,8
+40665652,Entire apartment,1,1,f,f,10,10,10,10,10,10
+43891758,Entire apartment,1,1,f,f,,,,,,
+43996615,Entire apartment,1,1,f,f,10,10,10,10,10,10
+37270233,Entire apartment,1,1,f,f,10,9,9,10,10,10
+18146940,Entire apartment,1,1,f,f,9,9,9,9,9,9
+42871928,Entire apartment,1,1,f,f,,,,,,
+36170286,Entire apartment,1,1,f,t,9,10,10,10,10,9
+38061148,Entire apartment,1,1,t,t,10,10,10,10,10,10
+37068640,Entire apartment,1,1,f,f,10,9,8,10,10,10
+38877260,Entire apartment,1,1,t,f,10,10,10,10,10,10
+10433340,Entire apartment,1,1,f,f,9,8,10,9,10,9
+27645596,Entire apartment,1,1,f,f,9,8,9,9,10,9
+42191169,Entire apartment,1,1,f,f,8,6,8,7,9,8
+42307199,Entire apartment,1,4,f,f,8,8,9,9,10,8
+814072,Entire apartment,1,2,f,f,9,8,10,10,9,8
+5360872,Entire apartment,1,1,f,f,9,8,10,10,10,9
+44114450,Entire apartment,1,1,f,f,9,9,10,10,9,9
+34133178,Entire apartment,1,1,f,f,10,9,9,10,10,9
+34592755,Entire apartment,1,1,f,f,10,9,9,10,10,9
+7048845,Entire apartment,1,2,f,f,10,10,10,10,10,10
+23464119,Entire apartment,1,4,f,f,10,9,10,10,10,10
+15433556,Entire apartment,1,2,f,t,10,10,10,10,10,10
+6332446,Entire apartment,1,3,f,f,10,10,10,10,10,10
+40401261,Entire apartment,1,4,f,f,10,10,10,10,10,10
+19360680,Entire apartment,,2,f,f,10,9,10,10,10,9
+38318995,Entire apartment,,1,f,f,10,9,9,10,10,9
+25362147,Entire apartment,,2,f,f,9,9,9,9,10,9
+41628632,Entire apartment,,1,f,f,8,6,9,9,8,7
+6884560,Entire apartment,,2,f,f,9,8,9,9,9,8
+29447855,Entire apartment,,3,f,f,10,10,10,10,10,10
+40044338,Entire apartment,,1,f,f,9,8,10,10,10,9
+43853021,Entire apartment,2,1,f,f,,,,,,
+31355683,Entire apartment,2,5,f,t,10,10,10,10,7,9
+14083274,Entire apartment,2,3,f,f,10,10,10,10,10,10
+18747888,Entire apartment,2,1,t,f,10,10,10,10,10,10
+26992054,Entire apartment,2,2,f,f,10,10,10,10,10,10
+36204804,Entire apartment,2,2,f,f,10,10,10,10,10,10
+27080202,Entire apartment,,1,f,f,9,9,9,9,10,9
+33682212,Entire apartment,,3,t,f,10,10,10,10,10,10
+42573674,Entire apartment,1,1,f,f,10,10,10,10,10,10
+2402153,Entire apartment,1,7,f,f,10,9,10,10,9,10
+6953392,Entire apartment,3,4,f,t,,,,,,
+20464235,Entire apartment,4,1,f,t,9,9,9,9,10,9
+23638440,Entire apartment,2,1,f,f,9,8,9,9,9,9
+29984565,Entire apartment,1,3,f,f,9,7,9,8,10,8
+36103946,Entire apartment,,1,f,f,8,7,9,10,10,9
+40573454,Entire apartment,2,1,t,f,10,10,9,10,10,9
+20330664,Entire apartment,1,2,f,f,9,8,10,10,10,9
+33675402,Entire apartment,1,1,f,t,9,9,10,10,8,9
+2871271,Entire apartment,1,3,f,t,10,9,10,10,10,9
+40755477,Entire apartment,1,4,f,t,10,10,10,10,10,10
+19328094,Entire apartment,3,7,f,t,10,10,,,,
+26635880,Entire apartment,3,1,f,f,10,10,10,10,10,10
+7752728,Entire apartment,,1,f,f,,,,,,
+20254834,Entire apartment,,2,f,t,10,10,10,10,8,8
+13824870,Entire apartment,,2,f,f,8,6,10,10,10,8
+19243664,Entire apartment,,14,f,t,,,,,,
+23988481,Entire apartment,,4,f,t,10,10,10,7,10,10
+4993842,Entire apartment,,7,f,f,,,,,,
+6054218,Entire apartment,,5,f,f,10,10,9,10,9,10
+6984264,Entire apartment,,7,f,f,,,,,,
+12560733,Entire apartment,,5,f,f,10,9,10,10,10,10
+16183542,Entire apartment,,4,f,f,,,,,,
+26466643,Entire apartment,,4,f,f,10,10,10,10,10,9
+11819472,Entire apartment,,3,f,t,10,9,9,10,9,10
+12561226,Entire apartment,,3,f,t,10,9,10,10,8,10
+17392206,Entire apartment,,3,f,f,10,9,10,10,9,10
+42786362,Entire apartment,,3,f,t,,,,,,
+26563452,Entire apartment,,2,f,t,9,9,10,10,10,9
+13036886,Entire apartment,,2,f,f,9,9,10,10,10,10
+20656663,Entire apartment,,1,f,f,8,10,8,8,9,9
+8881389,Entire apartment,,1,f,t,10,8,10,10,10,10
+26326717,Entire apartment,,1,f,f,10,10,10,10,8,10
+24536266,Entire apartment,,1,f,t,10,9,8,10,10,9
+34112138,Entire apartment,,3,f,t,10,10,10,10,10,9
+8037779,Entire apartment,,1,f,f,,,,,,
+13484534,Entire apartment,,2,f,f,,,,,,
+21902238,Entire apartment,,3,f,f,,,,,,
+23339566,Entire apartment,,1,f,f,,,,,,
+29904722,Entire apartment,,2,f,f,10,9,10,10,10,9
+31968125,Entire apartment,,3,f,f,9,8,9,9,10,10
+37590849,Entire apartment,,5,f,f,7,9,7,7,9,8
+11670936,Entire apartment,2,2,f,f,10,9,10,9,10,9
+24327319,Entire apartment,2,3,f,f,10,10,10,10,10,10
+6099885,Entire apartment,2,5,f,t,,,,,,
+38641019,Entire apartment,2,2,f,f,10,10,10,10,10,9
+7046926,Entire apartment,2,4,f,f,10,10,10,10,10,10
+9835653,Entire apartment,2,3,f,f,,,,,,
+13473968,Entire apartment,2,3,f,f,,,,,,
+36350538,Entire apartment,2,1,f,f,,,,,,
+6390101,Entire apartment,1,4,f,f,10,10,10,9,7,9
+36261854,Entire apartment,1,4,f,f,6,10,10,10,10,6
+24462732,Entire apartment,1,3,f,f,10,9,10,10,9,9
+33364619,Entire apartment,1,2,f,f,10,10,10,10,10,10
+7855605,Entire apartment,1,5,f,f,,,,,,
+9973142,Entire apartment,1,4,f,f,,,,,,
+34764897,Entire apartment,1,5,f,f,,,,,,
+16143050,Entire apartment,1,2,f,f,,,,,,
+19623246,Entire apartment,1,2,f,f,,,,,,
+6424817,Entire apartment,1,1,f,f,,,,,,
+23694646,Entire apartment,1,1,f,t,,,,,,
+9860005,Entire apartment,1,1,f,t,,,,,,
+7631178,Entire apartment,1,1,f,f,,,,,,
+8698475,Entire apartment,1,1,f,f,,,,,,
+9838460,Entire apartment,1,1,f,f,,,,,,
+21482661,Entire apartment,1,2,f,t,,,,,,
+6659693,Entire apartment,1,6,f,f,,,,,,
+27076261,Entire apartment,1,1,f,f,9,8,9,9,9,7
+33989126,Entire apartment,1,2,f,f,9,9,10,9,10,9
+30959270,Entire apartment,1,1,f,f,9,9,9,10,9,9
+22341596,Entire apartment,1,4,f,f,10,10,10,10,9,10
+32936994,Entire apartment,1,1,f,f,10,10,10,10,10,10
+7914654,Entire apartment,1,15,f,f,10,10,10,10,10,9
+21003469,Entire apartment,1,1,f,f,10,10,10,10,10,10
+7430387,Entire apartment,1,1,f,f,,,,,,
+18467459,Entire apartment,1,3,f,f,10,8,8,8,6,8
+24069466,Entire apartment,1,2,f,t,10,10,9,9,10,9
+4529822,Entire apartment,1,4,f,f,10,10,9,10,10,9
+5900020,Entire apartment,1,150,f,f,9,10,10,10,8,9
+13044899,Entire apartment,1,3,f,f,9,8,10,10,7,9
+34525255,Entire apartment,1,1,f,t,10,10,10,10,8,8
+3169143,Entire apartment,1,60,f,f,10,9,10,10,9,9
+12144324,Entire apartment,1,3,f,f,10,10,10,10,9,10
+13346622,Entire apartment,1,1,f,f,10,9,10,10,10,10
+22920265,Entire apartment,1,30,f,f,10,9,10,10,10,9
+39222451,Entire apartment,1,3,f,f,10,9,10,10,10,9
+28712002,Entire apartment,1,3,f,f,10,10,10,10,10,9
+23445650,Entire apartment,1,2,f,f,10,8,10,10,10,9
+35306793,Entire apartment,1,2,t,t,10,10,10,10,10,9
+3716800,Entire apartment,1,2,f,f,10,10,10,10,10,10
+13212790,Entire apartment,1,1,f,f,10,10,10,10,10,10
+18265588,Entire apartment,1,3,f,f,10,10,10,10,10,10
+18734577,Entire apartment,1,2,f,f,10,10,10,10,10,10
+18970471,Entire apartment,1,2,f,t,10,10,10,10,10,10
+6047730,Entire apartment,1,12,f,f,,,,,,
+19711722,Entire apartment,1,5,f,f,,,,,,
+33551399,Entire apartment,1,180,f,t,,,,,,
+7382224,Entire apartment,1,2,f,f,,,,,,
+8285350,Entire apartment,1,2,f,f,,,,,,
+19731257,Entire apartment,1,2,f,t,,,,,,
+21354781,Entire apartment,1,2,f,f,,,,,,
+30464262,Entire apartment,1,2,f,f,,,,,,
+9374760,Entire apartment,1,1,f,f,,,,,,
+12006697,Entire apartment,1,1,f,f,,,,,,
+6798181,Entire apartment,1,1,f,f,,,,,,
+24352561,Entire apartment,1,2,t,t,10,9,9,9,10,9
+31322778,Entire apartment,1,3,t,f,10,10,10,9,10,10
+6458389,Entire apartment,2,2,f,t,9,10,9,9,9,9
+4974765,Entire apartment,,1,f,f,10,10,9,10,10,10
+42992412,Entire apartment,,1,f,t,9,9,10,10,10,10
+20511203,Entire apartment,2,3,f,f,9,9,10,10,9,9
+35149686,Entire apartment,3,1,f,t,9,9,10,10,10,9
+34325851,Entire apartment,1,3,f,t,10,10,10,10,10,9
+35610155,Entire apartment,,3,f,f,10,10,10,10,10,9
+44113498,Entire apartment,,1,f,t,10,10,10,10,10,10
+45933660,Entire apartment,1,1,f,t,10,10,10,10,10,10
+45570274,Entire apartment,1,2,f,t,10,10,10,10,10,10
+42397806,Entire apartment,1,3,f,t,9,9,9,8,10,9
+44038957,Entire apartment,1,3,t,f,,,,,,
+4325068,Entire apartment,1,7,f,f,,,,,,
+14153582,Entire apartment,1,5,f,f,10,9,9,10,10,9
+42468556,Entire apartment,,1,f,f,8,8,10,10,10,6
+19252933,Entire apartment,,3,f,f,9,8,10,10,9,9
+37560741,Entire apartment,,3,f,t,10,7,10,10,8,8
+30457478,Entire apartment,1,2,f,f,10,9,10,10,10,9
+25312836,Entire apartment,1,4,t,f,10,10,10,10,10,9
+29279624,Entire apartment,1,2,t,f,10,10,10,10,10,9
+27952255,Entire apartment,1,1,f,t,10,10,10,10,10,9
+30780959,Entire apartment,,4,t,f,10,10,10,10,10,10
+26314660,Entire apartment,1,3,f,f,10,10,10,10,10,10
+2093251,Entire apartment,3,2,f,f,9,10,10,9,10,9
+17817329,Entire apartment,,5,f,f,10,10,9,9,9,9
+44554540,Entire apartment,2,2,f,f,,,,,,
+6097864,Entire apartment,2,3,f,f,,,,,,
+36400728,Entire apartment,3,1,f,f,10,10,10,9,10,10
+37068701,Entire apartment,2,2,f,f,9,9,9,9,10,9
+1410402,Entire apartment,,1,f,t,9,8,9,10,10,8
+14485610,Entire apartment,2,4,f,f,10,9,9,10,10,9
+26907904,Entire apartment,,1,f,f,10,8,9,10,10,9
+39830958,Entire apartment,,2,f,f,9,9,9,10,9,9
+41637878,Entire apartment,,1,f,f,9,9,9,10,10,10
+44162946,Entire apartment,2,3,f,t,9,9,9,10,10,9
+14777138,Entire apartment,,2,f,t,9,10,10,10,10,9
+37480690,Entire apartment,,1,f,f,9,8,10,10,10,9
+5974304,Entire apartment,,9,f,f,10,8,10,10,9,9
+10329412,Entire apartment,,7,f,f,10,10,10,10,9,9
+37006042,Entire apartment,3,6,f,f,10,10,10,10,9,9
+6579498,Entire apartment,2,5,f,f,10,10,10,10,10,10
+9359546,Entire apartment,2,4,f,f,10,10,10,10,10,10
+15263866,Entire apartment,2,3,f,f,10,10,10,10,10,10
+28280425,Entire apartment,3,5,f,f,10,10,10,10,10,10
+32728669,Entire apartment,2,5,f,f,10,10,10,10,10,10
+37164246,Entire apartment,4,4,f,f,10,10,10,10,10,8
+42575980,Entire apartment,,1,t,f,10,10,10,10,10,10
+2267326,Entire apartment,,1,f,f,10,10,10,10,10,9
+4290066,Entire apartment,,150,t,f,10,10,10,10,10,9
+17903936,Entire apartment,2,1,f,f,10,10,10,10,10,9
+18629766,Entire apartment,,3,f,f,10,10,10,10,10,10
+19696470,Entire apartment,2,4,t,f,10,10,10,10,10,10
+33607247,Entire apartment,2,30,f,f,10,10,10,10,10,10
+11172196,Entire apartment,4,2,f,f,10,9,10,10,10,9
+40464180,Entire apartment,,2,f,f,10,9,10,10,10,9
+4752532,Entire apartment,3,2,f,f,10,10,10,10,10,9
+5062216,Entire apartment,,2,t,f,10,10,10,10,10,10
+22903100,Entire apartment,,2,t,f,10,10,10,10,10,9
+29144222,Entire apartment,,2,t,f,10,10,10,10,10,9
+34445523,Entire apartment,3,2,f,f,10,10,10,10,10,10
+34801236,Entire apartment,2,2,t,f,10,10,10,10,10,10
+15431623,Entire apartment,1,2,t,f,9,9,9,9,10,8
+45903164,Entire apartment,1,7,f,f,,,,,,
+27648109,Entire apartment,1,3,f,t,9,9,9,9,10,9
+44310596,Entire apartment,1,1,f,t,2,2,2,2,2,2
+5167875,Entire apartment,1,2,f,f,10,9,9,9,9,9
+26204494,Entire apartment,1,1,f,f,9,8,8,9,9,9
+34695940,Entire apartment,1,4,f,f,9,9,9,9,10,9
+34805033,Entire apartment,1,1,f,f,9,9,9,9,9,9
+42157487,Entire apartment,1,3,f,f,,,,,,
+46395979,Entire apartment,1,4,f,f,,,,,,
+47020388,Entire apartment,1,3,f,f,,,,,,
+26245247,Entire apartment,1,7,f,t,9,9,9,10,10,9
+35722216,Entire apartment,1,1,f,f,9,9,9,10,10,10
+39047374,Entire apartment,1,3,f,t,10,9,9,10,10,9
+42674525,Entire apartment,1,1,f,f,6,10,6,10,10,10
+1247577,Entire apartment,1,1,t,f,10,9,10,10,9,10
+24939520,Entire apartment,1,4,f,f,10,10,10,10,9,10
+40560416,Entire apartment,1,2,f,f,10,9,10,10,9,10
+13213081,Entire apartment,1,3,f,f,10,10,10,10,10,10
+20119456,Entire apartment,1,1,f,f,10,9,10,10,10,10
+34438990,Entire apartment,1,1,f,f,10,9,10,10,10,10
+45128235,Entire apartment,1,1,f,f,10,10,10,10,10,10
+1803852,Entire apartment,1,1,f,f,10,9,10,10,10,10
+11662118,Entire apartment,1,3,t,f,10,10,10,10,10,10
+1874790,Entire apartment,1,3,t,t,10,10,10,10,10,10
+1644892,Entire apartment,1,2,t,f,10,10,10,10,10,9
+24075420,Entire apartment,1,2,f,f,10,10,10,10,10,10
+37225659,Entire apartment,1,2,f,f,10,10,10,10,10,10
+17623014,Entire apartment,1,2,t,t,10,9,10,10,10,10
+2302860,Entire apartment,1,2,t,f,10,10,10,10,10,10
+27817428,Entire apartment,1,2,f,f,10,10,10,10,10,10
+27719240,Entire apartment,1,2,f,f,10,9,10,10,10,10
+40671180,Entire apartment,1,2,t,f,10,10,10,10,10,10
+6857102,Entire apartment,1,10,f,f,10,9,10,10,10,10
+7028156,Entire apartment,1,3,f,f,10,10,10,10,10,10
+7834804,Entire apartment,1,3,f,f,10,9,10,10,10,10
+9309900,Entire apartment,1,2,f,f,10,10,10,10,10,10
+13150226,Entire apartment,1,2,f,f,10,10,10,10,10,10
+23853120,Entire apartment,1,15,f,f,10,9,10,10,10,10
+26653314,Entire apartment,1,2,f,f,10,9,10,10,10,10
+26941979,Entire apartment,1,3,f,f,10,8,10,10,10,10
+31053634,Entire apartment,1,6,f,f,10,9,10,10,10,9
+35516893,Entire apartment,1,30,f,f,10,9,10,10,10,10
+37136750,Entire apartment,1,2,f,f,10,9,10,10,10,9
+41640932,Entire apartment,1,1,f,f,10,8,10,10,10,8
+41702246,Entire apartment,1,2,f,f,10,10,10,10,10,10
+30957010,Entire apartment,1,26,f,t,8,7,7,8,10,10
+31135385,Entire apartment,1,2,f,t,10,10,9,9,10,9
+41851365,Entire apartment,1,2,f,t,8,6,6,8,10,10
+642234,Entire apartment,1,7,f,f,10,10,10,10,9,10
+5374238,Entire apartment,1,2,f,f,9,9,10,10,9,9
+15422105,Entire apartment,1,10,t,f,9,9,10,10,9,9
+28973142,Entire apartment,1,2,f,f,,,,,,
+46828256,Entire apartment,1,60,f,f,,,,,,
+44040933,Entire apartment,2,1,f,f,2,2,2,2,2,2
+24212337,Entire apartment,2,5,f,f,9,9,8,8,10,8
+30878395,Entire apartment,3,2,f,f,10,8,9,9,10,9
+18033250,Entire apartment,,4,f,t,10,9,10,10,10,9
+15448780,Entire apartment,2,3,f,f,10,10,10,10,10,10
+28704273,Entire apartment,3,6,t,f,10,10,10,10,10,10
+32309411,Entire apartment,,2,t,f,10,9,10,10,10,9
+33652678,Entire apartment,,3,f,f,10,9,10,10,10,9
+37801612,Entire apartment,2,3,f,f,10,8,10,10,10,10
+41070813,Entire apartment,,1,f,t,9,9,9,9,9,8
+46352108,Entire apartment,,3,f,f,,,,,,
+5396,Entire apartment,,3,f,t,9,9,9,10,10,8
+42164560,Entire apartment,,30,f,f,10,10,10,10,10,10
+43624227,Entire apartment,2,7,f,t,,,,,,
+45365444,Entire apartment,2,1,f,f,,,,,,
+34877776,Entire apartment,2,2,f,f,10,9,9,9,10,9
+39764138,Entire apartment,2,2,f,t,10,10,10,10,10,10
+6307603,Entire apartment,1,20,f,f,10,10,10,10,10,10
+7923673,Entire apartment,1,4,f,f,10,8,10,10,10,9
+38813071,Entire apartment,1,2,f,t,10,10,10,10,10,10
+4651273,Entire apartment,1,1,f,f,10,10,10,10,10,10
+15177305,Entire apartment,1,1,f,t,10,10,10,10,10,9
+9875719,Entire apartment,1,1,f,t,10,10,10,10,10,9
+42376615,Entire apartment,1,1,f,f,,,,,,
+12229660,Entire apartment,1,4,f,f,10,10,10,10,9,10
+14307148,Entire apartment,1,5,f,f,9,9,9,9,9,8
+5666569,Entire apartment,3,5,f,f,10,9,10,9,9,9
+24595821,Entire apartment,4,5,f,f,9,9,10,10,9,9
+48584,Entire apartment,1,30,f,f,9,9,8,9,10,9
+551881,Entire apartment,1,30,f,f,8,8,9,9,10,8
+2821618,Entire apartment,1,30,f,f,4,8,4,6,10,6
+43254911,Entire apartment,1,30,f,f,10,8,8,10,10,10
+44402506,Entire apartment,,6,f,f,9,10,9,9,10,9
+22936723,Entire apartment,,30,f,f,9,7,10,8,10,8
+35902820,Entire apartment,1,360,f,t,10,10,10,8,10,10
+1443946,Entire apartment,1,30,f,f,9,9,10,10,10,9
+14201424,Entire apartment,2,15,f,t,10,9,10,10,10,9
+37447405,Entire apartment,1,5,f,f,10,10,10,10,10,10
+1760726,Entire apartment,1,91,f,f,7,9,8,8,10,7
+13092979,Entire apartment,1,91,f,f,10,9,10,9,10,10
+41421234,Entire apartment,2,28,f,t,8,6,10,10,10,10
+1572117,Entire apartment,,91,f,f,10,9,10,10,10,8
+2581327,Entire apartment,1,91,f,f,10,9,10,10,10,9
+7218654,Entire apartment,,4,f,f,10,9,10,10,10,9
+37004412,Entire apartment,,28,f,t,10,9,10,10,10,9
+4239905,Entire apartment,2,5,f,f,10,10,10,10,10,10
+13572404,Entire apartment,,91,f,f,10,10,10,10,10,10
+14929445,Entire apartment,3,5,f,f,10,10,10,10,10,10
+45747751,Entire apartment,4,7,f,t,,,,,,
+43788282,Entire apartment,,4,f,f,,,,,,
+41869947,Entire apartment,2,7,f,f,,,,,,
+46350838,Entire apartment,1,28,f,f,,,,,,
+45248292,Entire apartment,1,28,f,f,,,,,,
+8203420,Entire apartment,1,4,t,f,,,,,,
+47898975,Entire apartment,1,5,f,f,,,,,,
+42925260,Entire apartment,1,31,f,t,,,,,,
+47113004,Entire apartment,,28,f,t,,,,,,
+47592042,Entire apartment,,28,f,t,,,,,,
+48003277,Entire apartment,2,31,f,t,,,,,,
+17394111,Entire apartment,1,91,f,f,,,,,,
+45336222,Entire apartment,1,28,f,f,,,,,,
+45986697,Entire apartment,1,7,f,f,,,,,,
+46653564,Entire apartment,,4,f,f,,,,,,
+45859947,Entire apartment,1,30,f,f,,,,,,
+43814622,Entire apartment,1,30,f,f,,,,,,
+43938282,Entire apartment,,30,f,f,,,,,,
+39026939,Entire apartment,4,3,f,f,,,,,,
+43162609,Entire apartment,,3,f,f,,,,,,
+41257564,Entire apartment,3,3,f,t,,,,,,
+42030162,Entire apartment,1,3,f,t,9,7,10,9,10,7
+35781344,Entire apartment,5,3,f,f,4,2,8,6,6,2
+41870600,Entire apartment,2,3,f,f,8,7,8,8,9,8
+42285108,Entire apartment,,3,f,t,10,10,9,9,9,9
+42556753,Entire apartment,3,3,f,t,,,,,,
+47193449,Entire apartment,4,3,f,t,,,,,,
+4766765,Entire apartment,4,3,t,f,10,10,10,10,10,9
+40930039,Entire apartment,2,3,f,f,10,10,10,10,10,6
+22560273,Entire apartment,2,3,f,t,9,9,8,8,10,8
+41407089,Entire apartment,3,3,f,t,10,10,10,10,10,9
+42909303,Entire apartment,1,3,f,t,10,9,10,9,10,10
+7186660,Entire apartment,1,3,f,f,10,10,9,9,10,10
+13535375,Entire apartment,1,3,f,f,9,10,10,9,10,9
+20753552,Entire apartment,1,3,f,f,6,8,8,8,8,6
+39023169,Entire apartment,1,3,f,t,,,,,,
+40730964,Entire apartment,1,3,f,t,8,7,8,10,9,7
+23234743,Entire apartment,,2,f,t,9,8,9,8,9,8
+42421808,Entire apartment,3,2,f,f,,,,,,
+23235049,Entire apartment,,2,f,t,9,9,9,9,10,9
+45999082,Entire apartment,3,2,f,f,2,2,10,2,10,2
+36904357,Entire apartment,1,2,f,t,10,10,10,9,10,10
+41783987,Entire apartment,2,2,f,t,8,10,10,9,10,9
+13933658,Entire apartment,,2,f,f,10,10,10,10,10,9
+39194707,Entire apartment,4,2,f,t,10,10,10,10,10,9
+41680528,Entire apartment,,2,t,f,10,10,10,10,10,9
+45736260,Entire apartment,1,2,t,f,10,10,10,10,10,10
+40075542,Entire apartment,,2,f,f,10,10,10,10,9,10
+40190682,Entire apartment,2,2,f,f,9,8,9,9,9,8
+41025947,Entire apartment,3,2,f,t,10,9,9,10,9,9
+44441022,Entire apartment,4,2,f,t,,,,,,
+47209958,Entire apartment,2,2,f,t,,,,,,
+43472582,Entire apartment,1,2,f,t,8,8,9,9,9,9
+45695280,Entire apartment,1,2,f,t,,,,,,
+30562939,Entire apartment,1,2,f,t,9,9,8,10,10,9
+20862162,Entire apartment,2,2,f,f,9,9,9,9,10,10
+18483019,Entire apartment,,2,f,t,10,9,9,9,10,9
+23134682,Entire apartment,2,2,f,t,9,9,9,8,10,9
+10669323,Entire apartment,2,2,t,t,10,10,10,9,10,9
+17704537,Entire apartment,1,2,t,f,9,7,10,9,10,8
+44510881,Entire apartment,,2,f,t,9,8,10,9,10,8
+2921041,Entire apartment,,2,f,f,9,9,10,10,10,9
+33184423,Entire apartment,2,2,f,t,9,9,10,10,10,9
+40715488,Entire apartment,2,2,f,f,10,9,10,10,10,9
+43575515,Entire apartment,1,2,f,f,10,9,10,10,10,9
+43630787,Entire apartment,1,2,f,f,10,8,10,10,10,10
+47739713,Entire apartment,,2,f,t,10,9,10,10,10,10
+24361839,Entire apartment,2,2,f,f,10,10,10,10,10,10
+41364755,Entire apartment,2,2,f,t,10,10,10,10,10,10
+42054670,Entire apartment,2,2,t,t,10,10,10,10,10,10
+43901699,Entire apartment,1,2,f,f,10,10,10,10,10,10
+26415422,Entire apartment,6,1,f,t,10,10,10,10,10,10
+26826775,Entire apartment,4,1,f,t,8,6,10,10,8,8
+32177842,Entire apartment,4,1,f,t,,,,,,
+27354033,Entire apartment,3,1,f,t,,,,,,
+25794972,Entire apartment,3,1,f,t,10,9,10,10,10,7
+36592857,Entire apartment,3,1,f,f,9,9,10,9,10,9
+37486899,Entire apartment,,1,f,t,10,9,10,10,10,9
+34564258,Entire apartment,,1,f,t,10,10,10,10,9,9
+47987523,Entire apartment,,1,f,t,,,,,,
+46674225,Entire apartment,,1,f,t,8,10,6,8,8,6
+21888596,Entire apartment,,1,f,f,9,9,9,9,10,8
+31434773,Entire apartment,,1,f,f,10,9,10,9,10,8
+41078741,Entire apartment,,1,f,f,10,9,10,10,10,10
+41079362,Entire apartment,,1,f,f,10,9,10,9,10,9
+44775683,Entire apartment,,1,f,t,,,,,,
+40245829,Entire apartment,2,1,f,t,,,,,,
+35371716,Entire apartment,2,1,f,t,10,10,10,10,10,10
+42033672,Entire apartment,2,1,f,t,,,,,,
+36795709,Entire apartment,1,1,f,f,9,9,9,9,10,9
+40129932,Entire apartment,1,1,f,t,8,6,8,10,6,10
+44482641,Entire apartment,1,1,f,f,,,,,,
+29358672,Entire apartment,1,1,f,t,6,10,8,10,10,2
+35371689,Entire apartment,1,1,f,t,10,10,10,10,10,9
+42527844,Entire apartment,1,1,f,t,9,9,10,10,10,10
+5795506,Entire apartment,3,1,f,f,8,8,9,9,6,7
+7233454,Entire apartment,2,1,f,f,,,,,,
+2235578,Entire apartment,3,1,f,f,9,9,9,10,10,9
+4550936,Entire apartment,2,1,f,f,9,9,9,9,10,9
+27011607,Entire apartment,2,1,f,t,10,9,9,7,10,8
+38506972,Entire apartment,3,1,f,t,10,9,9,10,10,9
+40579723,Entire apartment,4,1,f,t,9,9,9,9,10,8
+41220609,Entire apartment,3,1,f,f,9,8,10,10,10,9
+46591433,Entire apartment,3,1,f,f,10,10,10,9,10,10
+35474979,Entire apartment,,1,t,t,10,10,10,10,10,9
+44315322,Entire apartment,,1,f,f,10,8,10,10,10,10
+46270743,Entire apartment,,1,f,t,9,8,9,9,10,9
+25996329,Entire apartment,,1,f,f,10,9,10,10,10,9
+37828546,Entire apartment,,1,f,t,9,7,8,7,10,6
+21719305,Entire apartment,,1,t,t,9,9,10,10,10,9
+43352405,Entire apartment,4,1,f,t,9,8,10,9,10,9
+43352416,Entire apartment,3,1,f,t,10,10,10,10,10,9
+43352431,Entire apartment,2,1,f,t,2,4,3,2,5,3
+43352462,Entire apartment,4,1,f,t,9,9,9,9,10,9
+47337746,Entire apartment,1,1,f,t,,,,,,
+47775167,Entire apartment,1,1,f,f,,,,,,
+16950055,Entire apartment,1,1,f,f,8,9,9,9,9,8
+33981932,Entire apartment,1,1,f,t,9,8,9,10,9,9
+42398738,Entire apartment,1,1,f,f,10,9,10,10,9,9
+13315108,Entire apartment,1,1,f,t,9,9,9,10,10,9
+19405458,Entire apartment,1,1,f,t,10,10,9,9,10,9
+29532597,Entire apartment,1,1,f,t,10,7,8,8,10,9
+44311378,Entire apartment,1,1,f,f,10,9,10,10,10,10
+19398667,Entire apartment,1,1,f,t,9,8,10,9,10,9
+30221271,Entire apartment,1,1,f,t,10,10,10,10,10,9
+44323089,Entire apartment,1,1,t,f,10,8,10,10,10,10
+1942052,Entire apartment,,1,f,t,9,9,9,9,10,8
+19904115,Entire apartment,1,1,f,t,4,2,8,8,10,6
+20632554,Entire apartment,,1,f,t,10,10,10,8,10,10
+22143544,Entire apartment,,1,f,t,,,,,,
+31818363,Entire apartment,1,1,f,t,,,,,,
+39519577,Entire apartment,,1,f,t,10,9,10,10,10,10
+41431243,Entire apartment,2,1,f,t,8,8,8,9,10,7
+43849154,Entire apartment,,1,f,t,8,8,9,10,10,8
+25336281,Entire apartment,1,1,f,t,9,7,7,8,10,7
+40617845,Entire apartment,1,1,f,t,,,,,,
+42685908,Entire apartment,1,1,f,t,,,,,,
+44071266,Entire apartment,1,1,f,t,,,,,,
+7415369,Entire apartment,1,1,f,f,9,10,9,8,9,10
+22234162,Entire apartment,1,120,f,f,,,,,,
+35307607,Entire apartment,3,4,f,f,10,8,10,10,9,9
+6411594,Entire apartment,1,4,f,f,10,9,9,9,10,9
+37451455,Entire apartment,,2,f,f,9,9,9,10,10,10
+43697640,Entire apartment,1,4,f,f,,,,,,
+44397826,Entire apartment,1,2,f,f,,,,,,
+30707025,Entire apartment,2,5,t,t,10,10,10,10,10,10
+34105865,Entire apartment,1,2,t,t,10,9,10,10,10,10
+41094280,Entire apartment,1,2,f,t,10,10,10,10,10,10
+6920431,Entire apartment,1,2,f,f,10,9,10,10,9,10
+16344304,Entire apartment,2,6,t,f,10,10,10,10,10,10
+31918929,Entire apartment,1,3,f,f,10,8,10,10,10,10
+37769171,Entire apartment,,3,f,f,10,9,10,10,10,10
+44029463,Entire apartment,,1,f,f,10,10,10,10,10,10
+36834922,Entire apartment,1,3,t,f,10,10,10,10,10,10
+40168074,Entire apartment,1,2,f,f,10,10,10,10,10,10
+39627234,Entire apartment,1,15,t,f,10,10,10,10,10,10
+39852390,Entire apartment,1,2,f,f,10,10,10,10,10,10
+43109878,Entire apartment,1,5,f,f,10,10,10,10,10,10
+44439580,Entire apartment,1,2,f,f,10,10,10,10,10,10
+39072619,Entire apartment,1,1,f,t,9,7,10,9,10,8
+44063080,Entire apartment,1,2,f,f,10,10,10,10,10,10
+9296854,Entire apartment,,3,f,f,8,8,9,9,9,8
+34901532,Entire apartment,,29,f,t,9,8,8,7,9,8
+37078766,Entire apartment,,4,f,f,10,8,10,10,10,9
+41994524,Entire apartment,,2,f,t,,,,,,
+43698243,Entire apartment,,7,f,f,9,7,9,8,10,7
+42116440,Entire apartment,1,2,f,t,10,8,4,6,8,8
+34893827,Entire apartment,1,2,f,f,9,7,10,10,10,9
+16327150,Entire apartment,1,2,f,t,10,10,10,10,10,9
+40851033,Entire apartment,1,2,f,t,10,10,10,10,10,10
+41956881,Entire apartment,1,2,f,t,10,10,10,10,10,9
+42129820,Entire apartment,1,2,f,t,10,10,10,10,10,10
+44028237,Entire apartment,1,2,f,f,10,10,10,10,10,10
+42683544,Entire apartment,1,4,f,f,,,,,,
+43899796,Entire apartment,2,4,f,f,,,,,,
+44009463,Entire apartment,2,1,f,f,10,10,10,10,10,10
+36911222,Entire apartment,,2,f,f,10,10,10,10,10,10
+38457452,Entire apartment,,1,f,t,7,6,8,7,8,7
+42423656,Entire apartment,,2,f,f,,,,,,
+4775704,Entire apartment,1,4,f,t,10,9,9,10,9,9
+39170698,Entire apartment,1,2,t,f,10,10,10,10,10,10
+42625020,Entire apartment,1,2,f,f,,,,,,
+4259093,Entire apartment,3,4,f,f,9,8,9,9,10,8
+21179206,Entire apartment,2,5,f,f,10,9,9,9,10,10
+39707783,Entire apartment,3,4,f,f,6,6,2,2,6,6
+40129365,Entire apartment,,30,f,f,2,2,2,2,4,2
+20468722,Entire apartment,1,9,f,f,10,10,10,10,10,9
+4910384,Entire apartment,,1,f,t,9,8,9,10,10,9
+18233757,Entire apartment,1,4,t,f,10,9,10,10,10,9
+26496460,Entire apartment,1,4,f,f,10,8,10,10,10,9
+31918532,Entire apartment,1,3,t,t,10,10,10,10,10,10
+32660634,Entire apartment,2,3,f,t,9,9,9,9,9,9
+39160353,Entire apartment,,3,f,f,,,,,,
+19011292,Entire apartment,,30,f,f,10,9,9,10,10,9
+20030485,Entire apartment,1,3,f,t,9,9,10,9,9,9
+19597456,Entire apartment,2,1,f,t,8,8,10,9,10,9
+11564860,Entire apartment,,2,t,f,9,10,10,10,9,9
+35509642,Entire apartment,,5,f,t,10,9,10,10,10,9
+9803261,Entire apartment,1,1,f,f,10,10,10,10,10,10
+11332781,Entire apartment,,3,f,f,10,10,10,10,10,10
+20083840,Entire apartment,1,5,f,f,,,,,,
+36603856,Entire apartment,,2,f,f,,,,,,
+13320522,Entire apartment,2,5,f,f,8,8,9,9,6,7
+14198643,Entire apartment,2,1,f,f,,,,,,
+8067189,Entire apartment,1,5,f,f,9,10,9,9,10,9
+6203547,Entire apartment,1,2,t,f,9,9,10,10,8,9
+36269269,Entire apartment,1,1,f,t,10,10,10,10,10,10
+19777746,Entire apartment,1,2,f,f,10,10,10,10,10,10
+5872641,Entire apartment,1,1,f,f,,,,,,
+40445867,Entire apartment,1,2,f,f,,,,,,
+1911176,Entire apartment,2,7,f,f,,,,,,
+6064355,Entire apartment,2,2,f,f,10,9,9,9,9,10
+22405373,Entire apartment,2,3,f,t,,,,,,
+30145133,Entire apartment,2,5,f,f,9,9,9,9,10,8
+32808610,Entire apartment,2,2,f,t,6,2,8,10,10,6
+13375102,Entire apartment,2,2,f,f,10,10,10,10,10,10
+3357140,Entire apartment,,1,f,f,,,,,,
+7362910,Entire apartment,,1,f,f,,,,,,
+39682722,Entire apartment,,2,f,f,,,,,,
+15016851,Entire apartment,,6,f,f,10,9,10,10,10,10
+27415113,Entire apartment,,3,f,t,10,9,10,10,10,10
+18244465,Entire apartment,1,1,f,t,9,8,9,9,9,9
+37445604,Entire apartment,1,3,f,t,,,,,,
+34414082,Entire apartment,1,3,f,f,,,,,,
+16168847,Entire apartment,1,5,f,f,9,8,10,10,10,8
+6594210,Entire apartment,1,14,f,f,10,10,10,10,10,10
+19429004,Entire apartment,1,4,f,f,10,10,10,10,10,10
+19583648,Entire apartment,1,7,f,f,10,9,10,10,10,10
+23628445,Entire apartment,1,4,f,f,10,9,10,10,10,10
+24296100,Entire apartment,1,20,f,f,10,10,10,10,10,10
+24615984,Entire apartment,1,2,f,f,10,10,10,10,10,10
+33875920,Entire apartment,1,2,f,f,10,10,10,10,10,10
+36165060,Entire apartment,,3,f,t,9,9,9,10,8,8
+37193911,Entire apartment,,3,f,f,10,9,9,10,10,9
+39101102,Entire apartment,,30,f,t,9,8,8,10,9,9
+40219646,Entire apartment,1,2,f,f,8,8,8,8,10,8
+37034346,Entire apartment,2,3,f,f,9,9,10,9,10,9
+35986065,Entire apartment,1,2,f,f,9,9,10,10,10,9
+37011950,Entire apartment,1,2,f,t,10,10,10,10,10,9
+39521968,Entire apartment,,2,f,t,9,9,10,10,9,9
+38019786,Entire apartment,1,1,f,f,10,10,10,10,10,8
+40526865,Entire apartment,1,3,f,f,10,10,10,10,10,10
+43871043,Entire apartment,,2,f,f,,,,,,
+42375315,Entire apartment,,1,f,t,,,,,,
+43116377,Entire apartment,,4,f,t,,,,,,
+12050116,Entire apartment,2,1,f,f,,,,,,
+43629723,Entire apartment,1,1,f,t,,,,,,
+43878674,Entire apartment,1,2,f,t,,,,,,
+36559239,Entire apartment,1,3,f,f,,,,,,
+38864092,Entire apartment,1,2,f,f,,,,,,
+48022576,Entire apartment,1,2,f,f,,,,,,
+39557033,Entire apartment,3,3,f,t,10,10,10,10,10,10
+34595391,Entire apartment,2,7,f,t,,,,,,
+12480731,Entire apartment,2,2,f,f,10,9,10,10,9,10
+36404252,Entire apartment,,6,f,f,10,9,10,10,10,9
+40960616,Entire apartment,,15,f,f,10,10,9,10,10,9
+37225604,Entire apartment,,3,f,f,10,6,9,9,10,6
+40530535,Entire apartment,,7,f,t,,,,,,
+5973790,Entire apartment,,3,f,f,10,10,10,10,9,10
+13366194,Entire apartment,1,4,f,f,10,10,10,10,10,10
+37239033,Entire apartment,1,2,f,f,10,10,10,10,10,10
+24812347,Entire apartment,1,3,f,t,,,,,,
+41257367,Entire apartment,1,3,f,f,,,,,,
+45654623,Entire apartment,1,5,f,f,,,,,,
+46723320,Entire apartment,1,3,f,f,,,,,,
+2937272,Entire apartment,1,7,f,t,,,,,,
+47215722,Entire apartment,1,2,f,t,,,,,,
+30170381,Entire apartment,1,5,f,f,,,,,,
+40080207,Entire apartment,1,4,f,f,,,,,,
+40434158,Entire apartment,1,4,f,f,,,,,,
+44091029,Entire apartment,1,6,f,f,,,,,,
+15460152,Entire apartment,1,3,f,t,9,10,9,9,10,9
+24342655,Entire apartment,1,3,f,t,10,9,9,10,10,9
+32706783,Entire apartment,1,3,f,t,9,10,9,9,10,10
+38825603,Entire apartment,1,3,f,t,10,9,8,9,10,10
+40418527,Entire apartment,1,3,f,t,10,10,9,10,10,10
+40946787,Entire apartment,1,3,f,t,10,10,10,10,10,10
+22208409,Entire apartment,2,3,f,t,8,8,8,8,10,8
+22209132,Entire apartment,2,3,f,t,10,10,9,10,10,9
+35468762,Entire apartment,4,3,f,t,10,10,10,9,9,9
+36545104,Entire apartment,,3,f,t,,,,,,
+40920777,Entire apartment,,3,f,t,,,,,,
+42121679,Entire apartment,3,3,f,t,,,,,,
+1011441,Entire apartment,2,2,f,t,10,10,10,10,10,10
+31639908,Entire apartment,2,2,f,t,10,10,9,10,10,10
+32688644,Entire apartment,,2,f,t,9,9,10,9,10,9
+34501797,Entire apartment,,2,f,t,9,9,9,10,9,8
+43645310,Entire apartment,2,2,f,t,10,8,10,10,10,10
+3877399,Entire apartment,1,2,f,t,9,8,9,9,9,8
+26301343,Entire apartment,1,2,f,t,9,9,9,9,9,8
+30588091,Entire apartment,1,2,f,t,9,9,9,9,9,9
+32122354,Entire apartment,1,2,f,t,10,9,10,9,9,9
+40425337,Entire apartment,1,2,f,t,6,10,8,9,8,9
+21859825,Entire apartment,1,2,f,t,9,8,9,9,10,9
+30954081,Entire apartment,1,2,f,t,10,9,8,9,10,10
+31013781,Entire apartment,1,2,f,t,10,9,9,10,10,9
+31080877,Entire apartment,1,2,f,t,9,10,9,9,10,9
+36996475,Entire apartment,1,2,f,t,8,8,8,8,10,9
+42444306,Entire apartment,1,2,f,t,10,10,10,10,10,10
+24686063,Entire apartment,4,1,f,f,10,10,9,9,10,9
+41188725,Entire apartment,4,3,f,t,,,,,,
+48003856,Entire apartment,4,2,t,f,,,,,,
+32036902,Entire apartment,4,2,f,t,9,9,9,10,10,9
+18746860,Entire apartment,4,3,t,t,10,9,10,10,10,10
+17634853,Entire apartment,4,2,t,f,9,9,10,10,10,9
+13385873,Entire apartment,3,1,f,f,10,10,9,9,10,9
+24225215,Entire apartment,3,2,f,t,9,10,10,10,9,9
+41733346,Entire apartment,3,3,t,f,10,10,10,10,10,9
+348747,Entire apartment,3,2,t,f,10,10,10,10,10,10
+41575233,Entire apartment,3,1,f,f,10,10,10,10,10,10
+23296618,Entire apartment,,7,t,f,10,10,10,10,10,8
+36265154,Entire apartment,,4,f,f,10,10,10,10,10,10
+34036101,Entire apartment,,3,f,f,10,9,10,10,10,10
+40420119,Entire apartment,,1,f,t,6,10,10,10,10,8
+46613312,Entire apartment,,1,f,t,10,8,6,8,10,8
+10443109,Entire apartment,,4,f,t,10,9,9,10,10,9
+13898885,Entire apartment,,3,f,f,10,10,10,10,10,10
+34985442,Entire apartment,,7,t,f,10,10,10,10,10,10
+40880760,Entire apartment,,1,f,t,10,10,10,10,10,8
+41549397,Entire apartment,,1,f,t,9,9,9,9,10,7
+42529953,Entire apartment,,1,f,t,,,,,,
+47913961,Entire apartment,,1,f,t,,,,,,
+47951147,Entire apartment,,1,f,t,,,,,,
+30393336,Entire apartment,,1,t,t,10,10,10,9,10,10
+38640685,Entire apartment,,3,f,t,10,10,10,10,10,10
+45373320,Entire apartment,,28,f,t,9,9,9,9,10,9
+47046154,Entire apartment,,2,f,f,10,10,10,10,10,10
+33599363,Entire apartment,2,1,f,t,9,9,10,9,10,9
+41679838,Entire apartment,2,1,f,f,10,10,10,9,10,9
+42447721,Entire apartment,2,1,f,t,,,,,,
+40008688,Entire apartment,2,5,f,f,,,,,,
+45812835,Entire apartment,2,2,f,f,,,,,,
+43142234,Entire apartment,2,5,f,f,,,,,,
+36378827,Entire apartment,2,2,t,f,,,,,,
+19929699,Entire apartment,2,1,f,t,,,,,,
+41576801,Entire apartment,2,1,f,f,10,10,9,10,10,9
+16241256,Entire apartment,2,3,t,f,9,9,10,10,10,9
+43918612,Entire apartment,2,3,t,f,9,9,10,10,10,9
+34176040,Entire apartment,2,3,f,f,10,7,10,10,10,9
+40832986,Entire apartment,2,1,f,t,10,9,10,10,10,9
+7625970,Entire apartment,2,3,f,f,10,10,10,10,10,9
+29303970,Entire apartment,2,1,f,t,10,10,10,10,10,9
+42875730,Entire apartment,2,1,f,t,10,10,10,10,10,9
+8297547,Entire apartment,2,2,f,f,10,10,10,10,10,9
+14233045,Entire apartment,2,3,t,f,10,10,10,10,10,10
+29211326,Entire apartment,2,2,t,f,10,10,10,10,10,10
+32322342,Entire apartment,2,5,f,f,10,10,10,10,10,10
+39190632,Entire apartment,2,2,f,t,10,10,10,10,10,10
+40033202,Entire apartment,2,2,t,f,10,10,10,10,10,10
+45744103,Entire apartment,1,14,t,f,10,10,10,10,10,10
+3716068,Entire apartment,1,4,f,f,9,9,10,10,9,9
+16329748,Entire apartment,1,4,f,f,10,10,10,10,9,10
+17145736,Entire apartment,1,7,f,f,10,10,9,10,9,9
+45893649,Entire apartment,1,5,f,f,,,,,,
+41617585,Entire apartment,1,7,f,t,10,10,10,10,10,10
+43925729,Entire apartment,1,4,f,t,8,10,6,6,10,6
+2488505,Entire apartment,1,30,f,f,9,10,10,10,10,9
+11409533,Entire apartment,1,30,f,f,10,10,10,10,10,9
+30725778,Entire apartment,1,30,f,f,,,,,,
+37283587,Entire apartment,1,7,f,f,10,8,9,10,9,9
+9769376,Entire apartment,1,3,f,t,9,9,9,9,10,7
+20579635,Entire apartment,1,3,f,f,8,7,9,8,9,7
+25883003,Entire apartment,1,3,f,f,9,9,9,9,9,8
+44249122,Entire apartment,1,3,t,t,10,5,10,6,10,8
+40966180,Entire apartment,1,3,f,t,,,,,,
+43939016,Entire apartment,1,3,t,t,10,10,9,10,10,10
+43939053,Entire apartment,1,3,t,t,10,10,9,10,10,10
+1516759,Entire apartment,1,3,t,f,10,9,10,10,10,9
+40055463,Entire apartment,1,3,f,f,10,9,10,10,10,10
+21958888,Entire apartment,1,3,f,f,10,10,10,10,10,10
+7037545,Entire apartment,1,3,t,f,10,10,10,10,10,10
+47841201,Entire apartment,1,2,f,f,6,10,10,10,10,10
+19096809,Entire apartment,1,2,t,f,10,9,10,10,10,10
+42343535,Entire apartment,1,2,t,f,10,10,10,10,10,9
+38172765,Entire apartment,1,2,f,f,10,10,10,10,10,10
+45133346,Entire apartment,1,2,f,f,10,10,10,10,10,10
+34696876,Entire apartment,1,1,f,t,9,9,8,9,9,8
+20113942,Entire apartment,1,1,f,t,10,10,9,9,10,10
+39740740,Entire apartment,1,1,f,t,10,7,8,9,10,8
+43809647,Entire apartment,1,1,f,t,10,8,10,9,9,8
+26612229,Entire apartment,1,1,f,f,9,8,9,9,10,9
+20043275,Entire apartment,1,1,f,t,9,8,9,9,9,9
+31555311,Entire apartment,1,1,f,t,9,7,9,9,9,8
+40277531,Entire apartment,1,1,f,t,6,8,9,7,9,7
+46015387,Entire apartment,1,1,f,t,,,,,,
+36410607,Entire apartment,1,1,f,t,9,10,9,10,10,10
+36631243,Entire apartment,1,1,f,t,10,10,9,10,10,10
+40558127,Entire apartment,1,1,f,t,9,9,9,10,10,9
+25789405,Entire apartment,1,1,f,f,10,9,10,10,10,10
+11710116,Entire apartment,1,1,t,f,10,10,10,10,10,9
+44132674,Entire apartment,1,1,f,t,10,10,10,10,10,9
+4430281,Entire apartment,1,1,t,f,10,10,10,10,10,10
+40624849,Entire apartment,1,1,f,t,10,10,10,10,10,10
+47042075,Entire apartment,1,1,f,t,10,10,10,10,10,10
+23971114,Entire apartment,1,1,f,f,9,9,9,9,10,9
+42886359,Entire apartment,1,3,f,f,10,9,9,9,10,9
+41951556,Entire apartment,1,7,f,f,2,2,2,2,2,2
+19344794,Entire apartment,1,4,t,f,9,8,9,9,10,9
+35751840,Entire apartment,1,10,f,f,,,,,,
+27302322,Entire apartment,1,5,f,t,,,,,,
+43435678,Entire apartment,1,5,f,f,,,,,,
+44260308,Entire apartment,1,28,f,t,,,,,,
+46167000,Entire apartment,1,6,f,f,,,,,,
+46984817,Entire apartment,1,2,f,f,,,,,,
+44272922,Entire apartment,1,1,f,f,,,,,,
+44474274,Entire apartment,1,1,f,f,,,,,,
+48026034,Entire apartment,1,1,f,t,,,,,,
+21257055,Entire apartment,1,2,t,t,9,9,9,10,10,9
+14856048,Entire apartment,1,1,t,t,9,10,9,10,10,9
+24546925,Entire apartment,1,1,t,f,10,10,10,10,9,9
+46501393,Entire apartment,1,1,f,t,10,9,10,10,10,9
+40793285,Entire apartment,1,3,f,f,10,10,10,10,10,9
+43996417,Entire apartment,1,3,f,f,10,10,10,10,10,10
+45840725,Entire apartment,1,1,f,t,10,10,10,10,10,10
+42523997,Entire apartment,1,2,f,t,10,10,10,10,10,10
+22997525,Entire apartment,1,4,f,f,10,10,10,10,10,10
+44489792,Entire apartment,1,1,f,t,10,10,10,10,10,10
+35328532,Entire apartment,2,4,t,t,,,,,,
+44714628,Entire apartment,2,1,f,t,,,,,,
+3070759,Entire apartment,2,3,t,f,9,9,10,10,10,9
+21791121,Entire apartment,2,4,f,f,9,10,10,10,10,9
+33180029,Entire apartment,2,3,f,f,10,9,10,10,10,10
+7446745,Entire apartment,2,4,t,f,10,10,10,10,10,10
+39886324,Entire apartment,2,4,t,t,10,10,10,10,10,10
+17189572,Entire apartment,2,2,f,f,10,10,10,10,10,10
+39017490,Entire apartment,2,2,t,f,10,10,10,10,10,10
+13054899,Entire apartment,,3,f,t,10,10,10,10,10,9
+21195223,Entire apartment,,3,f,f,10,10,10,10,10,9
+39227863,Entire apartment,,2,f,f,10,10,10,10,10,9
+39868707,Entire apartment,,2,t,f,10,10,10,10,10,9
+45266678,Entire apartment,,2,f,t,10,10,10,10,10,9
+46654627,Entire apartment,,3,f,f,10,10,10,10,10,9
+26514935,Entire apartment,,1,f,f,10,10,10,10,10,8
+45356284,Entire apartment,,2,f,t,10,9,10,10,10,10
+6230459,Entire apartment,,3,f,f,9,9,10,10,10,9
+7771595,Entire apartment,,28,f,f,9,9,10,10,10,8
+24709336,Entire apartment,,3,f,f,9,9,10,10,10,10
+47441215,Entire apartment,,2,f,f,9,10,10,10,10,9
+39219961,Entire apartment,,2,f,t,9,10,10,10,10,9
+36538686,Entire apartment,,2,t,t,10,9,10,10,9,10
+43612125,Entire apartment,,6,f,t,10,8,10,10,8,10
+18650643,Entire apartment,,1,t,t,10,10,9,9,10,10
+41731112,Entire apartment,5,7,f,t,,,,,,
+46192650,Entire apartment,,2,f,f,,,,,,
+47724721,Entire apartment,,28,f,f,,,,,,
+47961907,Entire apartment,,1,f,f,,,,,,
+39968782,Entire condominium,4,4,f,f,10,8,10,10,10,10
+38199767,Entire condominium,3,4,f,f,,,,,,
+27685038,Entire condominium,2,3,f,f,10,10,10,10,10,9
+31069271,Entire serviced apartment,2,2,f,t,,,,,,
+6115195,Entire loft,4,2,f,t,10,9,10,10,10,9
+34025074,Entire condominium,2,2,f,f,10,10,10,10,10,9
+34090374,Entire condominium,2,2,f,f,10,10,10,10,10,9
+46943835,Private room in apartment,,2,f,t,10,10,10,10,10,10
+21614991,Private room in condominium,,2,f,t,10,9,10,10,10,9
+9879198,Entire condominium,,3,f,t,10,8,9,10,10,9
+22134729,Entire condominium,2,2,t,t,10,10,10,10,10,10
+37415674,Entire condominium,,2,f,f,10,8,10,10,10,9
+40998677,Private room in apartment,2,2,f,t,10,10,10,10,10,10
+6319661,Entire house,4,3,f,f,10,6,10,10,10,10
+34609603,Entire house,4,2,f,f,,,,,,
+42487144,Entire condominium,2,7,f,f,,,,,,
+40739138,Room in hotel,2,3,f,t,,,,,,
+44570475,Entire condominium,,5,f,t,10,10,10,10,10,10
+44258521,Entire condominium,,3,f,f,,,,,,
+3611978,Entire house,3,7,f,f,10,8,10,10,10,10
+38449047,Entire condominium,2,7,f,f,10,9,10,10,10,10
+23867608,Private room in apartment,2,3,f,t,9,9,10,10,10,9
+20023051,Entire loft,2,7,f,f,10,10,8,9,9,10
+23849448,Entire condominium,,2,f,f,9,7,9,9,10,9
+41048078,Private room in apartment,,2,f,f,,,,,,
+33494990,Entire condominium,3,4,f,t,9,8,9,9,10,9
+31592337,Entire townhouse,2,3,f,t,10,10,9,9,9,9
+26150030,Entire house,2,5,f,f,10,10,10,10,10,10
+35364477,Entire condominium,3,4,f,f,10,10,10,10,10,10
+19875606,Entire loft,2,4,t,f,10,10,10,10,10,9
+30691845,Entire condominium,,7,f,f,10,10,10,10,10,10
+25369036,Entire condominium,,2,f,f,7,10,7,9,8,9
+37247616,Private room in condominium,,2,f,t,9,8,10,9,10,9
+6718981,Entire loft,3,7,f,f,9,9,10,10,9,9
+18431395,Entire townhouse,2,2,f,t,9,9,10,10,10,9
+811631,Entire loft,4,4,t,f,10,10,10,10,10,10
+8220527,Entire loft,3,3,f,f,10,10,10,10,10,10
+34501471,Entire loft,,2,f,f,10,10,10,10,10,10
+19050508,Entire loft,2,2,f,f,10,9,10,10,10,9
+33009680,Private room in apartment,,3,f,f,10,9,10,10,10,9
+22118104,Private room in apartment,3,4,f,t,,,,,,
+42351004,Entire loft,2,3,f,t,,,,,,
+25937566,Entire house,4,3,f,t,10,9,10,10,10,10
+30345725,Entire house,3,5,f,f,,,,,,
+30522584,Entire house,4,1,f,t,9,8,9,9,10,7
+34165773,Entire condominium,3,1,f,f,9,9,9,9,9,9
+36131147,Room in serviced apartment,,1,f,t,10,10,10,8,10,8
+2403330,Private room in apartment,2,1,t,f,10,10,10,10,10,9
+6021575,Entire house,2,1,f,t,9,8,9,10,10,9
+36830239,Entire loft,,1,f,f,10,8,10,10,10,9
+33706332,Room in boutique hotel,2,1,t,t,10,10,10,10,10,10
+15093169,Private room in condominium,,1,f,f,6,10,2,4,8,8
+15630840,Private room in apartment,2,1,f,f,10,9,10,10,10,9
+17050545,Entire house,,1,f,t,10,10,10,10,10,10
+13296047,Private room in apartment,2,1,f,t,9,10,10,10,10,9
+40791843,Entire condominium,3,1,t,f,10,9,10,10,10,9
+18817417,Entire serviced apartment,3,1,t,t,10,9,10,10,10,9
+42665653,Entire house,7,1,f,t,,,,,,
+20471160,Entire villa,3,1,f,f,,,,,,
+11112283,Entire loft,1,2,f,f,9,9,10,9,10,9
+5622963,Entire house,1,2,f,f,10,10,10,10,10,10
+19511245,Entire loft,1,2,f,f,10,10,10,10,10,10
+45010747,Entire loft,1,2,f,t,,,,,,
+28024382,Entire condominium,1,2,f,t,10,9,10,10,10,10
+6892494,Private room in house,1,2,f,f,10,10,10,10,10,9
+36223147,Private room in condominium,1,2,f,f,10,10,10,10,10,9
+3234990,Entire loft,1,2,f,f,10,10,10,10,10,10
+26980424,Entire loft,1,2,f,t,,,,,,
+21764501,Entire condominium,1,2,f,t,8,7,9,10,8,8
+33283293,Private room in house,1,2,f,t,10,10,10,10,10,10
+3935768,Entire condominium,1,2,t,f,10,10,10,10,9,9
+29793445,Entire loft,1,2,f,f,10,9,10,10,9,10
+39781958,Entire condominium,1,2,t,f,10,10,10,10,9,10
+14677180,Private room in guesthouse,1,2,t,f,10,10,10,10,10,10
+4902316,Private room in house,1,2,f,f,10,9,10,10,10,9
+19108210,Entire loft,1,2,f,f,10,10,10,10,10,9
+729422,Entire loft,1,3,t,f,10,10,10,10,10,9
+46140029,Shared room in apartment,1,7,t,f,,,,,,
+44293679,Entire condominium,1,4,f,t,10,10,10,10,10,10
+39039501,Entire condominium,1,4,f,f,,,,,,
+36090120,Entire condominium,1,28,f,f,9,5,10,9,10,8
+422409,Entire loft,1,20,f,f,10,10,10,10,10,9
+16363720,Entire loft,1,3,f,t,10,9,10,10,10,9
+43840649,Private room in serviced apartment,1,28,f,t,9,8,9,9,9,9
+46889160,Entire condominium,1,30,f,f,,,,,,
+47901119,Private room in house,1,30,f,t,,,,,,
+42401042,Entire loft,1,3,f,f,,,,,,
+7082833,Entire guest suite,1,5,t,t,10,10,10,10,10,10
+19089838,Entire loft,1,3,t,f,10,10,10,10,10,10
+23520534,Entire house,1,3,f,t,10,9,10,10,10,10
+30561186,Private room in bed and breakfast,1,5,f,f,10,9,9,9,10,9
+3160751,Entire condominium,1,3,t,f,10,10,10,10,10,10
+27391318,Entire condominium,1,3,f,t,10,9,10,10,10,10
+37240266,Entire condominium,1,5,f,f,10,10,10,10,10,10
+17819067,Entire loft,1,4,f,f,,,,,,
+39808634,Entire loft,1,4,f,t,,,,,,
+2185342,Private room in apartment,1,4,t,f,10,9,10,10,10,10
+5297013,Private room in apartment,1,3,f,f,10,10,10,10,10,10
+36022198,Private room in apartment,1,3,t,f,,,,,,
+7069521,Private room in apartment,1,2,t,f,10,10,10,10,10,9
+7119799,Private room in apartment,1,2,t,f,10,10,10,10,10,10
+43353955,Private room in apartment,1,2,f,f,,,,,,
+38685061,Private room in apartment,1,2,t,t,,,,,,
+27527004,Private room in apartment,1,2,f,f,9,8,9,10,8,9
+15430904,Private room in apartment,1,15,t,f,9,9,10,10,10,9
+42040167,Private room in apartment,1,5,f,f,9,7,9,8,9,9
+16433891,Private room in apartment,1,4,f,f,,,,,,
+30904901,Private room in apartment,1,2,f,f,10,10,10,10,10,10
+11725230,Private room in apartment,1,3,t,f,10,10,10,10,10,10
+44026674,Private room in apartment,1,21,f,f,,,,,,
+28407314,Private room in apartment,1,2,t,f,10,10,10,10,10,10
+6589445,Private room in apartment,1,3,f,f,10,10,10,10,10,10
+26600656,Private room in apartment,1,2,f,f,10,9,9,10,10,10
+36368037,Private room in apartment,1,2,f,f,10,9,10,9,10,10
+43395729,Private room in apartment,1,3,f,f,,,,,,
+47577711,Private room in apartment,1,180,f,t,,,,,,
+40374224,Private room in apartment,1,4,f,f,,,,,,
+3371354,Private room in apartment,1,3,f,f,10,10,10,10,10,10
+7077734,Private room in apartment,1,7,f,f,10,9,10,10,8,9
+19761597,Private room in apartment,1,3,f,t,,,,,,
+42117269,Private room in apartment,1,3,f,t,,,,,,
+13510962,Private room in apartment,1,2,f,t,9,10,10,10,10,9
+35569728,Private room in apartment,1,2,f,t,10,10,10,10,10,10
+14892067,Private room in apartment,1,2,f,f,8,8,8,8,8,8
+15197809,Private room in apartment,1,2,f,f,8,8,10,10,10,8
+19739890,Private room in apartment,1,2,f,f,10,10,10,10,10,10
+25625574,Private room in apartment,1,2,f,f,10,9,10,10,10,10
+8299712,Private room in apartment,1,2,f,f,,,,,,
+5158122,Private room in apartment,1,3,f,f,10,10,10,10,10,10
+8040947,Private room in apartment,1,3,f,f,10,10,10,10,10,10
+29557251,Private room in apartment,1,2,f,f,10,10,10,10,10,10
+32959374,Private room in apartment,1,4,f,f,,,,,,
+13651036,Private room in apartment,1,7,f,t,,,,,,
+24447096,Private room in apartment,1,5,f,f,10,10,10,10,10,10
+12576117,Private room in apartment,1,4,f,f,10,10,10,10,9,10
+9305570,Private room in apartment,1,3,f,f,10,10,10,10,10,9
+12703735,Private room in apartment,1,3,f,f,9,10,10,10,9,9
+6882798,Private room in apartment,1,2,f,f,8,6,10,10,8,8
+11811676,Private room in apartment,1,2,f,f,,,,,,
+37342445,Private room in apartment,1,2,f,f,10,10,9,10,10,9
+12542406,Private room in apartment,1,2,f,f,10,10,9,10,9,9
+16162170,Room in hotel,1,1,f,t,8,8,9,9,9,8
+9842022,Shared room in apartment,1,1,f,f,9,9,9,9,9,9
+30952418,Room in boutique hotel,1,1,f,t,10,10,10,9,8,9
+29536808,Entire serviced apartment,1,1,f,t,10,10,10,10,9,9
+35156911,Room in boutique hotel,1,1,t,t,,,,,,
+42729848,Shared room in hostel,1,1,f,t,,,,,,
+39229414,Private room in apartment,1,1,f,t,8,8,8,8,8,8
+44312667,Room in hotel,1,1,f,t,8,8,9,9,9,8
+14313194,Room in boutique hotel,1,1,f,t,10,10,10,9,10,10
+31868082,Room in boutique hotel,1,1,f,t,10,9,10,9,10,10
+35590375,Room in boutique hotel,1,1,t,t,10,9,10,9,10,9
+25792642,Room in boutique hotel,1,1,f,t,10,10,10,10,8,4
+45778148,Private room in apartment,1,1,t,t,10,10,10,10,9,9
+28422028,Room in boutique hotel,1,1,f,t,10,10,10,10,10,9
+38954614,Room in boutique hotel,1,1,t,t,10,10,10,10,10,10
+38902606,Room in boutique hotel,1,1,t,t,,,,,,
+48067568,Private room in apartment,1,1,f,t,,,,,,
+45437910,Private room in apartment,1,1,f,f,,,,,,
+36137640,Room in boutique hotel,1,1,f,t,,,,,,
+26316849,Room in boutique hotel,1,1,f,t,9,9,9,9,9,9
+29581286,Room in boutique hotel,1,1,f,t,9,9,10,10,10,9
+14432781,Room in hotel,1,1,f,t,10,10,10,10,9,10
+41393961,Room in boutique hotel,1,1,f,t,10,10,10,10,9,9
+9836703,Private room in apartment,1,1,t,f,10,10,10,10,9,10
+23517478,Room in boutique hotel,1,1,f,t,10,9,10,10,10,9
+43492057,Room in boutique hotel,1,1,f,t,10,9,10,10,10,9
+29231579,Room in boutique hotel,1,1,t,t,10,10,10,10,10,9
+32627085,Room in hotel,1,1,t,t,10,10,10,10,10,9
+35178650,Room in boutique hotel,1,1,f,t,10,10,10,10,10,9
+34193223,Room in boutique hotel,1,1,f,t,,,,,,
+26353040,Room in boutique hotel,1,1,t,t,,,,,,
+46861974,Room in boutique hotel,1,1,t,t,,,,,,
+35177050,Room in boutique hotel,1,1,f,t,10,10,10,10,9,10
+34298068,Private room in boat,1,1,t,t,10,10,10,10,10,10
+35178667,Room in boutique hotel,1,1,f,t,10,10,10,10,10,10
+39410968,Room in boutique hotel,1,1,t,t,10,10,10,10,10,9
+41724490,Entire condominium,1,1,f,t,10,10,10,10,10,10
+17613536,Room in hotel,1,1,f,t,6,10,8,8,10,8
+45681715,Room in aparthotel,1,1,f,t,10,10,9,10,10,10
+29846156,Entire serviced apartment,1,1,f,t,,,,,,
+37338738,Private room in condominium,1,1,t,f,,,,,,
+34132389,Room in boutique hotel,1,1,t,t,,,,,,
+35334999,Room in boutique hotel,1,1,f,t,,,,,,
+45378030,Room in hotel,1,1,f,t,10,10,10,9,10,8
+28483210,Room in boutique hotel,1,1,f,t,8,10,10,10,10,9
+23405130,Room in boutique hotel,1,1,f,t,9,10,10,10,10,9
+14970062,Private room in apartment,1,1,f,f,10,10,10,10,9,10
+33736049,Room in boutique hotel,1,1,f,t,10,10,10,10,10,9
+26244800,Room in boutique hotel,1,1,t,t,10,10,10,10,10,10
+10293346,Private room in apartment,1,1,t,t,10,10,10,10,10,10
+28772183,Room in boutique hotel,1,1,f,t,10,10,10,10,10,10
+41154938,Private room in apartment,1,1,t,t,10,10,10,10,10,10
+41225944,Private room in apartment,1,1,t,t,10,10,10,10,10,10
+32330153,Room in boutique hotel,1,1,f,t,10,10,10,10,10,10
+45558917,Room in hotel,1,1,f,t,10,10,10,10,10,10
+26760705,Room in hotel,1,1,f,t,10,10,10,10,10,9
+26760708,Room in hotel,1,1,f,t,10,10,10,10,10,8
+28506756,Private room in bed and breakfast,1,1,t,f,10,10,10,10,10,10
+26554499,Room in hostel,1,1,f,t,8,9,10,9,9,9
+31847545,Room in boutique hotel,1,1,t,t,,,,,,
+37117752,Room in boutique hotel,1,1,f,t,,,,,,
+38900487,Room in boutique hotel,1,1,t,t,,,,,,
+33188923,Private room in apartment,1,1,f,f,9,10,10,10,10,9
+36534775,Private room in apartment,1,1,f,t,10,8,10,10,10,9
+35214413,Room in boutique hotel,1,1,t,t,10,8,10,9,10,9
+28355893,Room in boutique hotel,1,1,t,t,6,10,10,10,10,10
+24743821,Room in boutique hotel,1,1,t,t,10,10,10,10,10,8
+29200469,Room in boutique hotel,1,1,t,t,,,,,,
+35437513,Room in boutique hotel,1,1,f,t,,,,,,
+41706558,Room in hotel,1,1,f,t,,,,,,
+42449387,Shared room in hostel,1,1,f,t,,,,,,
+42063155,Private room in apartment,1,1,f,f,10,10,10,9,10,10
+42637224,Private room in apartment,1,1,f,f,10,10,10,10,10,10
+13795865,Private room in apartment,1,1,f,f,8,7,9,10,9,10
+35175101,Room in boutique hotel,1,1,f,t,10,10,10,10,10,10
+31634768,Room in boutique hotel,1,1,f,t,10,10,10,10,10,9
+30368791,Room in boutique hotel,1,1,f,t,10,10,10,10,10,10
+15646079,Private room in apartment,1,1,f,t,9,7,9,9,9,9
+12333212,Private room in apartment,1,1,f,f,8,8,10,10,8,8
+19330964,Private room in apartment,1,1,f,f,9,8,9,9,10,9
+6703632,Private room in apartment,1,1,f,f,10,10,10,10,10,10
+7426949,Private room in apartment,1,1,f,f,10,10,10,10,10,10
+26079756,Room in boutique hotel,1,1,f,t,,,,,,
+34265538,Room in boutique hotel,1,1,f,t,,,,,,
+39690586,Private room in apartment,1,1,f,t,,,,,,
+42285324,Room in boutique hotel,1,1,f,t,,,,,,
+42522365,Room in boutique hotel,1,1,f,t,,,,,,
+26834038,Room in boutique hotel,1,1,f,t,,,,,,
+46458264,Room in hotel,1,1,f,t,,,,,,
+42748411,Room in hotel,1,1,f,t,,,,,,
+25790949,Room in boutique hotel,1,1,f,t,,,,,,
+33707748,Room in boutique hotel,1,1,f,t,,,,,,
+40632332,Room in boutique hotel,1,1,f,t,,,,,,
+43828393,Room in boutique hotel,1,1,f,t,,,,,,
+25497365,Room in boutique hotel,1,1,f,t,,,,,,
+26175965,Room in boutique hotel,1,1,f,t,,,,,,
+35476739,Room in boutique hotel,1,1,f,t,,,,,,
+13567817,Private room in apartment,1,1,f,t,,,,,,
+21392854,Private room in apartment,1,1,f,t,,,,,,
+37482124,Room in boutique hotel,1,1,f,t,,,,,,
+44437748,Boat,1,1,f,t,,,,,,
+39218601,Private room in apartment,1,1,f,f,,,,,,
+13781217,Shared room in apartment,1,1,f,f,,,,,,
+26433235,Room in boutique hotel,1,1,f,t,,,,,,
+24776732,Private room in condominium,1,1,f,t,,,,,,
+7374680,Private room in house,1,1,f,f,,,,,,
+7566881,Private room in house,1,1,f,f,,,,,,
+31481761,Entire condominium,1,1,f,f,9,8,9,9,10,9
+32613916,Entire condominium,1,1,f,f,10,10,10,10,10,9
+39862900,Private room in apartment,1,1,f,f,10,9,10,10,10,9
+12382305,Private room in apartment,1,1,f,t,9,9,9,9,10,9
+15456384,Private room in apartment,1,1,f,t,9,8,10,9,10,9
+4390720,Private room in apartment,1,1,f,f,8,8,9,10,10,9
+9506469,Private room in apartment,1,1,f,f,9,9,9,10,10,10
+13440352,Private room in apartment,1,1,f,f,8,6,8,10,8,8
+7059171,Private room in apartment,1,1,f,t,9,10,10,10,10,9
+8837403,Private room in apartment,1,1,f,f,8,10,10,10,10,10
+1934471,Private room in apartment,1,1,f,t,10,10,10,10,8,10
+11178954,Private room in apartment,1,1,f,f,10,9,10,10,10,10
+27623812,Private room in apartment,1,1,f,f,10,10,10,10,10,10
+10388327,Private room in apartment,1,1,f,f,,,,,,
+7364598,Private room in apartment,1,1,f,f,,,,,,
+10238080,Private room in apartment,1,1,f,f,,,,,,
+13100861,Private room in apartment,1,1,f,f,,,,,,
+6474642,Private room in apartment,1,1,f,f,,,,,,
+9849921,Private room in apartment,1,1,f,f,,,,,,
+4837304,Private room in apartment,1,1,f,f,,,,,,
+10228613,Private room in apartment,1,1,f,f,,,,,,
+12032199,Private room in apartment,1,1,f,f,,,,,,
+14007748,Private room in apartment,1,1,f,f,,,,,,
+44445493,Entire condominium,1,1,f,f,10,10,10,10,10,8
+38371370,Shared room in apartment,1,1,f,f,,,,,,
+16949965,Room in bed and breakfast,1,1,f,t,10,10,10,10,10,10
+35157609,Room in boutique hotel,1,1,f,t,,,,,,
+16658325,Room in hotel,1,1,t,t,10,9,10,9,10,9
+45053214,Room in hotel,1,1,f,f,10,8,10,9,10,10
+27154768,Room in hostel,1,1,f,t,10,10,10,10,10,10
+40323695,Shared room in bed and breakfast,1,1,f,f,10,6,10,10,10,10
+38456404,Shared room in apartment,1,1,t,f,10,10,10,10,10,9
+46935657,Room in hotel,1,1,f,t,,,,,,
+45748459,Room in boutique hotel,1,1,f,t,10,10,10,10,10,10
+15401033,Room in hotel,1,1,f,f,9,9,10,10,10,9
+45748752,Room in boutique hotel,1,1,f,t,,,,,,
+24094290,Private room in condominium,1,1,t,t,9,10,10,10,10,9
+13239095,Shared room in apartment,1,1,f,f,10,10,10,10,10,10
+19401590,Shared room in apartment,1,1,f,f,10,10,10,10,10,10
+22340123,Private room in condominium,1,1,f,f,10,10,10,10,10,10
+26648385,Shared room in apartment,1,1,f,f,10,10,10,10,10,10
+43659318,Room in boutique hotel,1,1,f,t,,,,,,
+43675070,Room in boutique hotel,1,1,f,t,,,,,,
+46613475,Room in hotel,1,1,f,t,,,,,,
+45075042,Private room in bed and breakfast,1,1,f,f,,,,,,
+40998622,Room in hotel,1,1,f,t,10,10,10,8,10,10
+45984379,Entire serviced apartment,1,1,f,t,,,,,,
+23832874,Room in hotel,1,1,f,f,9,9,10,9,10,9
+28737978,Private room,1,1,f,f,10,10,10,10,10,9
+46347829,Room in boutique hotel,1,1,f,t,9,9,9,9,9,8
+45667856,Room in boutique hotel,1,1,t,t,,,,,,
+45813026,Room in boutique hotel,1,1,f,t,,,,,,
+2641995,Private room in townhouse,1,1,f,t,10,10,10,10,10,9
+314288,Private room in bed and breakfast,1,1,f,f,10,10,10,10,10,10
+45809587,Room in boutique hotel,1,1,f,t,10,10,10,10,10,10
+26150849,Private room in hostel,1,1,f,t,9,9,9,9,9,8
+27154429,Room in hostel,1,1,f,t,9,9,10,10,9,9
+28912491,Entire condominium,1,2,f,f,10,9,9,10,10,9
+5230192,Entire house,1,30,f,f,9,10,9,9,9,9
+36261207,Entire loft,1,31,f,t,,,,,,
+14241445,Private room in guesthouse,1,5,f,f,,,,,,
+19298254,Entire guest suite,1,5,f,t,9,9,9,10,10,8
+7080276,Entire loft,1,7,t,f,10,9,10,10,9,9
+47540055,Entire condominium,1,3,f,f,,,,,,
+3744442,Entire loft,1,3,f,t,9,9,10,10,10,9
+346619,Private room in bed and breakfast,1,3,t,f,10,9,10,10,10,9
+3593483,Entire loft,1,3,t,t,10,9,10,10,10,9
+48009967,Entire condominium,1,5,f,t,,,,,,
+26295860,Entire loft,1,3,f,t,9,9,10,10,9,9
+31825755,Private room in guest suite,1,2,t,t,9,9,10,10,10,10
+21806615,Entire loft,1,2,f,f,10,10,10,10,10,9
+30368993,Entire condominium,1,2,t,t,10,10,10,10,10,10
+41734949,Private room in bed and breakfast,1,2,t,t,10,10,10,10,10,10
+18742340,Private room in loft,1,2,f,f,10,9,10,10,9,9
+4038746,Private room in loft,1,2,f,f,10,10,10,10,10,9
+29754893,Private room in bed and breakfast,1,2,t,f,10,10,10,10,10,9
+1139247,Entire condominium,1,2,f,f,9,8,9,9,10,9
+2910802,Private room in house,1,2,f,t,10,10,9,10,9,10
+26714526,Entire condominium,1,3,t,f,10,10,10,10,10,10
+6234887,Private room in house,1,4,f,f,10,9,10,10,9,9
+36960886,Private room in condominium,1,2,f,f,,,,,,
+16033846,Entire condominium,1,3,t,f,10,9,10,10,10,9
+153190,Entire condominium,1,7,t,t,10,10,10,10,10,9
+43789002,Entire condominium,1,14,f,f,10,10,10,10,10,10
+44567766,Entire condominium,1,2,f,t,8,6,10,10,10,4
+17280048,Private room in house,1,2,t,f,10,10,10,10,10,10
+17277636,Entire loft,1,2,f,f,10,9,10,10,9,9
+407501,Entire guest suite,1,3,f,f,9,9,9,10,10,9
+42610154,Entire loft,1,3,f,t,,,,,,
+35705202,Entire condominium,1,14,f,f,,,,,,
+19130444,Entire condominium,1,5,f,t,10,8,10,8,10,10
+31853890,Shared room in apartment,1,15,f,f,8,8,8,6,8,8
+4318550,Entire loft,1,15,f,f,9,9,10,10,10,9
+21547841,Private room in condominium,1,3,f,f,10,9,10,10,9,9
+26299424,Entire condominium,1,7,f,f,10,10,10,10,10,10
+5420394,Entire condominium,1,4,f,f,10,9,10,10,10,9
+27476275,Entire condominium,1,4,t,t,10,8,10,10,10,10
+36720009,Entire condominium,1,3,f,t,10,10,10,10,10,10
+6720898,Entire loft,1,2,f,t,10,9,10,10,10,9
+3180898,Private room in house,1,2,f,f,10,10,10,10,10,10
+24464688,Entire loft,1,2,f,f,10,10,10,10,10,10
+12220615,Entire condominium,1,2,f,f,10,9,10,10,10,10
+7022006,Entire loft,1,3,f,f,10,10,10,10,10,10
+39334296,Shared room in apartment,1,2,f,f,10,10,10,10,10,10
+34516954,Private room in condominium,1,3,f,f,,,,,,
+7354994,Entire condominium,1,5,f,t,,,,,,
+6519559,Private room in apartment,1,20,t,f,9,9,10,10,10,10
+45618561,Private room in apartment,1,4,t,f,10,10,10,10,10,10
+34176049,Private room in apartment,1,4,f,t,9,9,8,8,9,9
+7078780,Private room in apartment,1,3,t,f,10,9,10,10,9,10
+34328202,Private room in apartment,1,2,t,t,10,10,10,10,10,10
+2677689,Private room in apartment,1,2,f,f,10,10,10,9,10,10
+8478265,Private room in apartment,1,1,t,t,10,10,10,10,10,10
+46666238,Private room in apartment,1,1,f,f,10,10,10,10,10,10
+163384,Private room in apartment,1,1,t,f,9,9,9,9,9,9
+41869217,Private room in apartment,1,1,f,f,10,10,10,10,10,10
+42261330,Private room in apartment,1,1,f,f,9,9,9,8,10,9
+14810479,Private room in apartment,1,1,f,f,10,10,10,10,10,10
+847662,Private room in apartment,1,1,f,f,9,9,10,10,10,9
+33565077,Private room in apartment,1,1,t,f,10,10,10,10,10,10
+170327,Private room in apartment,1,1,f,f,10,10,10,10,10,9
+33136929,Private room in apartment,1,1,f,f,10,9,10,10,10,10
+28579827,Private room in apartment,1,1,t,f,10,9,10,10,10,9
+47879205,Private room in apartment,1,1,t,f,10,10,10,10,10,10
+17543730,Private room in apartment,1,4,f,f,9,9,10,9,10,9
+18767054,Private room in apartment,1,30,f,f,10,8,10,10,10,10
+42893761,Private room in apartment,1,30,f,t,,,,,,
+20758868,Private room in apartment,1,2,t,t,10,10,10,10,10,10
+34561608,Private room in apartment,1,1,t,f,10,10,10,10,10,10
+36995077,Private room in apartment,1,2,t,f,10,10,10,10,10,10
+43991354,Private room in apartment,1,1,t,t,10,10,10,10,10,10
+10665993,Private room in apartment,1,2,f,f,10,10,10,10,10,9
+44534431,Private room in apartment,1,5,f,f,10,10,10,10,10,10
+11715621,Private room in apartment,1,15,f,t,,,,,,
+46944474,Private room in apartment,1,1,t,f,,,,,,
+9686203,Private room in apartment,1,2,f,f,9,10,9,9,10,9
+31546733,Private room in apartment,1,2,t,f,,,,,,
+21446210,Private room in apartment,1,10,f,f,10,7,10,10,10,9
+41317593,Private room in apartment,1,1,f,f,10,10,10,10,10,10
+43665640,Private room in apartment,1,1,f,t,10,9,10,10,9,9
+36217016,Private room in apartment,1,1,f,t,8,9,9,9,9,9
+12283383,Private room in apartment,1,3,f,f,10,9,9,9,10,9
+27192273,Private room in apartment,1,1,f,f,10,9,9,9,9,9
+13041036,Private room in apartment,1,1,t,f,10,10,10,10,9,10
+1958261,Private room in apartment,1,2,f,f,10,9,10,10,10,9
+18134237,Private room in apartment,1,1,t,t,10,9,10,10,10,10
+8359696,Private room in apartment,1,3,t,f,10,10,10,10,10,10
+37146132,Private room in apartment,1,1,f,t,10,9,10,10,10,10
+44095956,Private room in apartment,1,7,f,t,,,,,,
+43768481,Private room in apartment,1,3,f,t,,,,,,
+36516346,Private room in apartment,1,15,f,f,,,,,,
+21051885,Private room in apartment,1,2,f,t,9,9,10,10,10,9
+20295893,Private room in apartment,1,2,f,f,9,9,8,8,10,9
+19786687,Private room in apartment,1,4,f,f,9,9,10,10,9,10
+1080284,Private room in apartment,1,2,f,f,10,10,10,10,10,10
+19850552,Private room in apartment,1,3,f,f,9,8,10,10,10,9
+7799461,Private room in apartment,1,2,f,f,,,,,,
+13623247,Private room in apartment,1,2,f,t,8,9,10,10,10,10
+4338769,Private room in apartment,1,2,f,f,10,10,10,10,10,10
+19619033,Private room in apartment,1,2,f,f,10,9,10,10,10,10
+13276588,Private room in apartment,1,1,f,f,10,9,10,10,10,10
+29673800,Private room in apartment,1,5,f,t,10,9,9,10,10,9
+13901723,Private room in apartment,1,1,f,f,,,,,,
+1437075,Private room in apartment,1,1,f,f,9,9,10,10,10,9
+21419635,Private room in apartment,1,4,f,t,8,6,10,10,10,10
+26760757,Private room in apartment,1,5,f,f,10,9,10,10,10,10
+15061830,Private room in apartment,1,3,f,f,10,10,10,10,10,10
+35526664,Private room in apartment,1,5,f,f,,,,,,
+6589779,Private room in apartment,1,3,f,f,,,,,,
+16206670,Private room in apartment,1,2,f,t,,,,,,
+21981166,Private room in apartment,1,1,f,f,,,,,,
+26081110,Private room in apartment,1,2,f,t,9,9,10,9,10,9
+28059288,Private room in apartment,1,2,f,t,10,9,10,9,10,9
+20244240,Private room in apartment,1,1,f,t,9,9,9,10,10,9
+21056744,Private room in apartment,1,2,f,t,10,10,9,10,9,10
+16690780,Private room in apartment,1,3,f,f,10,10,9,10,9,10
+17595659,Private room in apartment,1,1,f,f,10,9,9,10,9,10
+12995514,Private room in apartment,1,1,f,f,8,10,10,10,8,10
+25416014,Private room in apartment,1,3,f,t,9,9,10,10,8,9
+28737625,Private room in apartment,1,1,f,f,10,9,10,10,10,9
+24984375,Private room in apartment,1,2,f,t,10,10,10,10,10,9
+8346738,Private room in apartment,1,1,f,f,10,9,10,10,9,10
+29772721,Private room in apartment,1,1,f,f,10,8,10,10,9,10
+23708878,Private room in apartment,1,1,f,t,10,10,10,10,10,10
+13447435,Private room in apartment,1,2,f,f,10,10,10,10,10,10
+18154073,Private room in apartment,1,2,f,f,10,10,10,10,10,10
+16236711,Private room in apartment,1,3,f,t,10,10,10,10,9,10
+21590857,Private room in apartment,1,1,f,f,10,10,10,10,10,10
+26117703,Private room in apartment,1,10,f,t,,,,,,
+7221936,Private room in apartment,1,6,f,f,,,,,,
+12641801,Private room in apartment,1,5,f,t,,,,,,
+22560517,Private room in apartment,1,6,f,f,,,,,,
+19137931,Private room in apartment,1,3,f,f,,,,,,
+39512475,Private room in apartment,1,3,f,f,,,,,,
+12649659,Private room in apartment,1,1,f,t,,,,,,
+13584271,Private room in apartment,1,1,f,f,,,,,,
+21807140,Private room in apartment,1,1,f,t,,,,,,
+4684790,Private room in apartment,1,1,f,f,,,,,,
+42044361,Entire loft,2,2,f,t,10,10,10,10,9,9
+876345,Entire townhouse,4,2,t,f,10,10,10,10,9,10
+41845069,Entire house,4,3,t,f,,,,,,
+21089786,Room in boutique hotel,2,1,f,f,10,9,10,10,10,9
+7649056,Entire loft,2,5,t,f,10,9,10,10,10,10
+42595649,Entire condominium,,90,t,f,,,,,,
+44989562,Room in aparthotel,,10,f,t,,,,,,
+36213126,Private room in apartment,2,3,f,f,10,8,10,10,10,10
+2384250,Entire loft,2,2,f,f,10,10,10,10,9,9
+7639505,Entire house,2,2,f,f,10,10,10,10,9,10
+48051790,Private room in condominium,2,1,f,f,,,,,,
+2285851,Entire loft,2,1,f,f,10,9,10,10,9,9
+419721,Entire condominium,,2,f,t,9,9,10,10,10,9
+25727139,Entire condominium,,28,t,f,10,10,10,10,10,10
+28366076,Room in serviced apartment,2,1,f,t,9,8,9,10,10,8
+36254048,Entire condominium,,3,f,f,9,8,9,10,10,9
+9146892,Private room in apartment,3,2,f,t,10,9,10,10,10,10
+43911856,Entire condominium,2,7,f,t,,,,,,
+39856273,Entire condominium,2,7,f,f,,,,,,
+46786427,Private room in townhouse,2,1,f,f,,,,,,
+44404582,Private room in apartment,2,7,f,f,,,,,,
+26088252,Entire loft,2,4,f,t,10,10,10,10,9,9
+15864227,Room in bed and breakfast,2,1,t,t,9,10,10,10,9,9
+34505571,Private room in townhouse,2,1,f,f,9,10,10,10,9,9
+37082049,Entire loft,3,7,f,f,10,8,10,10,10,10
+770556,Entire house,4,2,t,t,10,9,10,10,10,9
+35464752,Entire condominium,,2,f,f,10,10,10,10,10,10
+27887879,Entire condominium,,4,f,f,,,,,,
+32658724,Private room in apartment,2,1,f,t,,,,,,
+34332340,Entire loft,3,4,f,f,10,10,10,9,10,10
+6283431,Entire loft,2,4,t,f,10,10,10,10,10,10
+38999391,Entire loft,2,2,f,f,,,,,,
+17280923,Entire loft,2,2,f,f,10,9,10,9,10,10
+25583668,Entire loft,2,15,f,f,6,8,10,8,6,6
+25144940,Private room in apartment,2,5,f,f,9,9,10,10,10,9
+40386395,Entire condominium,,3,t,f,10,9,10,10,10,9
+31706612,Entire condominium,,2,f,f,10,9,10,10,10,9
+1046100,Entire house,3,2,t,f,10,10,10,10,10,10
+23831213,Entire guest suite,2,4,f,t,9,7,10,10,9,9
+29185247,Entire condominium,,3,f,f,10,10,8,9,10,10
+7452936,Entire loft,,3,f,f,9,9,10,9,10,10
+34218314,Entire serviced apartment,,1,f,t,9,6,9,8,10,8
+15148422,Private room in apartment,,4,f,f,8,9,10,10,9,8
+26854667,Entire loft,3,5,f,t,9,10,10,10,10,9
+35223352,Dome house,,1,f,f,9,9,10,10,9,10
+25025977,Entire condominium,2,4,f,t,10,10,10,10,10,10
+2937607,Entire loft,4,2,f,f,10,9,10,10,9,9
+33869966,Entire townhouse,2,7,f,f,10,9,10,10,10,10
+23624822,Entire loft,2,4,f,f,10,10,10,10,10,10
+25089969,Entire condominium,3,10,f,f,,,,,,
+25345779,Entire condominium,3,5,f,f,,,,,,
+32446206,Entire townhouse,3,7,f,f,,,,,,
+19923888,Private room in guest suite,,5,f,t,,,,,,
+20810223,Private room in apartment,,5,f,t,,,,,,
+36103123,Private room in apartment,,10,f,f,,,,,,
+16123771,Entire loft,,1,f,t,,,,,,
+44260061,Entire apartment,5,4,t,f,,,,,,
+47366121,Entire apartment,3,3,f,t,10,10,10,10,9,10
+12167311,Entire apartment,3,15,f,f,,,,,,
+45415661,Entire apartment,3,1,f,t,10,6,8,10,10,10
+11984821,Entire apartment,3,3,t,t,10,9,10,10,10,9
+7851399,Entire apartment,3,3,f,f,10,9,10,10,10,10
+41607854,Entire apartment,,3,f,t,8,9,8,6,7,7
+45732310,Entire apartment,,30,f,t,10,8,8,10,10,8
+5267718,Entire apartment,,30,f,f,9,8,9,9,9,9
+40366532,Entire apartment,,2,f,f,10,10,9,9,10,10
+44226544,Entire apartment,,2,f,f,10,10,10,10,10,10
+45187981,Entire apartment,,1,f,t,,,,,,
+43677779,Entire apartment,,1,f,f,,,,,,
+7297713,Entire apartment,,120,f,f,10,9,10,9,10,9
+38201377,Entire apartment,,1,f,f,10,9,9,9,10,9
+39196259,Entire apartment,,2,f,t,10,10,10,10,10,10
+41056043,Entire apartment,,3,f,f,9,8,9,10,8,8
+45273231,Entire apartment,,1,t,f,10,10,10,10,10,10
+9875495,Entire apartment,,30,f,f,9,9,9,9,9,8
+13221300,Entire apartment,,28,f,f,8,8,8,8,8,8
+40906602,Entire apartment,,4,t,f,,,,,,
+43464775,Entire apartment,,3,f,f,,,,,,
+45382589,Entire apartment,,3,f,t,,,,,,
+16092393,Entire apartment,,3,f,f,8,8,9,6,10,7
+29408824,Entire apartment,,28,f,f,9,9,8,9,10,9
+39250764,Entire apartment,,1,f,t,9,8,9,9,10,8
+45228537,Entire apartment,,3,f,t,9,9,8,10,10,9
+39195076,Entire apartment,,2,f,t,10,10,10,10,10,10
+21654432,Entire apartment,,1,f,f,10,9,10,10,10,9
+32659533,Entire apartment,,7,f,f,10,10,10,10,10,10
+38198823,Entire apartment,,1,f,f,10,10,10,10,10,10
+17491067,Entire apartment,2,3,f,t,10,9,10,9,10,9
+26886711,Entire apartment,2,3,t,f,10,10,10,10,10,9
+36782982,Entire apartment,2,3,f,t,9,9,10,9,10,9
+44054682,Entire apartment,2,2,f,t,9,10,10,9,9,9
+41286115,Entire apartment,2,2,f,f,10,9,10,10,10,9
+46705200,Entire apartment,2,1,f,t,,,,,,
+24412100,Entire apartment,2,1,f,f,10,9,10,10,10,9
+15079414,Entire apartment,2,1,f,t,10,10,10,10,10,9
+22143534,Entire apartment,2,1,f,t,,,,,,
+37958251,Entire apartment,2,1,f,t,,,,,,
+46191448,Entire apartment,2,30,f,f,,,,,,
+39593543,Entire apartment,2,3,f,f,10,10,8,8,10,10
+432812,Entire apartment,2,4,f,f,9,8,10,10,10,9
+302194,Entire apartment,2,1,f,f,10,9,10,10,10,9
+36146620,Entire apartment,2,28,f,f,10,9,10,10,10,9
+11938288,Entire apartment,2,2,f,t,10,10,10,10,10,9
+34961959,Entire apartment,2,30,f,f,10,10,10,10,10,10
+40755591,Entire apartment,1,6,f,t,8,6,10,8,8,8
+29303153,Entire apartment,1,30,f,f,,,,,,
+45636924,Entire apartment,1,3,f,f,,,,,,
+48592,Entire apartment,1,3,f,f,9,8,9,8,10,9
+41947422,Entire apartment,1,2,f,f,9,7,9,8,9,8
+42085743,Entire apartment,1,2,f,f,,,,,,
+40959694,Entire apartment,1,2,f,f,10,9,10,10,10,10
+46276527,Entire apartment,1,1,f,f,,,,,,
+11982225,Entire apartment,1,30,t,f,,,,,,
+46208722,Entire apartment,1,3,t,f,,,,,,
+4329146,Entire apartment,1,6,f,f,,,,,,
+36985383,Entire apartment,1,2,f,t,9,8,9,9,9,9
+45904341,Entire apartment,1,3,f,t,,,,,,
+2691775,Entire apartment,1,3,f,f,9,8,9,9,9,9
+23978485,Entire apartment,1,3,f,f,,,,,,
+45948248,Entire apartment,1,30,f,f,,,,,,
+22143503,Entire apartment,1,1,f,t,,,,,,
+43460299,Entire apartment,1,1,f,t,9,9,9,10,9,7
+44172374,Entire apartment,1,1,f,f,,,,,,
+19582830,Entire apartment,1,1,f,t,10,10,6,6,10,8
+34353873,Entire apartment,1,4,f,f,9,10,7,9,10,9
+12240284,Entire apartment,1,3,f,t,10,9,9,10,10,9
+19664469,Entire apartment,1,5,f,f,10,9,9,10,10,9
+21581141,Entire apartment,1,1,f,f,9,9,9,9,10,9
+37140932,Entire apartment,1,60,f,f,9,10,9,10,10,8
+43924287,Entire apartment,1,2,f,f,9,9,9,9,10,9
+24511835,Entire apartment,1,3,f,f,10,10,10,9,10,10
+45018219,Entire apartment,1,1,f,f,8,8,10,10,10,8
+1253386,Entire apartment,1,30,f,f,10,8,10,10,10,9
+19772785,Entire apartment,1,6,f,f,10,9,10,10,10,9
+27148664,Entire apartment,1,5,f,f,10,9,10,10,10,8
+20853095,Entire apartment,1,3,f,t,10,10,10,10,10,10
+28803823,Entire apartment,1,2,t,t,10,10,10,10,10,10
+42106232,Entire apartment,1,2,f,t,10,10,10,10,10,9
+42218232,Entire apartment,1,2,f,f,10,10,10,10,10,10
+9935510,Entire apartment,1,2,f,f,10,10,10,10,10,10
+3731383,Entire apartment,2,4,f,f,10,8,10,10,9,10
+14194538,Entire apartment,1,4,f,t,9,8,9,9,9,9
+33284492,Entire apartment,1,4,f,f,,,,,,
+11329669,Entire apartment,3,4,f,f,10,10,10,10,10,10
+13190547,Entire apartment,3,3,f,f,10,10,10,10,10,10
+26074672,Entire apartment,1,14,f,f,10,10,10,10,10,9
+36624458,Entire apartment,1,1,f,f,9,9,9,9,10,8
+34076595,Entire apartment,2,2,f,f,10,10,10,10,10,10
+36194425,Entire apartment,2,6,f,f,10,10,10,10,10,10
+33444274,Entire apartment,,7,f,f,10,10,10,10,10,10
+37472677,Entire apartment,,3,f,f,9,9,10,10,10,8
+39127333,Entire apartment,,5,f,f,10,9,10,10,10,10
+45109041,Entire apartment,,1,f,f,10,8,8,7,10,8
+40859444,Entire apartment,1,3,f,t,10,9,10,10,10,10
+35836561,Entire apartment,1,2,f,f,10,10,10,10,10,10
+38654683,Entire apartment,1,3,f,f,10,9,10,10,10,10
+40670009,Entire apartment,1,2,f,f,10,9,10,10,10,9
+44299840,Entire apartment,1,1,f,f,10,8,10,10,10,8
+7266979,Entire apartment,1,3,f,f,,,,,,
+22586656,Entire apartment,,3,f,f,9,9,9,8,10,10
+35986179,Entire apartment,,2,f,f,10,10,10,10,10,8
+36471507,Entire apartment,,2,f,f,10,10,10,10,10,10
+45644867,Entire apartment,,1,f,f,9,9,10,10,10,9
+7876758,Entire apartment,2,3,f,f,7,8,9,9,10,9
+33655633,Entire apartment,,2,f,t,9,8,10,10,10,9
+9820507,Entire apartment,1,6,f,f,9,8,8,9,10,9
+9801231,Entire apartment,,5,f,f,,,,,,
+42871014,Entire apartment,,1,f,t,10,8,8,8,10,10
+45361207,Entire apartment,,5,f,t,,,,,,
+43866214,Entire apartment,1,7,f,t,10,9,9,10,10,10
+708918,Entire apartment,1,4,f,f,9,9,10,10,9,9
+22563364,Entire apartment,2,5,t,f,10,10,10,10,9,10
+28784098,Entire apartment,4,5,f,t,,,,,,
+35331997,Entire apartment,1,2,f,f,10,10,10,10,10,10
+22963090,Entire apartment,1,6,f,f,10,9,9,10,10,9
+24670546,Entire apartment,1,3,f,f,9,9,9,9,9,9
+41470492,Entire apartment,1,14,f,f,,,,,,
+2121252,Entire apartment,1,2,f,f,10,9,10,9,10,9
+28597721,Entire apartment,1,9,f,t,10,10,10,10,10,10
+35491907,Entire apartment,,4,f,t,9,10,10,10,10,9
+29230221,Entire apartment,2,5,f,f,10,10,10,10,10,10
+35959409,Entire apartment,1,2,f,f,10,10,10,10,10,10
+36889763,Entire apartment,2,2,t,f,10,10,10,10,10,10
+44373339,Entire apartment,,1,f,f,10,10,8,2,10,8
+44784054,Entire apartment,,2,f,f,,,,,,
+45572751,Entire apartment,,2,f,t,10,10,10,10,10,10
+4674417,Entire apartment,1,3,f,f,10,9,10,10,10,9
+39124491,Entire apartment,1,3,f,f,9,9,10,10,10,9
+40816806,Entire apartment,1,1,t,t,10,10,10,10,10,9
+38396775,Entire apartment,1,1,t,t,10,10,9,9,10,9
+39642982,Entire apartment,1,3,f,t,,,,,,
+40583529,Entire apartment,1,4,f,t,10,10,10,10,10,10
+44930798,Entire apartment,1,2,f,f,10,10,10,10,10,10
+5741764,Entire apartment,1,3,,f,10,10,10,10,10,10
+7286608,Entire apartment,,5,f,f,7,6,8,8,9,7
+763419,Entire apartment,1,3,f,f,10,9,10,10,9,9
+34339166,Entire apartment,1,7,f,t,,,,,,
+24977060,Entire apartment,1,4,f,t,10,10,10,10,10,9
+14544713,Entire apartment,2,5,f,t,9,7,9,10,10,9
+36170105,Entire apartment,,3,t,t,10,10,10,10,10,10
+32957967,Entire apartment,,7,f,t,,,,,,
+26777599,Entire apartment,2,7,t,t,10,10,10,10,9,10
+15228183,Entire apartment,2,2,f,f,10,10,10,10,10,10
+36473735,Entire apartment,1,12,f,f,,,,,,
+33178566,Entire apartment,1,6,f,t,9,7,10,9,10,8
+19735993,Entire apartment,1,3,f,f,10,10,10,10,9,10
+3934827,Entire apartment,,5,f,f,,,,,,
+9520579,Entire apartment,,28,f,f,10,10,10,10,10,9
+11165802,Entire apartment,2,4,f,f,10,10,10,10,10,9
+20783309,Entire apartment,2,15,t,f,10,9,10,10,10,9
+25415878,Entire apartment,2,7,f,f,8,8,9,10,10,8
+13346847,Entire apartment,1,3,f,t,9,9,9,9,10,9
+4814307,Entire apartment,1,2,f,t,6,8,8,10,10,8
+25929288,Entire apartment,1,1,f,t,10,9,10,10,9,10
+13293797,Entire apartment,1,2,f,f,9,9,9,9,10,9
+1948742,Entire apartment,1,3,f,f,10,10,10,10,10,10
+6456295,Entire apartment,1,1,f,f,10,10,10,10,10,10
+16673663,Entire apartment,1,4,f,f,10,10,10,10,10,9
+35589074,Entire apartment,1,3,f,f,10,7,10,10,10,9
+36065715,Entire apartment,,28,t,f,10,10,10,10,10,10
+40318283,Entire apartment,2,2,f,f,10,6,10,10,10,10
+40554014,Entire apartment,,6,f,t,10,9,10,10,10,10
+7000773,Entire apartment,2,5,f,f,10,10,10,10,10,10
+37764250,Entire apartment,1,1,f,t,10,10,10,10,10,10
+37561653,Entire apartment,,3,f,f,,,,,,
+40626966,Entire apartment,,7,f,f,,,,,,
+43973152,Entire apartment,,2,f,t,,,,,,
+44418415,Entire apartment,,4,f,t,,,,,,
+47790142,Entire apartment,5,180,f,f,,,,,,
+41577389,Entire apartment,1,2,f,t,,,,,,
+45354838,Entire apartment,1,1,f,t,,,,,,
+37950481,Entire apartment,1,15,f,f,,,,,,
+42653066,Entire apartment,1,2,f,t,,,,,,
+37318593,Entire apartment,1,3,f,f,,,,,,
+35801118,Entire apartment,1,30,f,t,,,,,,
+47201724,Entire apartment,1,2,f,t,,,,,,
+40421040,Entire apartment,3,3,f,f,10,8,10,10,10,9
+38561133,Entire apartment,2,1,f,t,,,,,,
+43880133,Entire apartment,2,4,f,f,,,,,,
+36459075,Entire apartment,,4,f,t,10,10,10,10,9,10
+36835229,Entire apartment,,1,f,f,10,10,10,10,10,10
+26121595,Entire apartment,,8,t,t,10,10,10,10,10,9
+37547950,Entire apartment,,2,f,f,,,,,,
+9690614,Entire apartment,1,30,f,f,10,9,10,10,9,10
+39364847,Entire apartment,1,1,f,f,10,10,10,10,10,10
+44256983,Entire apartment,1,6,f,f,,,,,,
+7158892,Entire apartment,1,4,f,f,,,,,,
+37074147,Entire apartment,1,5,f,f,10,10,10,10,10,10
+14366454,Entire apartment,1,21,f,f,9,7,10,9,10,8
+37383466,Entire apartment,1,3,f,f,10,10,10,8,10,8
+44453323,Entire apartment,1,6,f,t,,,,,,
+2985623,Entire apartment,1,2,f,f,,,,,,
+30430727,Entire apartment,1,3,f,f,,,,,,
+42289284,Entire apartment,1,1,f,f,,,,,,
+12125304,Entire apartment,1,5,f,t,10,9,10,10,10,9
+17324800,Entire apartment,1,3,f,f,10,9,10,10,10,9
+37007052,Entire apartment,1,4,f,f,10,10,10,10,10,10
+16553332,Entire apartment,3,90,t,f,9,10,9,10,10,9
+8525469,Entire apartment,3,1,f,f,10,10,10,10,10,10
+30759199,Entire apartment,3,4,f,f,10,10,10,10,10,10
+43456676,Entire apartment,,32,f,f,,,,,,
+37103690,Entire apartment,,2,f,f,9,10,10,10,10,9
+74561,Entire apartment,,30,f,f,10,10,10,10,10,9
+42874022,Entire apartment,,1,t,t,10,10,10,10,10,9
+534016,Entire apartment,,4,f,f,10,10,10,10,10,9
+22444684,Entire apartment,,30,f,f,9,9,9,9,10,9
+21882442,Entire apartment,,3,t,t,10,9,10,10,9,9
+45558283,Entire apartment,,7,f,t,9,8,10,10,8,8
+1309183,Entire apartment,,1,f,f,9,8,10,10,10,8
+43272483,Entire apartment,,28,t,f,10,10,10,10,10,6
+24299193,Entire apartment,2,4,f,f,9,9,10,9,10,10
+22330874,Entire apartment,2,1,f,t,9,9,9,9,10,9
+46071133,Entire apartment,2,30,f,t,,,,,,
+25178010,Entire apartment,2,4,f,f,,,,,,
+44189614,Entire apartment,2,30,f,f,,,,,,
+45642752,Entire apartment,2,3,t,f,,,,,,
+45749934,Entire apartment,2,1,f,f,,,,,,
+4206536,Entire apartment,2,4,t,f,9,10,9,10,10,9
+19947553,Entire apartment,2,5,t,f,10,10,6,10,10,8
+4428101,Entire apartment,2,2,t,f,9,10,10,10,10,10
+4553728,Entire apartment,2,2,t,f,10,9,10,10,10,9
+16610628,Entire apartment,2,4,f,f,10,9,10,10,10,9
+589114,Entire apartment,2,3,t,f,10,10,10,10,10,10
+5108396,Entire apartment,2,3,t,f,10,10,10,10,10,10
+13051365,Entire apartment,2,3,f,f,10,10,10,10,10,10
+26409144,Entire apartment,2,5,t,f,10,10,10,10,10,10
+37935360,Entire apartment,2,30,t,f,10,10,10,10,10,10
+808009,Entire apartment,1,60,f,f,9,8,9,9,10,9
+5110540,Entire apartment,1,3,f,f,10,9,10,9,10,9
+12576118,Entire apartment,1,3,f,t,10,10,9,9,10,9
+39867974,Entire apartment,1,3,t,t,10,9,10,9,10,9
+16283631,Entire apartment,1,2,f,f,9,9,9,9,10,8
+45130183,Entire apartment,1,1,f,f,10,10,10,9,10,10
+6042811,Entire apartment,1,30,f,f,8,8,8,8,10,8
+44691713,Entire apartment,1,2,f,f,9,8,10,8,10,7
+46830322,Entire apartment,1,15,f,f,,,,,,
+47593236,Entire apartment,1,2,f,f,,,,,,
+1637349,Entire apartment,1,3,f,f,,,,,,
+4193140,Entire apartment,1,30,f,f,,,,,,
+34998897,Entire apartment,1,30,f,f,,,,,,
+46037139,Entire apartment,1,4,f,f,,,,,,
+41654119,Entire apartment,1,7,t,f,,,,,,
+42655366,Entire apartment,1,2,f,t,,,,,,
+34195346,Entire apartment,1,1,f,f,,,,,,
+8448023,Entire apartment,1,90,f,f,10,9,9,10,10,9
+26407818,Entire apartment,1,5,t,f,10,10,9,10,10,9
+81033,Entire apartment,1,6,f,f,9,9,10,10,10,10
+11587283,Entire apartment,1,30,t,f,9,10,10,10,10,8
+767619,Entire apartment,1,3,f,f,9,9,10,10,9,9
+39910211,Entire apartment,1,3,f,t,10,10,10,10,8,10
+830606,Entire apartment,1,2,f,t,10,9,10,10,9,9
+41007630,Entire apartment,1,2,f,t,10,9,10,10,9,9
+3519322,Entire apartment,1,2,f,f,10,9,10,10,10,9
+39097795,Entire apartment,1,28,f,t,10,9,10,10,10,10
+733727,Entire apartment,1,3,t,t,10,9,10,10,10,10
+24278701,Entire apartment,1,1,f,t,10,9,10,10,10,9
+34778706,Entire apartment,1,14,t,f,10,9,10,10,10,9
+3534398,Entire apartment,1,3,t,f,10,10,10,10,10,9
+8251492,Entire apartment,1,2,t,f,10,10,10,10,10,9
+40259009,Entire apartment,1,3,t,f,10,10,10,10,10,9
+1973750,Entire apartment,1,4,f,f,10,10,10,10,10,9
+8095323,Entire apartment,1,4,f,f,10,10,10,10,10,9
+24003690,Entire apartment,1,30,f,f,10,10,10,10,10,10
+18852536,Entire apartment,1,6,t,f,10,10,10,10,10,10
+9018159,Entire apartment,1,3,t,f,10,10,10,10,10,10
+39189031,Entire apartment,1,3,f,t,10,10,10,10,10,10
+2029326,Entire apartment,1,3,f,f,10,10,10,10,10,10
+45645575,Entire apartment,1,1,f,f,9,10,9,9,9,9
+7663531,Entire apartment,1,2,f,t,9,8,9,9,10,8
+46955745,Entire apartment,1,1,f,f,8,6,5,8,8,7
+33185074,Entire apartment,2,2,f,t,10,10,9,9,10,10
+8109202,Entire apartment,,30,f,t,8,10,4,8,10,6
+32373599,Entire apartment,,28,f,t,8,9,10,8,10,10
+33825410,Entire apartment,,30,t,f,8,8,6,8,10,10
+42498407,Entire apartment,,1,f,f,9,9,9,9,9,9
+46790611,Entire apartment,,1,f,f,7,8,9,8,9,7
+15300127,Entire apartment,3,2,f,t,9,9,9,9,10,9
+47400348,Entire apartment,3,2,f,t,,,,,,
+14470475,Entire apartment,1,90,t,t,,,,,,
+42641534,Entire apartment,1,30,t,f,,,,,,
+45860360,Entire apartment,1,30,f,f,,,,,,
+46212424,Entire apartment,1,30,f,t,,,,,,
+47558711,Entire apartment,1,3,f,f,,,,,,
+43202861,Entire apartment,1,2,t,t,,,,,,
+47868571,Entire apartment,1,2,f,f,,,,,,
+47068841,Entire apartment,1,1,f,f,,,,,,
+15559439,Entire apartment,1,2,t,t,9,10,9,10,9,9
+46001738,Entire apartment,,1,f,f,10,8,6,10,10,8
+41865465,Entire apartment,,1,t,t,9,10,10,10,10,10
+32307375,Entire apartment,,2,f,t,9,9,10,10,10,9
+30782343,Entire apartment,1,3,f,f,9,9,10,10,10,9
+8819888,Entire apartment,,5,f,f,10,9,10,10,9,9
+23114788,Entire apartment,,4,t,t,10,10,10,10,9,10
+24661946,Entire apartment,3,3,t,t,10,10,10,10,9,10
+35641353,Entire apartment,,30,t,f,10,9,10,10,10,10
+22331638,Entire apartment,2,6,t,t,10,9,10,10,10,9
+10333438,Entire apartment,1,2,t,t,10,9,10,10,10,9
+14942063,Entire apartment,1,28,f,t,10,9,10,10,10,9
+26350155,Entire apartment,1,30,t,t,10,9,10,10,10,9
+42028714,Entire apartment,1,1,f,t,10,10,10,10,10,8
+9946352,Entire apartment,2,5,f,f,10,10,10,10,10,9
+45897585,Entire apartment,,3,f,f,10,10,10,10,10,9
+26584481,Entire apartment,1,2,f,f,10,10,10,10,10,9
+8948334,Entire apartment,3,2,t,f,10,10,10,10,10,10
+36958961,Entire apartment,1,5,f,f,10,10,10,10,10,10
+21235720,Entire apartment,1,4,t,f,10,10,10,10,10,10
+26101786,Entire apartment,1,3,f,f,10,10,10,10,10,10
+43794724,Entire apartment,1,2,f,t,10,10,10,10,10,10
+5088069,Entire apartment,,30,f,f,10,10,10,10,10,10
+45321044,Entire apartment,,2,f,f,10,10,10,10,10,10
+47465100,Entire apartment,1,2,f,t,10,10,10,10,10,10
+30261777,Entire apartment,3,1,f,f,10,10,10,10,10,10
+19851003,Entire apartment,3,2,f,t,,,,,,
+13294770,Entire apartment,3,5,f,f,,,,,,
+7233039,Entire apartment,,5,f,f,8,10,10,8,10,10
+19807701,Entire apartment,,1,f,f,10,10,9,9,10,10
+23392408,Entire apartment,,5,f,t,8,7,8,9,9,7
+20612465,Entire apartment,,1,f,t,9,9,10,10,10,9
+13309237,Entire apartment,,7,f,f,9,10,10,10,10,10
+13136828,Entire apartment,,4,f,f,9,10,8,9,9,9
+17299653,Entire apartment,,5,f,t,9,8,10,10,8,9
+24597859,Entire apartment,,4,f,f,10,10,10,10,9,9
+19158642,Entire apartment,,3,f,t,9,9,10,10,10,9
+16021227,Entire apartment,,4,f,t,10,10,10,10,10,10
+20922668,Entire apartment,,6,f,t,10,9,10,10,10,9
+7190074,Entire apartment,,5,f,f,10,10,10,10,10,10
+23586729,Entire apartment,,4,f,f,10,10,10,10,10,10
+7540971,Entire apartment,,5,f,f,,,,,,
+21278032,Entire apartment,,2,f,f,,,,,,
+38487765,Entire apartment,,2,f,f,10,10,10,10,10,9
+4621934,Entire apartment,,7,f,f,,,,,,
+13289745,Entire apartment,,3,f,f,,,,,,
+27107231,Entire apartment,,1,f,f,10,8,10,9,10,9
+30627067,Entire apartment,,1,f,f,9,7,9,9,9,9
+19796535,Entire apartment,2,5,f,f,10,9,10,9,10,9
+23212097,Entire apartment,2,3,f,f,10,9,10,10,9,9
+36401405,Entire apartment,2,3,f,t,10,10,10,10,10,10
+3120817,Entire apartment,2,4,f,f,10,10,10,10,10,10
+21826099,Entire apartment,2,15,f,f,,,,,,
+35113805,Entire apartment,2,10,f,f,,,,,,
+22442910,Entire apartment,2,5,f,f,,,,,,
+10961061,Entire apartment,2,4,f,t,,,,,,
+19918224,Entire apartment,2,2,f,f,,,,,,
+35247388,Entire apartment,1,3,f,f,,,,,,
+48067102,Entire apartment,1,20,f,t,,,,,,
+36840620,Entire apartment,1,2,f,f,7,8,7,6,10,7
+19150,Entire apartment,1,3,f,f,10,8,10,10,8,8
+2005598,Entire apartment,1,2,f,f,10,9,10,10,9,10
+25733624,Entire apartment,1,5,f,f,10,9,10,10,10,10
+22300056,Entire apartment,1,2,f,t,9,8,9,9,10,8
+23606728,Entire apartment,1,1,f,f,9,4,7,8,10,7
+13649457,Entire apartment,1,4,f,f,10,9,10,10,9,10
+18908728,Entire apartment,1,2,f,t,10,10,10,10,9,10
+40028660,Entire apartment,1,1,f,f,10,10,10,10,10,9
+13146912,Entire apartment,1,2,f,f,10,8,10,10,10,10
+17809073,Entire apartment,1,1,f,f,10,10,10,10,10,10
+40533216,Entire apartment,1,1,f,f,10,10,10,10,10,10
+19806863,Entire apartment,1,4,f,t,,,,,,
+47800964,Entire apartment,1,3,f,t,,,,,,
+21404986,Entire apartment,1,1,f,f,,,,,,
+18426289,Entire apartment,1,2,f,t,,,,,,
+44573534,Entire apartment,1,5,f,f,,,,,,
+24260,Entire apartment,1,10,f,f,9,8,10,10,10,9
+24259432,Entire apartment,1,2,f,f,10,10,10,10,9,10
+517121,Entire apartment,1,10,f,f,10,10,10,10,10,9
+715824,Entire apartment,1,40,f,f,10,9,10,10,10,9
+16905188,Entire apartment,1,30,f,f,10,10,10,10,10,9
+28120506,Entire apartment,1,3,f,f,10,9,10,10,10,9
+15871050,Entire apartment,1,2,f,f,10,10,10,10,10,10
+23766770,Entire apartment,1,3,f,t,10,10,10,10,10,10
+34472681,Entire apartment,1,1,t,f,10,10,10,10,10,10
+4707766,Entire apartment,1,7,f,f,,,,,,
+13795139,Entire apartment,1,3,f,f,,,,,,
+33103240,Entire apartment,1,2,f,f,,,,,,
+35415218,Entire apartment,1,2,f,f,,,,,,
+9403115,Entire apartment,1,2,f,f,,,,,,
+27361858,Entire apartment,1,5,f,t,,,,,,
+35560636,Entire apartment,1,3,f,f,,,,,,
+29255116,Entire apartment,1,1,f,f,,,,,,
+1586457,Entire apartment,1,4,f,t,9,10,9,9,10,9
+40180572,Entire apartment,,5,f,f,10,9,10,10,9,9
+39819523,Entire apartment,,3,f,t,10,9,10,10,10,9
+21073168,Entire apartment,,2,f,f,10,9,10,10,10,10
+18185372,Entire apartment,2,2,f,f,10,9,10,10,10,9
+19376460,Entire apartment,2,3,f,f,10,10,10,10,10,9
+22782803,Entire apartment,1,2,f,t,10,9,10,10,10,9
+17137238,Entire apartment,1,7,f,t,10,10,10,10,10,10
+25137644,Entire apartment,1,1,f,f,10,10,10,10,10,10
+42457506,Entire apartment,,2,f,f,,,,,,
+16260711,Entire apartment,,3,f,f,10,9,10,10,10,9
+16779562,Entire apartment,,2,f,f,9,8,8,10,10,10
+22248890,Entire apartment,,2,t,f,10,10,10,10,10,10
+36787973,Entire apartment,,23,t,f,10,9,10,10,10,9
+33461459,Entire apartment,2,7,f,f,10,10,10,10,10,10
+1248520,Entire apartment,1,7,f,f,10,10,10,9,10,9
+32543030,Entire apartment,1,4,f,f,10,9,10,9,10,9
+2616983,Entire apartment,1,3,f,f,10,9,9,10,10,9
+25071960,Entire apartment,1,3,f,f,10,7,10,10,10,9
+24574634,Entire apartment,1,4,t,f,10,9,10,10,10,10
+43613110,Entire apartment,2,4,f,f,,,,,,
+47914370,Entire apartment,1,25,f,t,,,,,,
+31117646,Entire apartment,1,5,f,f,10,10,10,10,9,9
+34469842,Entire apartment,1,5,f,f,10,10,10,10,9,10
+30097919,Entire apartment,,12,t,f,10,9,10,10,10,9
+59182,Entire apartment,1,9,f,f,10,9,10,10,10,9
+20915846,Entire apartment,1,2,f,f,10,9,10,10,10,10
+43171160,Entire apartment,1,27,f,f,10,10,10,10,10,9
+44119127,Entire apartment,1,2,f,t,8,8,10,10,10,9
+1458447,Entire apartment,,2,f,f,10,8,10,10,10,9
+9297919,Entire apartment,2,3,t,t,10,10,10,10,10,9
+13054441,Entire apartment,1,6,t,t,10,10,10,10,10,10
+16733016,Entire apartment,1,30,t,f,10,10,10,10,10,10
+47262191,Entire apartment,,2,f,t,9,8,8,8,10,8
+45945752,Entire apartment,,1,f,f,,,,,,
+45721385,Entire apartment,,2,f,t,9,10,10,10,10,9
+46113081,Entire apartment,1,1,f,t,,,,,,
+611897,Entire apartment,1,5,f,f,9,8,10,10,10,9
+41515540,Entire apartment,1,2,f,f,10,9,10,10,10,10
+16050097,Entire apartment,2,2,f,t,,,,,,
+16329418,Entire apartment,2,3,f,f,10,9,10,10,10,9
+23665213,Entire apartment,2,2,f,f,10,9,10,9,10,9
+34679470,Entire apartment,,1,t,f,10,10,10,10,10,9
+33306129,Entire apartment,,1,f,f,10,9,10,10,10,10
+22768874,Entire apartment,,3,f,t,10,9,10,10,10,10
+2754671,Entire apartment,,3,f,f,10,10,10,10,10,10
+5473135,Entire apartment,,5,f,f,9,9,10,10,9,9
+19266582,Entire apartment,1,3,f,f,10,9,10,9,10,9
+32015875,Entire apartment,1,6,f,f,,,,,,
+33406295,Entire apartment,1,30,f,f,,,,,,
+44007077,Entire apartment,1,2,f,t,,,,,,
+46980220,Entire apartment,1,3,f,f,,,,,,
+41094289,Entire apartment,1,2,f,f,9,9,10,10,10,10
+18054079,Entire apartment,1,30,f,f,10,9,10,10,10,9
+43336017,Entire apartment,1,4,t,t,10,10,10,10,10,10
+44099711,Entire apartment,1,6,t,f,10,10,10,10,10,10
+1575487,Entire apartment,,4,f,f,9,8,9,9,10,9
+2141857,Entire apartment,2,7,f,f,10,10,9,9,10,9
+2921258,Entire apartment,2,5,f,f,,,,,,
+20721542,Entire apartment,,20,f,f,9,8,9,8,10,9
+36500847,Entire apartment,2,6,f,f,,,,,,
+47712359,Entire apartment,,2,f,f,,,,,,
+48024398,Entire apartment,,30,f,f,,,,,,
+11968242,Entire apartment,1,1,f,t,9,8,9,9,10,9
+26156414,Entire apartment,1,5,f,f,,,,,,
+30532745,Entire apartment,1,4,f,f,9,7,10,8,9,8
+35289190,Entire apartment,1,1,f,f,,,,,,
+42788575,Entire apartment,1,7,f,f,,,,,,
+43962808,Entire apartment,1,2,f,f,,,,,,
+45380183,Entire apartment,1,1,f,f,,,,,,
+31096888,Entire apartment,1,4,f,t,10,9,9,10,10,9
+792296,Entire apartment,,30,f,f,9,9,9,10,9,9
+1356173,Entire apartment,1,6,t,f,9,8,9,10,9,9
+17318014,Entire apartment,1,91,f,f,10,10,9,10,9,9
+27453770,Entire apartment,,1,f,f,10,10,9,10,10,9
+29838511,Entire apartment,1,3,t,f,10,10,9,10,10,9
+30490947,Entire apartment,1,2,f,f,10,9,9,10,9,9
+477766,Entire apartment,3,2,f,f,9,10,10,10,10,10
+1255296,Entire apartment,2,7,t,f,9,9,10,10,10,9
+837096,Entire apartment,1,2,f,t,9,8,10,10,10,9
+17486259,Entire apartment,4,2,f,t,9,9,10,10,10,9
+3921022,Entire apartment,2,2,f,f,9,9,10,10,10,9
+13291861,Entire apartment,,2,f,f,9,9,10,10,9,9
+16170021,Entire apartment,1,2,f,f,9,9,10,10,9,9
+43617019,Entire apartment,2,2,f,t,10,9,10,10,9,9
+599822,Entire apartment,1,4,f,f,10,9,10,10,9,10
+13988087,Entire apartment,1,1,t,f,10,9,10,10,9,9
+38570360,Entire apartment,,2,f,f,10,8,10,10,10,10
+4939710,Entire apartment,3,3,f,f,10,9,10,10,10,9
+35343965,Entire apartment,,1,f,f,10,9,10,10,10,9
+25969112,Entire apartment,3,5,t,t,10,10,10,10,10,10
+1262077,Entire apartment,2,3,t,f,10,10,10,10,10,10
+30551220,Entire apartment,2,3,t,f,10,10,10,10,10,10
+11615086,Entire apartment,2,60,t,f,10,10,10,10,10,10
+9445674,Entire apartment,2,7,f,t,10,10,10,10,10,10
+15480993,Entire apartment,2,3,t,t,10,10,10,10,10,9
+23736204,Entire apartment,2,3,f,f,10,10,10,10,10,9
+31273328,Entire apartment,4,4,f,f,10,10,10,10,10,9
+37706786,Entire apartment,,2,t,f,10,10,10,10,10,9
+10077270,Entire apartment,,2,f,t,10,9,10,10,10,9
+23953062,Entire apartment,,4,t,t,10,9,10,10,10,9
+37895623,Entire apartment,1,2,f,f,10,9,10,10,10,9
+39797510,Entire apartment,1,3,f,f,10,10,10,10,10,10
+38772237,Entire apartment,1,3,t,t,10,10,10,10,10,10
+7630465,Entire apartment,1,3,f,f,10,10,10,10,10,9
+8121690,Entire apartment,1,2,t,f,10,10,10,10,10,10
+19928198,Entire apartment,1,7,f,f,10,10,10,10,10,10
+39748146,Entire apartment,1,2,f,f,10,8,10,10,10,10
+32962002,Entire apartment,1,3,t,f,10,9,10,10,10,9
+630875,Entire apartment,1,2,f,f,10,9,10,10,10,10
+35829143,Entire apartment,1,3,f,t,10,9,10,10,10,10
+8989879,Entire apartment,1,2,t,f,10,10,10,10,10,10
+20152277,Entire apartment,1,4,f,f,10,10,10,10,10,10
+32277953,Entire apartment,1,2,t,f,10,10,10,10,10,10
+34993229,Entire apartment,1,7,t,f,10,10,10,10,10,10
+8377101,Entire apartment,1,3,t,f,10,10,10,10,10,10
+23370062,Entire apartment,1,5,f,f,10,10,10,10,10,10
+24880160,Entire apartment,1,4,t,f,10,10,10,10,10,10
+34252266,Entire apartment,1,1,f,f,10,9,10,10,10,10
+13365586,Entire apartment,1,1,t,t,10,10,10,10,10,10
+25029032,Entire apartment,1,3,f,t,10,10,10,10,10,10
+45217987,Entire apartment,1,4,f,f,10,9,10,10,10,9
+31612691,Entire apartment,1,5,t,f,10,10,10,10,10,10
+31920679,Entire apartment,1,3,f,f,10,10,10,10,10,9
+45558506,Entire apartment,1,3,f,t,10,9,10,10,10,9
+20614280,Entire apartment,1,20,f,f,10,10,10,10,10,10
+21662810,Entire apartment,1,1,f,f,10,10,10,10,10,9
+22560185,Entire apartment,1,2,f,f,10,8,10,10,10,9
+25793674,Entire apartment,1,2,f,f,10,10,10,10,10,10
+12860761,Entire apartment,1,4,f,f,10,9,10,10,10,9
+26523108,Entire apartment,1,3,f,f,10,9,10,10,10,9
+1452725,Entire apartment,1,15,f,f,10,10,10,10,10,10
+4721885,Entire apartment,1,2,t,f,10,10,10,10,10,10
+5317510,Entire apartment,1,2,t,f,10,10,10,10,10,10
+18901825,Entire apartment,1,2,t,f,10,10,10,10,10,10
+19010212,Entire apartment,1,3,f,f,10,10,10,10,10,10
+24462210,Entire apartment,1,5,t,f,10,10,10,10,10,10
+26981822,Entire apartment,1,4,t,f,10,9,10,10,10,10
+33632756,Entire apartment,1,3,t,f,10,10,10,10,10,10
+34782440,Entire apartment,1,2,t,f,10,9,10,10,10,10
+2878447,Entire apartment,1,3,f,f,10,10,10,10,9,10
+12891754,Entire apartment,1,3,f,f,10,9,10,10,9,9
+17550862,Entire apartment,1,2,f,f,10,10,10,10,9,9
+25252099,Entire apartment,1,2,f,f,10,10,10,10,9,9
+27104553,Entire apartment,1,2,f,f,10,10,10,10,9,9
+27151459,Entire apartment,1,3,f,f,10,10,10,10,9,9
+29278228,Entire apartment,1,2,f,f,10,10,10,10,9,9
+36073102,Entire apartment,1,3,f,f,10,9,10,10,9,9
+4129488,Entire apartment,1,2,f,f,9,8,10,10,10,9
+32536006,Entire apartment,1,3,f,f,10,9,9,9,10,9
+39763206,Entire apartment,1,2,f,f,,,,,,
+40460539,Entire apartment,1,3,f,f,,,,,,
+43859753,Entire apartment,1,30,f,f,,,,,,
+46686427,Entire apartment,1,4,t,f,,,,,,
+10136046,Entire apartment,,2,f,f,,10,,,,
+14012826,Entire apartment,2,2,f,f,9,8,9,9,10,9
+34352926,Entire apartment,3,6,f,t,,,,,,
+43431957,Entire apartment,,2,f,f,,,,,,
+46134256,Entire apartment,,5,f,f,,,,,,
+21173625,Entire apartment,4,4,f,f,10,10,9,10,10,10
+21857522,Entire apartment,2,7,f,f,10,10,10,10,9,9
+22200425,Entire apartment,,3,f,f,10,10,10,10,9,10
+4159164,Entire apartment,2,3,f,f,10,10,10,10,10,9
+9045089,Entire apartment,2,5,t,f,10,9,10,10,10,9
+5781989,Entire apartment,3,5,f,f,10,10,10,10,10,10
+18022942,Entire apartment,,2,f,f,10,9,10,10,10,10
+39720000,Entire apartment,,1,f,f,10,10,10,10,10,10
+44256292,Entire apartment,,1,f,f,10,10,10,10,10,10
+7282726,Entire apartment,,6,f,t,9,9,9,9,9,9
+16496389,Entire apartment,2,1,f,f,8,8,9,9,9,9
+23101478,Entire apartment,2,2,f,f,10,9,10,9,10,9
+44253515,Entire apartment,2,7,f,t,,,,,,
+45913637,Entire apartment,,1,f,f,,,,,,
+32155500,Entire apartment,,2,f,f,10,10,9,10,10,9
+36690481,Entire apartment,2,2,f,f,9,8,9,10,10,9
+18385256,Entire apartment,,2,f,f,9,9,10,10,10,9
+19888793,Entire apartment,2,5,f,f,10,10,10,10,8,10
+37173042,Entire apartment,,2,f,f,10,9,10,10,6,10
+1222997,Entire apartment,4,4,f,f,10,9,10,10,10,10
+10515799,Entire apartment,4,5,f,f,10,10,10,10,10,10
+19376243,Entire apartment,4,4,t,f,10,10,10,10,10,10
+16835742,Entire apartment,2,1,t,f,10,10,10,10,10,10
+40090542,Entire apartment,2,3,f,f,10,10,10,10,10,10
+1839121,Entire apartment,,5,f,t,10,10,10,10,10,9
+26463999,Entire apartment,,7,f,t,10,10,10,10,10,10
+33954973,Entire apartment,,4,f,f,10,10,10,10,10,10
+12065438,Entire apartment,1,3,f,f,10,9,9,9,10,9
+15227311,Entire apartment,1,3,f,f,9,9,10,9,10,9
+41542801,Entire apartment,1,3,f,f,7,6,7,7,9,7
+28691340,Entire apartment,1,2,f,f,10,10,9,10,10,10
+1333958,Entire apartment,1,1,f,f,9,10,10,10,10,10
+4320840,Entire apartment,1,4,f,t,9,9,10,10,10,9
+44900759,Entire apartment,1,1,f,t,9,10,10,10,9,9
+15364819,Entire apartment,1,2,t,t,10,9,10,10,9,9
+17195707,Entire apartment,1,1,f,f,10,10,10,10,9,10
+24040168,Entire apartment,1,3,t,t,10,10,10,10,9,10
+22950703,Entire apartment,1,2,f,f,10,10,10,10,10,10
+3814346,Entire apartment,1,5,t,t,10,10,10,10,10,10
+24405972,Entire apartment,1,2,t,t,10,10,10,10,10,10
+37714088,Entire apartment,1,1,f,t,10,9,10,10,10,9
+44241550,Entire apartment,1,2,f,t,10,10,10,10,10,10
+5577695,Entire apartment,1,7,t,f,10,9,10,10,10,10
+11489522,Entire apartment,1,15,t,f,10,10,10,10,10,9
+26107391,Entire apartment,1,3,f,f,10,9,10,10,10,9
+40812112,Entire apartment,1,2,f,f,10,10,10,10,10,9
+24292717,Entire apartment,1,2,f,t,10,8,10,10,10,9
+35116460,Entire apartment,1,2,f,f,10,9,10,10,10,10
+21455572,Entire apartment,1,3,f,f,10,10,10,10,10,10
+29141178,Entire apartment,1,5,t,t,10,10,10,10,10,10
+22843609,Entire apartment,1,3,t,t,10,10,10,10,10,10
+34281549,Entire apartment,1,3,t,t,10,10,10,10,10,10
+13829765,Entire apartment,1,1,t,f,10,10,10,10,10,10
+14486177,Entire apartment,1,2,t,f,10,10,10,10,10,10
+14683167,Entire apartment,1,2,f,f,10,10,10,10,10,10
+29984059,Entire apartment,1,2,f,f,10,10,10,10,10,10
+24205361,Entire apartment,4,7,f,f,,,,,,
+35875964,Entire apartment,4,5,f,t,,,,,,
+4687116,Entire apartment,3,4,f,f,,,,,,
+33130421,Entire apartment,3,4,f,f,10,10,9,10,10,10
+18469973,Entire apartment,3,10,f,f,9,9,10,10,9,8
+2968924,Entire apartment,3,5,f,t,10,9,10,10,10,9
+21079378,Entire apartment,3,10,f,f,10,10,10,10,10,10
+25430248,Entire apartment,3,2,f,f,10,10,10,10,10,9
+29473687,Entire apartment,3,4,f,f,10,10,10,10,10,9
+3066949,Entire apartment,2,3,f,f,9,9,10,9,9,8
+13072027,Entire apartment,2,2,f,f,9,8,9,9,9,8
+13348632,Entire apartment,2,2,f,t,,,,,,
+27321562,Entire apartment,2,2,f,t,,,,,,
+1203304,Entire apartment,2,7,f,f,10,9,10,10,9,9
+27163087,Entire apartment,2,2,f,f,10,9,10,10,10,9
+1002192,Entire apartment,2,2,f,f,10,10,10,10,10,10
+1046947,Entire apartment,2,3,f,f,10,9,10,10,10,10
+25885149,Entire apartment,2,3,f,f,10,10,10,10,10,10
+25944004,Entire apartment,2,3,t,f,10,10,10,10,10,10
+26891585,Entire apartment,2,2,f,f,10,9,10,10,10,10
+34994013,Entire apartment,2,2,f,f,10,8,10,10,10,10
+407428,Entire apartment,2,2,f,f,8,7,9,9,10,8
+4676270,Entire apartment,2,20,f,f,10,9,10,9,7,9
+7558769,Entire apartment,2,3,f,f,10,10,10,9,10,9
+26761882,Entire apartment,2,5,f,f,8,7,8,8,8,8
+25021414,Entire apartment,2,7,f,t,,,,,,
+6125231,Entire apartment,2,7,f,f,,,,,,
+6415274,Entire apartment,2,5,f,f,,,,,,
+9705636,Entire apartment,2,8,f,f,,,,,,
+30690798,Entire apartment,2,2,f,f,,,,,,
+3146445,Entire apartment,2,5,f,t,10,9,9,10,10,10
+13346724,Entire apartment,2,3,f,f,10,9,9,10,9,10
+3411817,Entire apartment,2,2,f,f,9,9,10,10,10,9
+3460066,Entire apartment,2,10,f,f,8,8,10,10,10,9
+2618100,Entire apartment,2,2,f,f,10,9,10,10,9,10
+7824983,Entire apartment,2,5,f,f,10,10,10,10,8,10
+6487397,Entire apartment,2,4,f,t,10,8,10,10,10,9
+28936928,Entire apartment,2,3,f,f,10,9,10,10,10,9
+33869408,Entire apartment,2,4,f,f,10,6,10,10,10,8
+21171562,Entire apartment,2,2,f,t,10,9,10,10,10,10
+9806230,Entire apartment,2,4,f,f,10,10,10,10,10,10
+12264652,Entire apartment,2,3,f,f,10,10,10,10,10,10
+17524146,Entire apartment,,1,f,t,10,9,10,10,10,9
+21558201,Entire apartment,,2,f,t,10,9,10,10,10,10
+1774045,Entire apartment,,4,f,f,10,8,10,10,10,10
+4472784,Entire apartment,,4,f,f,10,9,10,10,10,9
+10713435,Entire apartment,,2,f,f,10,8,10,10,10,10
+18158152,Entire apartment,,2,f,f,10,10,10,10,10,10
+33521511,Entire apartment,,4,f,f,10,7,10,10,10,10
+8451103,Entire apartment,,2,f,t,10,10,10,10,9,10
+13755670,Entire apartment,,2,f,f,9,10,10,10,9,9
+19061169,Entire apartment,,2,f,t,9,7,9,9,10,9
+28977328,Entire apartment,,2,f,f,9,9,9,10,10,9
+13910203,Entire apartment,,1,f,t,10,9,9,9,9,9
+25046783,Entire apartment,,7,f,t,9,8,9,9,10,9
+30281057,Entire apartment,,2,f,t,9,8,9,9,9,9
+5098751,Entire apartment,,10,t,f,9,9,9,9,9,9
+11713298,Entire apartment,,3,f,f,10,10,9,9,10,9
+12692919,Entire apartment,,4,f,f,9,9,10,9,9,9
+35112203,Entire apartment,,3,f,f,9,9,10,9,9,9
+22348155,Entire apartment,,2,f,t,,,,,,
+13113298,Entire apartment,,3,f,f,,,,,,
+9092250,Entire apartment,,2,f,t,,,,,,
+18723392,Entire apartment,,4,f,t,,,,,,
+16173080,Entire apartment,,4,f,f,,,,,,
+36963696,Entire apartment,,7,f,f,,,,,,
+7672502,Entire apartment,,11,f,f,9,9,9,10,9,9
+8548445,Entire apartment,,3,f,f,9,9,9,10,9,9
+7108624,Entire apartment,,2,f,t,7,8,10,10,10,8
+24841838,Entire apartment,,3,f,f,8,8,10,10,10,10
+2328714,Entire apartment,,14,f,t,9,10,10,10,9,10
+19362640,Entire apartment,,2,f,t,9,7,10,10,10,9
+16732874,Entire apartment,,2,f,f,9,8,10,10,9,8
+24424232,Entire apartment,,7,f,f,9,9,10,10,9,9
+7568471,Entire apartment,,5,f,f,10,10,10,10,8,8
+7728160,Entire apartment,,2,f,f,10,10,10,10,,10
+16447353,Entire apartment,,2,f,t,10,9,10,10,9,9
+5073534,Entire apartment,,4,f,f,10,9,10,10,9,10
+18385618,Entire apartment,,5,f,f,10,9,10,10,9,9
+21017811,Entire apartment,,3,f,f,10,9,10,10,9,10
+26705350,Entire apartment,,4,f,f,10,10,10,10,10,8
+6340812,Entire apartment,,2,f,f,10,9,10,10,10,9
+21174065,Entire apartment,,2,f,t,10,10,10,10,10,9
+27515065,Entire apartment,,5,t,f,10,9,10,10,10,9
+1702580,Entire apartment,,1,f,f,10,9,10,10,10,10
+29825022,Entire apartment,,2,f,f,10,9,10,10,10,10
+1879880,Entire apartment,,5,f,f,10,10,10,10,10,10
+9191486,Entire apartment,,7,f,f,10,10,10,10,10,10
+19885919,Entire apartment,,2,f,t,10,10,10,10,10,10
+23475824,Entire apartment,,30,t,f,10,10,10,10,10,10
+13133078,Entire apartment,,4,f,f,10,10,10,10,10,10
+26763019,Entire apartment,,7,f,f,10,9,10,10,10,10
+28621124,Entire apartment,,2,f,t,10,9,10,10,10,10
+35343787,Entire apartment,,5,f,f,10,9,10,10,10,10
+726854,Entire apartment,1,3,f,f,10,9,10,10,10,10
+808624,Entire apartment,1,6,f,f,10,8,10,10,10,10
+1438319,Entire apartment,1,3,t,f,10,10,10,10,10,10
+21989223,Entire apartment,1,7,f,f,10,10,10,10,10,10
+24321970,Entire apartment,1,3,f,f,10,9,10,10,10,9
+24010692,Entire apartment,1,3,f,t,10,10,10,10,9,10
+159077,Entire apartment,1,80,f,f,9,8,10,10,9,9
+5679785,Entire apartment,1,30,f,f,9,9,10,10,10,9
+13922282,Entire apartment,1,3,f,f,9,10,10,10,9,9
+830294,Entire apartment,1,3,f,f,9,10,9,10,10,9
+2954738,Entire apartment,1,4,f,f,7,6,7,7,7,7
+20674680,Entire apartment,1,3,f,f,8,8,8,8,10,10
+26298753,Entire apartment,1,30,f,f,10,9,10,9,9,9
+5548777,Entire apartment,1,4,f,f,,,,,,
+7306689,Entire apartment,1,6,f,f,,,,,,
+44098887,Entire apartment,1,20,f,f,,,,,,
+6324673,Entire apartment,1,2,f,f,9,9,9,9,10,9
+8041335,Entire apartment,1,2,f,f,9,10,9,9,8,10
+16224301,Entire apartment,1,4,f,t,10,9,9,9,9,9
+4314351,Entire apartment,1,4,f,f,,,,,,
+5418766,Entire apartment,1,6,f,f,,,,,,
+6443719,Entire apartment,1,2,f,f,,,,,,
+35701404,Entire apartment,1,7,f,f,,,,,,
+41819928,Entire apartment,1,4,f,f,,,,,,
+19672984,Entire apartment,1,6,f,t,,,,,,
+24165765,Entire apartment,1,4,f,t,,,,,,
+30732035,Entire apartment,1,3,f,t,,,,,,
+13834204,Entire apartment,1,1,f,f,,,,,,
+19185364,Entire apartment,1,13,f,f,,,,,,
+20220643,Entire apartment,1,5,f,f,,,,,,
+23735076,Entire apartment,1,30,f,f,,,,,,
+43524485,Entire apartment,1,2,f,f,,,,,,
+33147930,Entire apartment,1,2,f,f,10,10,9,10,10,10
+16446026,Entire apartment,1,3,f,f,8,8,10,10,8,8
+19338147,Entire apartment,1,6,f,f,9,10,10,10,10,9
+25279795,Entire apartment,1,4,f,f,9,7,10,10,10,9
+25364849,Entire apartment,1,2,f,f,9,9,10,10,9,9
+27520018,Entire apartment,1,5,f,f,9,10,10,10,9,9
+2383896,Entire apartment,1,3,f,f,10,10,10,10,8,9
+1065119,Entire apartment,1,2,f,f,10,10,10,10,9,9
+3390919,Entire apartment,1,2,f,f,10,10,10,10,9,10
+8604606,Entire apartment,1,4,f,f,10,10,10,10,9,9
+27606604,Entire apartment,1,4,f,f,10,9,10,10,9,9
+34768995,Entire apartment,1,5,f,f,10,10,10,10,9,9
+38044309,Entire apartment,1,4,f,f,10,10,10,10,10,8
+3714923,Entire apartment,1,10,f,f,10,9,10,10,10,9
+5819088,Entire apartment,1,7,f,f,10,10,10,10,10,9
+13470667,Entire apartment,1,3,f,f,10,9,10,10,10,9
+21259808,Entire apartment,1,3,f,f,10,9,10,10,10,9
+10852429,Entire apartment,1,5,f,f,10,9,10,10,10,10
+16066875,Entire apartment,1,1,f,f,10,8,10,10,10,10
+21234617,Entire apartment,1,2,f,f,10,9,10,10,10,10
+1118846,Entire apartment,1,3,t,f,10,10,10,10,10,10
+8185418,Entire apartment,1,8,f,f,10,10,10,10,10,10
+21484928,Entire apartment,1,1,f,f,10,10,10,10,10,10
+34706309,Entire apartment,1,5,f,f,10,8,10,10,10,10
+33184696,Entire apartment,1,7,f,t,10,10,10,10,10,10
+652621,Entire apartment,1,15,f,f,10,10,10,10,10,10
+12560629,Entire apartment,1,1,f,f,10,10,10,10,10,10
+13597076,Entire apartment,1,2,f,f,10,10,10,10,10,10
+18251830,Entire apartment,1,3,f,f,10,10,10,10,10,10
+24979444,Entire apartment,1,5,f,f,10,10,10,10,10,10
+25994498,Entire apartment,1,2,f,f,10,10,10,10,10,10
+5368802,Entire apartment,1,2,f,f,9,9,9,9,9,9
+6826644,Entire apartment,1,5,f,f,9,10,9,9,10,9
+12937558,Entire apartment,1,2,f,f,10,9,9,9,9,9
+19365832,Entire apartment,1,2,f,f,9,9,10,9,9,9
+31201441,Entire apartment,1,9,f,f,10,10,10,9,9,9
+493815,Entire apartment,1,2,f,f,8,7,8,9,10,8
+6694937,Entire apartment,1,7,f,f,,,,,,
+13827238,Entire apartment,1,4,f,f,,,,,,
+14308694,Entire apartment,1,7,f,f,,,,,,
+16406013,Entire apartment,1,7,f,f,,,,,,
+42740804,Entire apartment,1,3,f,f,,,,,,
+11816655,Entire apartment,1,6,f,t,,,,,,
+17428394,Entire apartment,1,3,f,t,,,,,,
+18747190,Entire apartment,1,2,f,t,,,,,,
+5456017,Entire apartment,1,1,f,f,,,,,,
+7200274,Entire apartment,1,1,f,f,,,,,,
+13772987,Entire apartment,1,5,f,f,,,,,,
+13822736,Entire apartment,1,5,f,f,,,,,,
+29020810,Entire apartment,1,6,f,f,,,,,,
+33369620,Entire apartment,1,21,f,f,,,,,,
+47064317,Entire apartment,1,3,f,f,,,,,,
+2916821,Entire apartment,1,3,f,f,10,10,9,10,9,9
+27227803,Entire apartment,1,2,f,f,10,10,9,10,10,10
+18430576,Entire apartment,1,2,f,t,10,8,9,10,10,9
+30808936,Entire apartment,1,2,f,t,9,8,9,10,9,9
+35162285,Entire apartment,1,2,f,f,9,9,8,10,9,9
+5380461,Entire apartment,1,3,f,f,8,9,10,10,10,8
+7774435,Entire apartment,1,2,f,f,9,9,10,10,10,9
+13078211,Entire apartment,1,3,f,f,9,9,10,10,9,9
+13262090,Entire apartment,1,1,f,f,9,9,10,10,9,9
+29001169,Entire apartment,1,2,f,t,9,4,10,10,10,7
+3734125,Entire apartment,1,3,f,f,9,10,10,10,10,9
+9581206,Entire apartment,1,3,f,f,9,9,10,10,9,9
+19547948,Entire apartment,1,2,f,f,9,9,10,10,9,9
+24054646,Entire apartment,1,1,f,f,9,10,10,10,10,10
+1216017,Entire apartment,1,3,f,f,10,9,10,10,9,9
+5953548,Entire apartment,1,2,f,f,10,10,10,10,9,9
+13627318,Entire apartment,1,2,f,f,10,10,10,10,9,9
+20096897,Entire apartment,1,6,f,t,10,9,10,10,9,9
+20580272,Entire apartment,1,1,f,t,10,9,10,10,9,9
+23055469,Entire apartment,1,3,f,t,10,10,10,10,9,9
+19919532,Entire apartment,1,3,f,f,10,9,10,10,9,10
+11146075,Entire apartment,1,4,f,t,10,10,10,10,9,10
+206216,Entire apartment,1,3,f,f,10,10,10,10,9,10
+13952933,Entire apartment,1,2,f,f,10,10,10,10,9,10
+16138840,Entire apartment,1,2,f,f,10,10,10,10,9,10
+16373020,Entire apartment,1,4,f,f,10,10,10,10,9,10
+29450673,Entire apartment,1,3,t,f,10,10,10,10,9,10
+27895026,Entire apartment,1,2,t,t,10,10,10,10,10,9
+2894379,Entire apartment,1,2,f,f,10,9,10,10,10,9
+24815923,Entire apartment,1,1,f,f,10,9,10,10,10,9
+4805154,Entire apartment,1,6,f,f,10,10,10,10,10,9
+5790898,Entire apartment,1,5,f,f,10,10,10,10,10,9
+14392226,Entire apartment,1,2,f,f,10,9,10,10,10,9
+19495277,Entire apartment,1,1,f,f,10,9,10,10,10,9
+29565521,Entire apartment,1,28,f,f,10,10,10,10,10,9
+3409880,Entire apartment,1,2,f,f,10,6,10,10,10,8
+18665997,Entire apartment,1,3,f,f,10,9,10,10,10,10
+26804941,Entire apartment,1,4,f,f,10,9,10,10,10,10
+33309238,Entire apartment,1,2,f,t,10,10,10,10,10,10
+27123700,Entire apartment,1,10,t,t,10,10,10,10,10,10
+36601793,Entire apartment,1,30,t,f,10,10,10,10,10,10
+309092,Entire apartment,1,3,f,t,10,10,10,10,10,10
+31331159,Entire apartment,1,2,f,t,10,10,10,10,10,10
+18384679,Entire apartment,1,2,f,f,10,10,10,10,10,10
+20757397,Entire apartment,1,1,f,f,10,10,10,10,10,10
+25320239,Entire apartment,1,2,f,f,10,10,10,10,10,10
+3450538,Entire apartment,1,4,f,t,10,9,10,10,10,10
+13013211,Entire apartment,1,2,f,f,10,9,10,10,10,10
+13913608,Entire apartment,1,7,f,f,10,9,10,10,10,10
+14610512,Entire apartment,1,2,f,f,10,9,10,10,10,10
+18704655,Entire apartment,1,2,f,t,10,9,10,10,10,10
+26799663,Entire apartment,1,5,f,f,10,9,10,10,10,10
+25974919,Entire apartment,1,7,f,f,10,10,10,10,10,10
+5079726,Entire apartment,1,6,f,f,10,10,10,10,10,10
+8875411,Entire apartment,1,2,f,f,10,10,10,10,10,10
+11216689,Entire apartment,1,3,f,f,10,10,10,10,10,10
+12513129,Entire apartment,1,4,f,f,10,10,10,10,10,10
+13413936,Entire apartment,1,4,f,f,10,10,10,10,10,10
+13909746,Entire apartment,1,5,f,f,10,10,10,10,10,10
+16870770,Entire apartment,1,6,f,f,10,10,10,10,10,10
+24879333,Entire apartment,1,3,f,f,10,10,10,10,10,10
+26122088,Entire apartment,1,1,f,f,10,10,10,10,10,10
+26418821,Entire apartment,1,3,f,f,10,10,10,10,10,10
