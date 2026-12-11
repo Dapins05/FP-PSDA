@@ -1,13 +1,14 @@
 "use client";
 
 import React, { useCallback, useEffect, useState } from "react";
-import { BarChart3, Binary, Gauge, Play, Search } from "lucide-react";
+import { BarChart3, Binary, Gauge, GitBranch, Play, Search } from "lucide-react";
 import { CrossFilterBanner } from "@/components/CrossFilterBanner";
 import { FilterBar } from "@/components/FilterBar";
 import { KpiStrip } from "@/components/KpiStrip";
 import { ListingCard } from "@/components/ListingCard";
 import { RoleGuard } from "@/components/RoleGuard";
 import { BenchmarkChart } from "@/components/charts/BenchmarkChart";
+import { DecisionTreeView } from "@/components/charts/DecisionTreeView";
 import { DistrictPriceChart } from "@/components/charts/DistrictPriceChart";
 import { ParisMap } from "@/components/charts/ParisMap";
 import { PriceDistributionChart } from "@/components/charts/PriceDistributionChart";
@@ -23,9 +24,9 @@ import {
 } from "@/components/ui";
 import { useAlgorithmToast } from "@/context/AlgorithmToastContext";
 import { useListings } from "@/context/ListingsContext";
-import type { BenchmarkResponse } from "@/types/listing";
+import type { BenchmarkResponse, TreeResponse } from "@/types/listing";
 
-type AdminTab = "analytics" | "benchmark";
+type AdminTab = "analytics" | "benchmark" | "tree";
 type BreakdownTab = "price" | "room" | "subscores";
 
 const BENCHMARK_KEYS = [
@@ -57,6 +58,23 @@ export default function AdminDashboardPage() {
   const [benchData, setBenchData] = useState<BenchmarkResponse | null>(null);
   const [runningBench, setRunningBench] = useState(false);
 
+  const [treeData, setTreeData] = useState<TreeResponse | null>(null);
+  const [loadingTree, setLoadingTree] = useState(false);
+
+  const loadTree = useCallback(async () => {
+    setLoadingTree(true);
+    try {
+      const res = await fetch("/api/tree");
+      if (res.ok) {
+        const data = (await res.json()) as TreeResponse;
+        setTreeData(data);
+        pushLoaded(data.loadedMs, "Decision Tree");
+      }
+    } finally {
+      setLoadingTree(false);
+    }
+  }, [pushLoaded]);
+
   const runBenchmark = useCallback(
     async (keyToUse: string) => {
       setRunningBench(true);
@@ -82,6 +100,12 @@ export default function AdminDashboardPage() {
     }
   }, [adminTab, benchData, runningBench, sortKey, runBenchmark]);
 
+  useEffect(() => {
+    if (adminTab === "tree" && treeData === null && !loadingTree) {
+      loadTree();
+    }
+  }, [adminTab, treeData, loadingTree, loadTree]);
+
   const activeScopeParts: string[] = [];
   if (clickedDistrict) activeScopeParts.push(clickedDistrict);
   if (clickedRoomType) activeScopeParts.push(clickedRoomType);
@@ -105,11 +129,13 @@ export default function AdminDashboardPage() {
               <h1 className="text-2xl font-bold tracking-tight text-ink sm:text-[28px]">
                 {adminTab === "analytics"
                   ? "Paris Interactive Analytics"
-                  : "Performance Benchmark"}
+                  : adminTab === "benchmark"
+                    ? "Performance Benchmark"
+                    : "Value Decision Tree"}
               </h1>
             </div>
 
-            <div className="flex items-center gap-2">
+            <div className="flex flex-wrap items-center gap-2">
               <PillButton
                 label="Analytics"
                 icon={<BarChart3 className="h-3.5 w-3.5" />}
@@ -123,6 +149,13 @@ export default function AdminDashboardPage() {
                 active={adminTab === "benchmark"}
                 variant="red"
                 onClick={() => setAdminTab("benchmark")}
+              />
+              <PillButton
+                label="Decision Tree"
+                icon={<GitBranch className="h-3.5 w-3.5" />}
+                active={adminTab === "tree"}
+                variant="red"
+                onClick={() => setAdminTab("tree")}
               />
             </div>
           </div>
@@ -249,7 +282,7 @@ export default function AdminDashboardPage() {
                 </>
               )}
             </>
-          ) : (
+          ) : adminTab === "benchmark" ? (
             <>
               <SurfaceCard padding="sm" className="relative z-30 rounded-[22px]">
                 <div className="flex flex-wrap items-center justify-between gap-3">
@@ -401,6 +434,16 @@ export default function AdminDashboardPage() {
                     </table>
                   </div>
                 </SurfaceCard>
+              )}
+            </>
+          ) : (
+            <>
+              {treeData ? (
+                <DecisionTreeView data={treeData} />
+              ) : (
+                <div className="flex h-80 items-center justify-center rounded-[26px] border border-hairline bg-white text-xs text-muted">
+                  Loading Decision Tree structure...
+                </div>
               )}
             </>
           )}

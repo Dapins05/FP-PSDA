@@ -40,6 +40,7 @@ const DEFAULT_FILTERS: SearchFilters = {
   minRating: 0,
   superhostOnly: false,
   instantOnly: false,
+  greatValueOnly: false,
   requiredAmenities: [],
   maxDistanceKm: null,
   landmark: "Eiffel Tower",

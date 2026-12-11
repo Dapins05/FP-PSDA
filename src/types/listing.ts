@@ -11,6 +11,8 @@ export type SortCriterion =
 
 export type SortAlgorithm = "merge" | "quick" | "insertion";
 
+export type ValueTier = "Great Value" | "Fair Price" | "Premium";
+
 export type UserRole = "user" | "admin";
 
 export interface AuthUser {
@@ -56,6 +58,9 @@ export interface Listing {
   ratingStars?: number | null;
   savePct?: number;
   diffVsAreaPct?: number;
+  valueTier?: ValueTier;
+  valueConfidence?: number;
+  valueReasons?: string[];
 }
 
 export interface ListingWithDistance extends Listing {
@@ -83,6 +88,7 @@ export interface SearchFilters {
   minRating: number;
   superhostOnly: boolean;
   instantOnly: boolean;
+  greatValueOnly: boolean;
   requiredAmenities: string[];
   maxDistanceKm: number | null;
   landmark: LandmarkName;
@@ -96,6 +102,7 @@ export interface KpiData {
   avgRating: number;
   avgRatingStars?: number | null;
   ratedCount: number;
+  greatValueCount?: number;
   nearestKm: number | null;
   nearestEtaShort?: string | null;
 }
@@ -217,6 +224,47 @@ export interface BenchmarkResponse {
   };
   bigO: Record<string, { average: string; worst: string }>;
   sortKey: string;
+  loadedMs?: number;
+  algorithmTrace?: AlgorithmTraceItem[];
+}
+
+export interface DecisionTreeNode {
+  nodeId: number;
+  depth: number;
+  isLeaf: boolean;
+  samples: number;
+  gini: number;
+  prediction: ValueTier;
+  confidence: number;
+  classCounts: Record<string, number>;
+  feature: string | null;
+  featureLabel: string | null;
+  threshold: number | null;
+  giniGain: number;
+  left: DecisionTreeNode | null;
+  right: DecisionTreeNode | null;
+}
+
+export interface TreeFeatureImportance {
+  feature: string;
+  label: string;
+  importancePct: number;
+}
+
+export interface TreeResponse {
+  summary: {
+    algorithm: string;
+    height: number;
+    totalNodes: number;
+    leafCount: number;
+    trainingSamples: number;
+    accuracyPct: number;
+    buildTimeMs: number;
+    avgEvalUs: number;
+    classDistribution: Record<string, number>;
+  };
+  featureImportance: TreeFeatureImportance[];
+  tree: DecisionTreeNode | null;
   loadedMs?: number;
   algorithmTrace?: AlgorithmTraceItem[];
 }

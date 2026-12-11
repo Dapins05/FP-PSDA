@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import { Heart, Star } from "lucide-react";
+import { Heart, Sparkles, Star } from "lucide-react";
 
 interface CatalogCardProps {
   imageUrl: string;
@@ -14,6 +14,7 @@ interface CatalogCardProps {
   promoText?: string;
   promoHighlight?: boolean;
   ratingText?: string;
+  badgeText?: string;
   isHighlighted?: boolean;
   isSaved?: boolean;
   onToggleSave?: () => void;
@@ -32,6 +33,7 @@ export function CatalogCard({
   promoText,
   promoHighlight = false,
   ratingText,
+  badgeText,
   isHighlighted = false,
   isSaved = false,
   onToggleSave,
@@ -89,6 +91,13 @@ export function CatalogCard({
               }`}
             />
           </button>
+        )}
+
+        {badgeText && (
+          <span className="absolute bottom-2.5 left-2.5 inline-flex items-center gap-1 rounded-full bg-emerald-600/95 px-2.5 py-1 text-[10px] font-bold text-white shadow-sm backdrop-blur-sm">
+            <Sparkles className="h-3 w-3" />
+            {badgeText}
+          </span>
         )}
       </div>
 

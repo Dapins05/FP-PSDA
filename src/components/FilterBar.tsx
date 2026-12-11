@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useMemo, useState } from "react";
-import { MapPin, RotateCcw, Search, SlidersHorizontal, X } from "lucide-react";
+import { MapPin, RotateCcw, Search, SlidersHorizontal, Sparkles, X } from "lucide-react";
 import {
   CustomDropdown,
   PillButton,
@@ -104,6 +104,7 @@ export function FilterBar() {
     filters.area !== "All Districts" ||
     filters.roomType !== "All Types" ||
     filters.maxPrice !== 1000 ||
+    filters.greatValueOnly ||
     extraCount > 0;
 
   return (
@@ -216,6 +217,18 @@ export function FilterBar() {
           variant="soft"
           onClick={() => updateFilter("roomType", "All Types")}
           className="px-3 py-1 text-[11px]"
+        />
+        <PillButton
+          label="Great Value"
+          icon={<Sparkles className="h-3 w-3" />}
+          active={filters.greatValueOnly}
+          variant="dark"
+          onClick={() => updateFilter("greatValueOnly", !filters.greatValueOnly)}
+          className={`px-3 py-1 text-[11px] ${
+            filters.greatValueOnly
+              ? "!border-emerald-600 !bg-emerald-600 !text-white"
+              : "!border-emerald-200 !bg-emerald-50/70 !text-emerald-800 hover:!border-emerald-400 hover:!bg-emerald-100"
+          }`}
         />
         {roomTypeDistribution.map((rt) => (
           <PillButton

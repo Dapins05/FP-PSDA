@@ -69,6 +69,9 @@ export function ListingCard({ listing }: ListingCardProps) {
           ? listing.ratingStars.toFixed(2)
           : undefined
       }
+      badgeText={
+        listing.valueTier === "Great Value" ? "Great Value" : undefined
+      }
       isHighlighted={hoveredListingId === listing.id}
       isSaved={wishlistIds.includes(listing.id)}
       onToggleSave={() => toggleWishlist(listing.id)}

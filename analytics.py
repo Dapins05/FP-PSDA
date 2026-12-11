@@ -224,6 +224,7 @@ def build_query_analytics(
     price_sum = 0.0
     rating_sum = 0.0
     rated_count = 0
+    great_value_count = 0
     nearest_km = float("inf")
 
     for item in filtered_results:
@@ -231,6 +232,8 @@ def build_query_analytics(
         if item["review_scores_rating"] > 0:
             rating_sum += item["review_scores_rating"]
             rated_count += 1
+        if item.get("valueTier") == "Great Value":
+            great_value_count += 1
         if item.get("jarak", 0.0) < nearest_km:
             nearest_km = item["jarak"]
 
@@ -341,6 +344,7 @@ def build_query_analytics(
             "avgRating": round(avg_rating, 1),
             "avgRatingStars": avg_rating_stars,
             "ratedCount": rated_count,
+            "greatValueCount": great_value_count,
             "nearestKm": round(nearest_km, 2) if has_nearest else None,
             "nearestEtaShort": format_short_eta(nearest_km) if has_nearest else None,
         },

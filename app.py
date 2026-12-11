@@ -48,6 +48,7 @@ from benchmark import BIG_O, benchmark_engine
 from fuzzy_search import build_search_index, fuzzy_filter
 from search import benchmark_search, binary_search, linear_search
 from sorting import merge_sort, sort_listings
+from trees import evaluate_listing, train_value_decision_tree
 
 BASE_DIR = Path(__file__).resolve().parent
 SAMPLE_SIZE = 2500
@@ -162,6 +163,7 @@ def _filter_cross_manual(
     room_type: Optional[str] = None,
     superhost_only: bool = False,
     instant_only: bool = False,
+    great_value_only: bool = False,
     max_distance_km: Optional[float] = None,
     landmark: str = "Eiffel Tower",
 ) -> list[dict[str, Any]]:
@@ -183,6 +185,8 @@ def _filter_cross_manual(
         if superhost_only and not item.get("host_is_superhost", False):
             continue
         if instant_only and not item.get("instant_bookable", False):
+            continue
+        if great_value_only and item.get("valueTier") != "Great Value":
             continue
 
         jarak = hitung_jarak(item["latitude"], item["longitude"], lat_l, lon_l)
@@ -237,6 +241,14 @@ PARIS_DISTRICT_AVERAGES = {
 }
 PARIS_SUB_SCORES = rata_sub_skor(DATA_PARIS)
 
+# CART Decision Tree (PSDA W14 Trees): train once & attach valueTier/reasons per stay
+VALUE_TREE = train_value_decision_tree(DATA_PARIS, PARIS_DISTRICT_AVERAGES, max_depth=4)
+for _item in DATA_PARIS:
+    _val_eval = evaluate_listing(VALUE_TREE["root"], _item, PARIS_DISTRICT_AVERAGES)
+    _item["valueTier"] = _val_eval["tier"]
+    _item["valueConfidence"] = _val_eval["confidence"]
+    _item["valueReasons"] = _val_eval["reasons"]
+
 # Role 1 Hash Table Auth + pemisahan role (user / admin)
 USERS = buat_users()  # akun default Raynald: raynald / nugas
 USERS.put("admin", "admin123")
@@ -285,6 +297,7 @@ class FiltersPayload(BaseModel):
     minRating: float = 0.0
     superhostOnly: bool = False
     instantOnly: bool = False
+    greatValueOnly: bool = False
     requiredAmenities: list[str] = Field(default_factory=list)
     maxDistanceKm: Optional[float] = None
     landmark: str = "Eiffel Tower"
@@ -540,6 +553,7 @@ def api_query(payload: QueryPayload) -> dict[str, Any]:
         raw_matches,
         superhost_only=f.superhostOnly,
         instant_only=f.instantOnly,
+        great_value_only=f.greatValueOnly,
         max_distance_km=f.maxDistanceKm,
         landmark=canonical_landmark,
     )
@@ -564,6 +578,7 @@ def api_query(payload: QueryPayload) -> dict[str, Any]:
             raw_all_rt,
             superhost_only=f.superhostOnly,
             instant_only=f.instantOnly,
+            great_value_only=f.greatValueOnly,
             max_distance_km=f.maxDistanceKm,
             landmark=canonical_landmark,
         )
@@ -697,6 +712,10 @@ def api_listing_detail(listing_id: int) -> dict[str, Any]:
         PARIS_AVG_PRICE,
         PARIS_DISTRICT_AVERAGES,
     )
+    val_eval = evaluate_listing(VALUE_TREE["root"], item, PARIS_DISTRICT_AVERAGES)
+    enriched_listing["valueTier"] = val_eval["tier"]
+    enriched_listing["valueConfidence"] = val_eval["confidence"]
+    enriched_listing["valueReasons"] = val_eval["reasons"]
 
     return {
         "listing": enriched_listing,
@@ -780,6 +799,29 @@ def api_benchmark(
                 "Quick / Merge / Insertion",
                 total_ms,
                 f"Tested {len(sorting_rows)} dataset sizes",
+            )
+        ],
+    }
+
+
+@app.get("/api/tree")
+def api_tree() -> dict[str, Any]:
+    t0 = perf_counter_ns()
+    payload = {
+        "summary": VALUE_TREE["summary"],
+        "featureImportance": VALUE_TREE["featureImportance"],
+        "tree": VALUE_TREE["serializedTree"],
+    }
+    elapsed_ms = (perf_counter_ns() - t0) / 1_000_000.0
+    return {
+        **payload,
+        "loadedMs": round(elapsed_ms, 3),
+        "algorithmTrace": [
+            _trace_item(
+                "Decision Tree",
+                f"Depth {VALUE_TREE['summary']['height']}",
+                elapsed_ms,
+                f"{VALUE_TREE['summary']['totalNodes']} nodes across {VALUE_TREE['summary']['trainingSamples']} stays",
             )
         ],
     }

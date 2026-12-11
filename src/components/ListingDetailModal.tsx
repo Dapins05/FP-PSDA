@@ -7,6 +7,7 @@ import {
   CheckCircle2,
   Clock,
   Heart,
+  Sparkles,
   Star,
   Users,
   X,
@@ -87,7 +88,54 @@ export function ListingDetailModal() {
           </div>
 
           <div className="flex items-center gap-2">
-            {user?.role !== "admin" && (
+            {listing.valueTier && (
+            <div className="rounded-[22px] border border-hairline bg-canvas p-4">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <div className="flex items-center gap-2">
+                  <span
+                    className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-bold ${
+                      listing.valueTier === "Great Value"
+                        ? "bg-emerald-600 text-white"
+                        : listing.valueTier === "Premium"
+                          ? "bg-coral-soft text-coral"
+                          : "bg-white text-ink border border-hairline"
+                    }`}
+                  >
+                    <Sparkles className="h-3.5 w-3.5" />
+                    {listing.valueTier === "Premium"
+                      ? "Premium Stay"
+                      : listing.valueTier}
+                  </span>
+                  <span className="text-xs font-bold text-ink">
+                    Value Assessment
+                  </span>
+                </div>
+                <span className="text-xs text-muted">
+                  {listing.valueTier === "Great Value"
+                    ? "Strong balance of rate, rating, and location"
+                    : listing.valueTier === "Premium"
+                      ? "Higher-tier pricing relative to comparable stays"
+                      : "Priced in line with comparable Paris stays"}
+                </span>
+              </div>
+
+              {listing.valueReasons && listing.valueReasons.length > 0 && (
+                <ul className="mt-3 grid grid-cols-1 gap-1.5 sm:grid-cols-2">
+                  {listing.valueReasons.map((reason, idx) => (
+                    <li
+                      key={`${reason}-${idx}`}
+                      className="flex items-start gap-2 rounded-xl bg-white px-3 py-2 text-xs font-medium text-ink"
+                    >
+                      <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0 text-emerald-600" />
+                      <span>{reason}</span>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </div>
+          )}
+
+          {user?.role !== "admin" && (
               <button
                 type="button"
                 onClick={() => toggleWishlist(listing.id)}
@@ -185,6 +233,53 @@ export function ListingDetailModal() {
               </div>
             </div>
           </div>
+
+          {listing.valueTier && (
+            <div className="rounded-[22px] border border-hairline bg-canvas p-4">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <div className="flex items-center gap-2">
+                  <span
+                    className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-bold ${
+                      listing.valueTier === "Great Value"
+                        ? "bg-emerald-600 text-white"
+                        : listing.valueTier === "Premium"
+                          ? "bg-coral-soft text-coral"
+                          : "bg-white text-ink border border-hairline"
+                    }`}
+                  >
+                    <Sparkles className="h-3.5 w-3.5" />
+                    {listing.valueTier === "Premium"
+                      ? "Premium Stay"
+                      : listing.valueTier}
+                  </span>
+                  <span className="text-xs font-bold text-ink">
+                    Value Assessment
+                  </span>
+                </div>
+                <span className="text-xs text-muted">
+                  {listing.valueTier === "Great Value"
+                    ? "Strong balance of rate, rating, and location"
+                    : listing.valueTier === "Premium"
+                      ? "Higher-tier pricing relative to comparable stays"
+                      : "Priced in line with comparable Paris stays"}
+                </span>
+              </div>
+
+              {listing.valueReasons && listing.valueReasons.length > 0 && (
+                <ul className="mt-3 grid grid-cols-1 gap-1.5 sm:grid-cols-2">
+                  {listing.valueReasons.map((reason, idx) => (
+                    <li
+                      key={`${reason}-${idx}`}
+                      className="flex items-start gap-2 rounded-xl bg-white px-3 py-2 text-xs font-medium text-ink"
+                    >
+                      <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0 text-emerald-600" />
+                      <span>{reason}</span>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </div>
+          )}
 
           {user?.role !== "admin" && (
             <div className="flex flex-wrap items-center justify-between gap-3 rounded-[22px] border border-hairline bg-canvas px-5 py-4">
