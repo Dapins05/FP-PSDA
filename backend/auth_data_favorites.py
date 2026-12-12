@@ -3,13 +3,25 @@
 #   - Hash Table manual  -> menyimpan akun (username -> password)
 #   - Stack (Linked List) -> menyimpan daftar favorit tiap user
 
+from pathlib import Path
 import pandas as pd
 
-# BAGIAN 1: LOAD DATA (hasil dari cleaning_paris.ipynb)
+# BAGIAN 1: LOAD DATA (hasil dari cleaning.ipynb)
 
-def load_data(nama_file="Listings_paris.csv"):
+def _resolve_dataset_path(nama_file=None):
+    target = Path(nama_file) if nama_file else Path("Listings_paris.csv")
+    if target.exists():
+        return target
+    base_dir = Path(__file__).resolve().parent
+    for candidate in (base_dir / "data" / target.name, base_dir / target.name):
+        if candidate.exists():
+            return candidate
+    return target
+
+def load_data(nama_file=None):
     # keep_default_na=False supaya amenities yang kosong tetap berupa "" bkn NaN
-    df = pd.read_csv(nama_file, keep_default_na=False)
+    dataset_path = _resolve_dataset_path(nama_file)
+    df = pd.read_csv(dataset_path, keep_default_na=False)
 
     data = []
     for baris in df.to_dict("records"):

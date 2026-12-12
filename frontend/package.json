@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "backend": "python app.py"
+    "backend": "cd ../backend && python app.py"
   },
   "dependencies": {
     "echarts": "^5.6.0",

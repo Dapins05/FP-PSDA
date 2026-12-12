@@ -1,8 +1,21 @@
 node_modules/
+frontend/node_modules/
 .next/
+frontend/.next/
 out/
+frontend/out/
 __pycache__/
+backend/__pycache__/
 *.pyc
+.venv/
+venv/
 .env*
 *.tsbuildinfo
 .DS_Store
+
+# Non-source presentation & media assets
+*.pdf
+*.mp4
+*.mov
+*.pptx
+*.zip

@@ -45,12 +45,12 @@ from auth_data_favorites import (
     undo_favorit,
 )
 from benchmark import BIG_O, benchmark_engine
-from fuzzy_search import build_search_index, fuzzy_filter
 from search import benchmark_search, binary_search, linear_search
 from sorting import merge_sort, sort_listings
 from trees import evaluate_listing, train_value_decision_tree
 
 BASE_DIR = Path(__file__).resolve().parent
+DATA_DIR = BASE_DIR / "data"
 SAMPLE_SIZE = 2500
 
 
@@ -81,8 +81,10 @@ def _to_int(val: Any, default: int = 0) -> int:
 
 
 def _load_integrated_data() -> list[dict[str, Any]]:
-    """Memuat data bersih Role 1 (Listings_paris.csv) dan memperkaya field UI secara hemat RAM."""
-    paris_csv = BASE_DIR / "Listings_paris.csv"
+    """Memuat data bersih Role 1 (data/Listings_paris.csv) dan memperkaya field UI secara hemat RAM."""
+    paris_csv = DATA_DIR / "Listings_paris.csv"
+    if not paris_csv.exists():
+        paris_csv = BASE_DIR / "Listings_paris.csv"
     raw_items = load_paris_csv(str(paris_csv))
 
     rng = Random(42)
@@ -112,10 +114,14 @@ def _load_integrated_data() -> list[dict[str, Any]]:
             except (TypeError, ValueError):
                 pass
 
-    # Perkaya field tambahan dari Listings_paris_extra.csv (cepat, ~120 KB) atau streaming Listings.csv
+    # Perkaya field tambahan dari data/Listings_paris_extra.csv (cepat, ~120 KB)
     extra_map: dict[int, dict[str, Any]] = {}
-    extra_csv = BASE_DIR / "Listings_paris_extra.csv"
-    full_csv = BASE_DIR / "Listings.csv"
+    extra_csv = DATA_DIR / "Listings_paris_extra.csv"
+    if not extra_csv.exists():
+        extra_csv = BASE_DIR / "Listings_paris_extra.csv"
+    full_csv = DATA_DIR / "Listings.csv"
+    if not full_csv.exists():
+        full_csv = BASE_DIR / "Listings.csv"
     source_extra = extra_csv if extra_csv.exists() else (full_csv if full_csv.exists() else None)
     if source_extra is not None:
         with open(source_extra, "r", encoding="utf-8", errors="replace", newline="") as f_extra:
@@ -225,7 +231,6 @@ def _trace_item(name: str, big_o: str, elapsed_ms: float, detail: str) -> dict[s
 
 DATA_PARIS: list[dict[str, Any]] = _load_integrated_data()
 DATA_SORTED_BY_ID: list[dict[str, Any]] = merge_sort(DATA_PARIS, key="id", ascending=True)
-SEARCH_INDEX = build_search_index(DATA_PARIS)
 
 _PARIS_AREA_RAW = rata_harga_per_area(DATA_PARIS)
 ALL_DISTRICTS = [
@@ -529,8 +534,7 @@ def api_query(payload: QueryPayload) -> dict[str, Any]:
     search_room_type = "Semua Tipe" if f.roomType in ("All Types", "Semua Tipe", "") else f.roomType
     canonical_landmark = _normalize_landmark(f.landmark)
 
-    # 1. Role 2: Linear Search Manual (multi-filter) + Accent-folded Fuzzy Search (fuzzy_search.py)
-    has_query = bool(f.query.strip())
+    # 1. Role 2: Linear Search Manual (multi-filter & keyword)
     t_search_start = perf_counter_ns()
     raw_matches = linear_search(
         DATA_PARIS,
@@ -539,13 +543,11 @@ def api_query(payload: QueryPayload) -> dict[str, Any]:
         max_budget=f.maxPrice,
         jumlah_tamu=f.minGuests,
         fasilitas_wajib=f.requiredAmenities,
-        query="",
+        query=f.query,
         min_budget=f.minPrice,
         min_rating=min_stars,
         skala_rating=100,
     )
-    if has_query:
-        raw_matches = fuzzy_filter(raw_matches, f.query, index=SEARCH_INDEX)
     search_ms = (perf_counter_ns() - t_search_start) / 1_000_000.0
 
     # Hitung jarak landmark & terapkan preferensi tambahan (Superhost/Instant/MaxDistance)
@@ -567,13 +569,11 @@ def api_query(payload: QueryPayload) -> dict[str, Any]:
             max_budget=f.maxPrice,
             jumlah_tamu=f.minGuests,
             fasilitas_wajib=f.requiredAmenities,
-            query="",
+            query=f.query,
             min_budget=f.minPrice,
             min_rating=min_stars,
             skala_rating=100,
         )
-        if has_query:
-            raw_all_rt = fuzzy_filter(raw_all_rt, f.query, index=SEARCH_INDEX)
         room_type_source = _filter_cross_manual(
             raw_all_rt,
             superhost_only=f.superhostOnly,
